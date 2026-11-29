@@ -159,7 +159,6 @@
   }
  },
  "batches_done": [
-  "2026-11-23@21",
   "2026-11-24@6",
   "2026-11-24@9",
   "2026-11-24@12",
@@ -188,7 +187,8 @@
   "2026-11-28@9",
   "2026-11-28@12",
   "2026-11-28@15",
-  "2026-11-28@18"
+  "2026-11-28@18",
+  "2026-11-28@21"
  ],
  "pool": {
   "485d8c94dc24a56e": {
@@ -813,6 +813,32 @@
  },
  "warned": {},
  "feed": [
+  {
+   "id": "mem-202611282108-7694acd4aedeea0e",
+   "kind": "memory",
+   "category": "memory",
+   "person": "Memory",
+   "source": "Memory work",
+   "ref": "Isaiah 54:9–10",
+   "title": "📖 Isaiah 54:9–10",
+   "link": "https://sdarroh.github.io/good-feed/#mem-202611282108-7694acd4aedeea0e",
+   "image": "https://sdarroh.github.io/good-feed/cards/memory-verse.png",
+   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/memory-verse.png\" alt=\"\"></p><p>“For this is like the waters of Noah to Me;<br>For as I have sworn<br>That the waters of Noah would no longer cover the earth,<br>So have I sworn<br>That I would not be angry with you, nor rebuke you.<br>For the mountains shall depart<br>And the hills be removed,<br>But My kindness shall not depart from you,<br>Nor shall My covenant of peace be removed,”<br>Says the LORD, who has mercy on you.</p><p><em>— Isaiah 54:9–10</em></p><p><small>Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved.</small></p>",
+   "posted": "2026-11-28T21:08:00-06:00"
+  },
+  {
+   "id": "mem-202611282108-2ad79e8def53aabf",
+   "kind": "memory",
+   "category": "memory",
+   "person": "Memory",
+   "source": "Memory work",
+   "ref": "Psalm 91",
+   "title": "📖 Psalm 91",
+   "link": "https://sdarroh.github.io/good-feed/#mem-202611282108-2ad79e8def53aabf",
+   "image": "https://sdarroh.github.io/good-feed/cards/memory-verse.png",
+   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/memory-verse.png\" alt=\"\"></p><p>He who dwells in the secret place of the Most High<br>Shall abide under the shadow of the Almighty.<br>I will say of the LORD, “He is my refuge and my fortress;<br>My God, in Him I will trust.”</p><p>Surely He shall deliver you from the snare of the fowler<br>And from the perilous pestilence.<br>He shall cover you with His feathers,<br>And under His wings you shall take refuge;<br>His truth shall be your shield and buckler.<br>You shall not be afraid of the terror by night,<br>Nor of the arrow that flies by day,<br>Nor of the pestilence that walks in darkness,<br>Nor of the destruction that lays waste at noonday.<br>A thousand may fall at your side,<br>And ten thousand at your right hand;<br>But it shall not come near you.<br>Only with your eyes shall you look,<br>And see the reward of the wicked.</p><p>Because you have made the LORD, who is my refuge,<br>Even the Most High, your dwelling place,<br>No evil shall befall you,<br>Nor shall any plague come near your dwelling;<br>For He shall give His angels charge over you,<br>To keep you in all your ways.<br>In their hands they shall bear you up,<br>Lest you dash your foot against a stone.<br>You shall tread upon the lion and the cobra,<br>The young lion and the serpent you shall trample underfoot.</p><p>“Because he has set his love upon Me, therefore I will deliver him;<br>I will set him on high, because he has known My name.<br>He shall call upon Me, and I will answer him;<br>I will be with him in trouble;<br>I will deliver him and honor him.<br>With long life I will satisfy him,<br>And show him My salvation.”</p><p><em>— Psalm 91</em></p><p><small>Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved.</small></p>",
+   "posted": "2026-11-28T21:07:00-06:00"
+  },
   {
    "id": "6b72efb48e0e8211",
    "title": "🎬 The Babylon Bee · Trump Meets With Ruthless Dictators To Prepare For Dealing With Democrat-Controlled Congress",
@@ -3030,37 +3056,10 @@
    "image": "https://sdarroh.github.io/good-feed/cards/spurgeon.png",
    "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/spurgeon.png\" alt=\"\"></p><blockquote><p>&quot;The glorious Lord will be unto us a place of broad rivers and streams.&quot;<br><em>— Isaiah 33:21</em></p></blockquote><p>Broad rivers and streams produce fertility, and abundance in the land. Places near broad rivers are remarkable for the variety of their plants and their plentiful harvests. God is all this to his Church. Having God she has abundance. What can she ask for that he will not give her? What want can she mention which he will not supply? &quot;In this mountain shall the Lord of Hosts make unto all people a feast of fat things.&quot; Want ye the bread of life? It drops like manna from the sky. Want ye refreshing streams? The rock follows you, and that Rock is Christ. If you suffer any want it is your own fault; if you are straitened you are not straitened in him, but in your own bowels. Broad rivers and streams also point to commerce. Our glorious Lord is to us a place of heavenly merchandise. Through our Redeemer we have commerce with the past; the wealth of Calvary, the treasures of the covenant, the riches of the ancient days of election, the stores of eternity, all come to us down the broad stream of our gracious Lord. We have commerce, too, with the future. What galleys, laden to the water&#x27;s edge, come to us from the millennium! What visions we have of the days of heaven upon earth! Through our glorious Lord we have commerce with angels; communion with the bright spirits washed in blood, who sing before the throne; nay, better still, we have fellowship with the Infinite One. Broad rivers and streams are specially intended to set forth the idea of security. Rivers were of old a defence. Oh! beloved, what a defence is God to his Church! The devil cannot cross this broad river of God. How he wishes he could turn the current, but fear not, for God abideth immutably the same. Satan may worry, but he cannot destroy us; no galley with oars shall invade our river, neither shall gallant ship pass thereby.</p><p><small>C. H. Spurgeon, <em>Morning and Evening</em> (1865–68), morning reading. Public domain, text from CCEL.</small></p>",
    "posted": "2026-11-24T06:16:00-06:00"
-  },
-  {
-   "id": "votd-2026-11-24",
-   "kind": "devotional",
-   "category": "devotional",
-   "person": "Verse of the Day",
-   "source": "Verse of the Day",
-   "title": "☀️ Verse of the Day · Colossians 2:6-7",
-   "link": "https://www.biblegateway.com/passage/?search=Colossians%202%3A6-7&amp;version=NKJV",
-   "image": "https://sdarroh.github.io/good-feed/cards/votd.png",
-   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/votd.png\" alt=\"\"></p><blockquote><p>As you therefore have received Christ Jesus the Lord, so walk in Him, rooted and built up in Him and established in the faith, as you have been taught, abounding in it with thanksgiving.</p></blockquote><p><em>— Colossians 2:6-7 (NKJV)</em></p><p><small>Verse of the Day from <a href=\"https://www.biblegateway.com\">BibleGateway.com</a>.</small></p>",
-   "posted": "2026-11-24T06:15:00-06:00"
-  },
-  {
-   "id": "8b69aceb0d8daa76",
-   "title": "🎥 Vlad Savchuk · There is none like our God 🙌",
-   "link": "https://www.youtube.com/shorts/vikrNxYX18w",
-   "image": "https://i3.ytimg.com/vi/vikrNxYX18w/hqdefault.jpg",
-   "video_id": "vikrNxYX18w",
-   "kind": "video",
-   "source": "Vlad Savchuk",
-   "person": "Vlad Savchuk",
-   "category": "leaders",
-   "must_see_source": false,
-   "lookback": 90,
-   "html": "<p><iframe src=\"https://www.youtube.com/embed/vikrNxYX18w?rel=0\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p>",
-   "posted": "2026-11-24T06:14:00-06:00"
   }
  ],
  "vine_last": "2026-11-28",
- "last_memory_ref": "Deuteronomy 28:2–8",
+ "last_memory_ref": "Isaiah 54:9–10",
  "votd_last": "2026-11-28",
  "spurgeon_last": "2026-11-28"
 }
