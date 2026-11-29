@@ -159,7 +159,6 @@
   }
  },
  "batches_done": [
-  "2026-11-23@18",
   "2026-11-23@21",
   "2026-11-24@6",
   "2026-11-24@9",
@@ -188,7 +187,8 @@
   "2026-11-28@6",
   "2026-11-28@9",
   "2026-11-28@12",
-  "2026-11-28@15"
+  "2026-11-28@15",
+  "2026-11-28@18"
  ],
  "pool": {
   "485d8c94dc24a56e": {
@@ -418,40 +418,6 @@
    "must_see_source": false,
    "lookback": 14,
    "seen": "2026-11-18T18:04:00-06:00"
-  },
-  "144286afed9e7620": {
-   "id": "144286afed9e7620",
-   "title": "Pope Requests 2 More Hours Of 'Grand Theft Auto VI' Before Ruling On Whether It's Sinful",
-   "link": "https://babylonbee.com/news/pope-requests-2-more-hours-of-grand-theft-auto-vi-before-ruling-on-whether-its-sinful/",
-   "published": "Thu, 19 Nov 2026 15:22:09 -0500",
-   "summary": "<img src=\"https://media.babylonbee.com/articles/6aff595ba5f0f6aff595ba5f10.jpg\" width=\"400\" style=\"width: 100%; max-width: 400px;\"><p>VATICAN CITY — Saying the Church must exercise great care before issuing moral judgments, Pope Leo XIV requested two more hours of playing Grand Theft Auto VI before ruling on whether the game was sinful.</p>",
-   "image": "https://media.babylonbee.com/articles/6aff595ba5f0f6aff595ba5f10.jpg",
-   "audio": "",
-   "audio_type": "",
-   "kind": "story",
-   "source": "The Babylon Bee",
-   "person": "The Babylon Bee",
-   "category": "entertainment",
-   "must_see_source": false,
-   "lookback": 14,
-   "seen": "2026-11-19T15:08:00-06:00"
-  },
-  "6b72efb48e0e8211": {
-   "id": "6b72efb48e0e8211",
-   "title": "Trump Meets With Ruthless Dictators To Prepare For Dealing With Democrat-Controlled Congress",
-   "link": "https://babylonbee.com/news/trump-meets-with-ruthless-dictators-to-prepare-for-dealing-with-democrat-controlled-congress/",
-   "published": "Thu, 19 Nov 2026 16:09:02 -0500",
-   "summary": "<img src=\"https://media.babylonbee.com/articles/6aff57a9714486aff57a971449.jpg\" width=\"400\" style=\"width: 100%; max-width: 400px;\"><p>SHENZHEN — President Donald Trump met with two murderous dictators this week to prepare himself for having to deal with a Democrat-controlled Congress.</p>",
-   "image": "https://media.babylonbee.com/articles/6aff57a9714486aff57a971449.jpg",
-   "audio": "",
-   "audio_type": "",
-   "kind": "story",
-   "source": "The Babylon Bee",
-   "person": "The Babylon Bee",
-   "category": "entertainment",
-   "must_see_source": false,
-   "lookback": 14,
-   "seen": "2026-11-19T19:28:00-06:00"
   },
   "095c7cb7651263d2": {
    "id": "095c7cb7651263d2",
@@ -841,10 +807,44 @@
   "58b2224500268525": "2026-11-28",
   "0637f1c243bc9c26": "2026-11-28",
   "324256108fd2ac65": "2026-11-28",
-  "8ab574fa32f1271e": "2026-11-28"
+  "8ab574fa32f1271e": "2026-11-28",
+  "6b72efb48e0e8211": "2026-11-28",
+  "144286afed9e7620": "2026-11-28"
  },
  "warned": {},
  "feed": [
+  {
+   "id": "6b72efb48e0e8211",
+   "title": "🎬 The Babylon Bee · Trump Meets With Ruthless Dictators To Prepare For Dealing With Democrat-Controlled Congress",
+   "link": "https://babylonbee.com/news/trump-meets-with-ruthless-dictators-to-prepare-for-dealing-with-democrat-controlled-congress/",
+   "image": "https://media.babylonbee.com/articles/6aff57a9714486aff57a971449.jpg",
+   "audio": "",
+   "audio_type": "",
+   "kind": "story",
+   "source": "The Babylon Bee",
+   "person": "The Babylon Bee",
+   "category": "entertainment",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://media.babylonbee.com/articles/6aff57a9714486aff57a971449.jpg\" alt=\"\"></p><p>SHENZHEN — President Donald Trump met with two murderous dictators this week to prepare himself for having to deal with a Democrat-controlled Congress.</p><p><a href=\"https://babylonbee.com/news/trump-meets-with-ruthless-dictators-to-prepare-for-dealing-with-democrat-controlled-congress/\">Read the full story →</a></p>",
+   "posted": "2026-11-28T19:35:00-06:00"
+  },
+  {
+   "id": "144286afed9e7620",
+   "title": "🎬 The Babylon Bee · Pope Requests 2 More Hours Of 'Grand Theft Auto VI' Before Ruling On Whether It's Sinful",
+   "link": "https://babylonbee.com/news/pope-requests-2-more-hours-of-grand-theft-auto-vi-before-ruling-on-whether-its-sinful/",
+   "image": "https://media.babylonbee.com/articles/6aff595ba5f0f6aff595ba5f10.jpg",
+   "audio": "",
+   "audio_type": "",
+   "kind": "story",
+   "source": "The Babylon Bee",
+   "person": "The Babylon Bee",
+   "category": "entertainment",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://media.babylonbee.com/articles/6aff595ba5f0f6aff595ba5f10.jpg\" alt=\"\"></p><p>VATICAN CITY — Saying the Church must exercise great care before issuing moral judgments, Pope Leo XIV requested two more hours of playing Grand Theft Auto VI before ruling on whether the game was sinful.</p><p><a href=\"https://babylonbee.com/news/pope-requests-2-more-hours-of-grand-theft-auto-vi-before-ruling-on-whether-its-sinful/\">Read the full story →</a></p>",
+   "posted": "2026-11-28T19:34:00-06:00"
+  },
   {
    "id": "mem-202611281505-2cd18538de0cfee0",
    "kind": "memory",
@@ -3057,41 +3057,10 @@
    "lookback": 90,
    "html": "<p><iframe src=\"https://www.youtube.com/embed/vikrNxYX18w?rel=0\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p>",
    "posted": "2026-11-24T06:14:00-06:00"
-  },
-  {
-   "id": "312e163693f478a0",
-   "title": "🌍 Mission Network News · Children’s center gives a safe haven in the midst of uncertainty",
-   "link": "https://www.mnnonline.org/news/childrens-center-gives-a-safe-haven-in-the-midst-of-uncertainty/",
-   "image": "https://www.mnnonline.org/wp-content/uploads/2026/09/53485564124_c3d9cedacf_b-300x225.jpg",
-   "audio": "",
-   "audio_type": "",
-   "kind": "story",
-   "source": "Mission Network News",
-   "person": "Mission Network News",
-   "category": "missions",
-   "must_see_source": false,
-   "lookback": 14,
-   "html": "<p><img src=\"https://www.mnnonline.org/wp-content/uploads/2026/09/53485564124_c3d9cedacf_b-300x225.jpg\" alt=\"\"></p><p>South Sudan (MNN) — The world’s youngest country wades through a daunting list of challenges today. South Sudan faces a rising wave of refugees and people forced from their homes , a hunger crisis that affects more than half of its population, and elections postponed to February 2027 that will…</p><p><a href=\"https://www.mnnonline.org/news/childrens-center-gives-a-safe-haven-in-the-midst-of-uncertainty/\">Read the full story →</a></p>",
-   "posted": "2026-11-24T06:13:00-06:00"
-  },
-  {
-   "id": "06c753c70cbe7f79",
-   "title": "🎥 Vlad Savchuk · Don’t let the need to be right pull you into a fight that isn’t worth having.",
-   "link": "https://www.youtube.com/shorts/a2iPye8XUfI",
-   "image": "https://i2.ytimg.com/vi/a2iPye8XUfI/hqdefault.jpg",
-   "video_id": "a2iPye8XUfI",
-   "kind": "video",
-   "source": "Vlad Savchuk",
-   "person": "Vlad Savchuk",
-   "category": "leaders",
-   "must_see_source": false,
-   "lookback": 90,
-   "html": "<p><iframe src=\"https://www.youtube.com/embed/a2iPye8XUfI?rel=0\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p>",
-   "posted": "2026-11-24T06:12:00-06:00"
   }
  ],
  "vine_last": "2026-11-28",
- "last_memory_ref": "Isaiah 55:8–11",
+ "last_memory_ref": "Deuteronomy 28:2–8",
  "votd_last": "2026-11-28",
  "spurgeon_last": "2026-11-28"
 }
