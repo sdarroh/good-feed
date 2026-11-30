@@ -159,7 +159,6 @@
   }
  },
  "batches_done": [
-  "2026-11-24@18",
   "2026-11-24@21",
   "2026-11-25@6",
   "2026-11-25@9",
@@ -188,7 +187,8 @@
   "2026-11-29@6",
   "2026-11-29@9",
   "2026-11-29@12",
-  "2026-11-29@15"
+  "2026-11-29@15",
+  "2026-11-29@18"
  ],
  "pool": {
   "485d8c94dc24a56e": {
@@ -768,6 +768,19 @@
  },
  "warned": {},
  "feed": [
+  {
+   "id": "mem-202611291802-b5f3598f3076ca29",
+   "kind": "memory",
+   "category": "memory",
+   "person": "Memory",
+   "source": "Memory work",
+   "ref": "Isaiah 54:9–10",
+   "title": "✏️ Fill in the blanks · Isaiah 54:9–10",
+   "link": "https://sdarroh.github.io/good-feed/#mem-202611291802-b5f3598f3076ca29",
+   "image": "https://sdarroh.github.io/good-feed/cards/memory-blanks.png",
+   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/memory-blanks.png\" alt=\"\"></p><p>“For _____ is like the waters of Noah to Me;<br>For as I have _____<br>That the ______ of Noah _____ no longer cover the _____,<br>So _____ I _____<br>That I _____ not be _____ with you, nor rebuke you.<br>For the mountains shall depart<br>And the hills be _______,<br>But My ________ shall not ______ from you,<br>Nor shall My covenant of peace be removed,”<br>Says the LORD, who has mercy on you.</p><p><em>— Isaiah 54:9–10</em></p><p> </p><p> </p><p> </p><p> </p><p> </p><p> </p><hr><p><strong>↓ Check yourself</strong></p><p>“For this is like the waters of Noah to Me;<br>For as I have sworn<br>That the waters of Noah would no longer cover the earth,<br>So have I sworn<br>That I would not be angry with you, nor rebuke you.<br>For the mountains shall depart<br>And the hills be removed,<br>But My kindness shall not depart from you,<br>Nor shall My covenant of peace be removed,”<br>Says the LORD, who has mercy on you.</p><p><em>— Isaiah 54:9–10</em></p><p><small>Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved.</small></p>",
+   "posted": "2026-11-29T18:02:00-06:00"
+  },
   {
    "id": "4dab58ce2d20caa5",
    "title": "🎬 The Babylon Bee · 9 Simple Strategies To Protect Yourself From A Muslim Attacker",
@@ -2991,25 +3004,10 @@
    "lookback": 14,
    "html": "<p><img src=\"https://cdn.klove.inc/news/128007/128007.webp\" alt=\"\"></p><p>Positive Encouraging K-LOVE</p><p><a href=\"https://www.klove.com/news/god-stories/a-story-of-forgiveness-how-one-student-forgave-the-man-who-took-his-fathers-life-andpodcast-59488\">Read the full story →</a></p>",
    "posted": "2026-11-24T10:29:00-06:00"
-  },
-  {
-   "id": "d299af5fb88ec6bd",
-   "title": "🎥 Tim Tebow · They Gave Her A Family. She Changed Theirs Forever",
-   "link": "https://www.youtube.com/shorts/kSxJnsviUQ4",
-   "image": "https://i4.ytimg.com/vi/kSxJnsviUQ4/hqdefault.jpg",
-   "video_id": "kSxJnsviUQ4",
-   "kind": "video",
-   "source": "Tim Tebow",
-   "person": "Tim Tebow",
-   "category": "leaders",
-   "must_see_source": false,
-   "lookback": 90,
-   "html": "<p><iframe src=\"https://www.youtube.com/embed/kSxJnsviUQ4\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/kSxJnsviUQ4\"><img src=\"https://i4.ytimg.com/vi/kSxJnsviUQ4/hqdefault.jpg\" alt=\"\"></a></p><p>“Thank you, Lord, for choosing us to be her family.” Joan and Loren had a plan. Grown kids. Grandkids. An early retirement split between the States and Mazatlán, Mexico, where they volunteered at local children’s homes. Then they met Scarlet, a baby with special needs, through our ministry partner…</p>",
-   "posted": "2026-11-24T10:28:00-06:00"
   }
  ],
  "vine_last": "2026-11-29",
- "last_memory_ref": "Isaiah 55:8–11",
+ "last_memory_ref": "Psalm 1",
  "votd_last": "2026-11-29",
  "spurgeon_last": "2026-11-29"
 }
