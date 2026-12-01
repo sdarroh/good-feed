@@ -118,7 +118,7 @@
   "web:https://www.freeburmarangers.org/": {
    "mode": "feed",
    "url": "https://www.freeburmarangers.org/blog-feed.xml",
-   "at": "2026-11-24T03:52:28.687609+00:00"
+   "at": "2026-12-01T04:27:37.943121+00:00"
   },
   "yt:UC3jEkxDALxafWBSwNcl5N2g": {
    "id": "UC3jEkxDALxafWBSwNcl5N2g",
@@ -159,7 +159,6 @@
   }
  },
  "batches_done": [
-  "2026-11-25@21",
   "2026-11-26@6",
   "2026-11-26@9",
   "2026-11-26@12",
@@ -188,7 +187,8 @@
   "2026-11-30@9",
   "2026-11-30@12",
   "2026-11-30@15",
-  "2026-11-30@18"
+  "2026-11-30@18",
+  "2026-11-30@21"
  ],
  "pool": {
   "c1324199cf04446e": {
@@ -275,42 +275,6 @@
    "must_see_source": false,
    "lookback": 14,
    "seen": "2026-11-18T16:07:00-06:00"
-  },
-  "580dcc2065957d1e": {
-   "id": "580dcc2065957d1e",
-   "title": "10 Ways To Save Money On Christmas Gifts This Year",
-   "link": "https://babylonbee.com/news/10-ways-to-save-money-on-christmas-gifts-this-year/",
-   "published": "Mon, 30 Nov 2026 17:15:27 -0500",
-   "summary": "<img src=\"https://media.babylonbee.com/articles/6b0df3dbef70a6b0df3dbef70b.jpg\" width=\"400\" style=\"width: 100%; max-width: 400px;\"><p>Christmas is supposed to be the season of giving, but often it feels like the season of taking (money out of your wallet). It doesn't have to be that way.</p>",
-   "image": "https://media.babylonbee.com/articles/6b0df3dbef70a6b0df3dbef70b.jpg",
-   "audio": "",
-   "audio_type": "",
-   "duration": "",
-   "kind": "story",
-   "source": "The Babylon Bee",
-   "person": "The Babylon Bee",
-   "category": "entertainment",
-   "must_see_source": false,
-   "lookback": 14,
-   "seen": "2026-11-30T18:08:00-06:00"
-  },
-  "69df8445c4b2fa33": {
-   "id": "69df8445c4b2fa33",
-   "title": "Christian Man Avoids Lust By Only Shopping At Walmart",
-   "link": "https://babylonbee.com/news/christian-man-avoids-lust-by-only-shopping-at-walmart/",
-   "published": "Mon, 30 Nov 2026 16:14:19 -0500",
-   "summary": "<img src=\"https://media.babylonbee.com/articles/6b0de5e4026096b0de5e40260a.jpg\" width=\"400\" style=\"width: 100%; max-width: 400px;\"><p>NEWARK, NJ — A local Christian reportedly developed an extraordinary method to keep himself free of lust: shopping exclusively at Walmart.</p>",
-   "image": "https://media.babylonbee.com/articles/6b0de5e4026096b0de5e40260a.jpg",
-   "audio": "",
-   "audio_type": "",
-   "duration": "",
-   "kind": "story",
-   "source": "The Babylon Bee",
-   "person": "The Babylon Bee",
-   "category": "entertainment",
-   "must_see_source": false,
-   "lookback": 14,
-   "seen": "2026-11-30T18:08:00-06:00"
   }
  },
  "released_ids": {
@@ -711,10 +675,118 @@
   "adc1052cd8eabb28": "2026-11-30",
   "e4284a9fcf63d1a2": "2026-11-30",
   "42ce15c07f029afd": "2026-11-30",
-  "c7cf9dff37a911ea": "2026-11-30"
+  "c7cf9dff37a911ea": "2026-11-30",
+  "0fbb5358aedf093c": "2026-11-30",
+  "69df8445c4b2fa33": "2026-11-30",
+  "cddecefb63644dda": "2026-11-30",
+  "580dcc2065957d1e": "2026-11-30",
+  "a29e07e0573cd59a": "2026-11-30"
  },
  "warned": {},
  "feed": [
+  {
+   "id": "0fbb5358aedf093c",
+   "title": "🎥 Andrew Wommack · What Did the Law Bring to Life?",
+   "link": "https://www.youtube.com/shorts/lyY1XMVrEv4",
+   "image": "https://i1.ytimg.com/vi/lyY1XMVrEv4/hqdefault.jpg",
+   "video_id": "lyY1XMVrEv4",
+   "kind": "video",
+   "source": "Andrew Wommack",
+   "person": "Andrew Wommack",
+   "category": "leaders",
+   "must_see_source": false,
+   "lookback": 90,
+   "html": "<p><iframe src=\"https://www.youtube.com/embed/lyY1XMVrEv4\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/lyY1XMVrEv4\"><img src=\"https://i1.ytimg.com/vi/lyY1XMVrEv4/hqdefault.jpg\" alt=\"\"></a></p><p>The Bible says that sin was revived when the Law came. This refers to the sinful nature, not individual acts of sin. Before the Law, the sin nature lay dormant, but when the Law came, it awakened that nature. Learn more about the purpose of the Law on today’s #GospelTruth. Watch here…</p>",
+   "posted": "2026-11-30T22:27:00-06:00"
+  },
+  {
+   "id": "mem-202611302227-636b18226d6343ba",
+   "kind": "memory",
+   "category": "memory",
+   "person": "Memory",
+   "source": "Memory work",
+   "ref": "Deuteronomy 28:2–8",
+   "title": "✏️ Fill in the blanks · Deuteronomy 28:2–8",
+   "link": "https://sdarroh.github.io/good-feed/#mem-202611302227-636b18226d6343ba",
+   "image": "https://sdarroh.github.io/good-feed/cards/memory-blanks.png",
+   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/memory-blanks.png\" alt=\"\"></p><p>And all these blessings shall come upon you and overtake you, because you obey the voice of the LORD _____ God:<br>“Blessed shall you be in the city, and blessed _____ you be in the _______.<br>“Blessed _____ be the fruit of your body, the _______ of your ground and the increase of your _____, the increase of your cattle and the offspring of your ______.<br>“Blessed shall be your ______ and your kneading bowl.<br>“Blessed shall you be when you come in, and _______ shall you be when you go out.<br>“The LORD _____ _____ your enemies who rise _______ you to be defeated before your face; _____ _____ come out against you one way and _____ before you seven ways.<br>“The LORD will command the blessing on you in _____ ___________ and in all to _____ you set your _____, and He _____ bless you in the land which the LORD _____ God is giving you.</p><p><em>— Deuteronomy 28:2–8</em></p><p> </p><p> </p><p> </p><p> </p><p> </p><p> </p><hr><p><strong>↓ Check yourself</strong></p><p>And all these blessings shall come upon you and overtake you, because you obey the voice of the LORD your God:<br>“Blessed shall you be in the city, and blessed shall you be in the country.<br>“Blessed shall be the fruit of your body, the produce of your ground and the increase of your herds, the increase of your cattle and the offspring of your flocks.<br>“Blessed shall be your basket and your kneading bowl.<br>“Blessed shall you be when you come in, and blessed shall you be when you go out.<br>“The LORD will cause your enemies who rise against you to be defeated before your face; they shall come out against you one way and flee before you seven ways.<br>“The LORD will command the blessing on you in your storehouses and in all to which you set your hand, and He will bless you in the land which the LORD your God is giving you.</p><p><em>— Deuteronomy 28:2–8</em></p><p><small>Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved.</small></p>",
+   "posted": "2026-11-30T22:26:00-06:00"
+  },
+  {
+   "id": "69df8445c4b2fa33",
+   "title": "🎬 The Babylon Bee · Christian Man Avoids Lust By Only Shopping At Walmart",
+   "link": "https://babylonbee.com/news/christian-man-avoids-lust-by-only-shopping-at-walmart/",
+   "image": "https://media.babylonbee.com/articles/6b0de5e4026096b0de5e40260a.jpg",
+   "audio": "",
+   "audio_type": "",
+   "kind": "story",
+   "source": "The Babylon Bee",
+   "person": "The Babylon Bee",
+   "category": "entertainment",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b0de5e4026096b0de5e40260a.jpg\" alt=\"\"></p><p>NEWARK, NJ — A local Christian reportedly developed an extraordinary method to keep himself free of lust: shopping exclusively at Walmart.</p><p><a href=\"https://babylonbee.com/news/christian-man-avoids-lust-by-only-shopping-at-walmart/\">Read the full story →</a></p>",
+   "posted": "2026-11-30T22:25:00-06:00"
+  },
+  {
+   "id": "mem-202611302227-10e29578bc118544",
+   "kind": "memory",
+   "category": "memory",
+   "person": "Memory",
+   "source": "Memory work",
+   "ref": "Isaiah 58:6–9a",
+   "title": "📖 Isaiah 58:6–9a",
+   "link": "https://sdarroh.github.io/good-feed/#mem-202611302227-10e29578bc118544",
+   "image": "https://sdarroh.github.io/good-feed/cards/memory-verse.png",
+   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/memory-verse.png\" alt=\"\"></p><p>“Is this not the fast that I have chosen:<br>To loose the bonds of wickedness,<br>To undo the heavy burdens,<br>To let the oppressed go free,<br>And that you break every yoke?<br>Is it not to share your bread with the hungry,<br>And that you bring to your house the poor who are cast out;<br>When you see the naked, that you cover him,<br>And not hide yourself from your own flesh?<br>Then your light shall break forth like the morning,<br>Your healing shall spring forth speedily,<br>And your righteousness shall go before you;<br>The glory of the LORD shall be your rear guard.<br>Then you shall call, and the LORD will answer;<br>You shall cry, and He will say, ‘Here I am.’</p><p><em>— Isaiah 58:6–9a</em></p><p><small>Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved.</small></p>",
+   "posted": "2026-11-30T22:24:00-06:00"
+  },
+  {
+   "id": "cddecefb63644dda",
+   "title": "🎥 Andrew Wommack · David vs. Goliath: How Tall Was the Giant? #shorts",
+   "link": "https://www.youtube.com/shorts/cOR_iwJ9w4U",
+   "image": "https://i4.ytimg.com/vi/cOR_iwJ9w4U/hqdefault.jpg",
+   "video_id": "cOR_iwJ9w4U",
+   "kind": "video",
+   "source": "Andrew Wommack",
+   "person": "Andrew Wommack",
+   "category": "leaders",
+   "must_see_source": false,
+   "lookback": 90,
+   "html": "<p><iframe src=\"https://www.youtube.com/embed/cOR_iwJ9w4U\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/cOR_iwJ9w4U\"><img src=\"https://i4.ytimg.com/vi/cOR_iwJ9w4U/hqdefault.jpg\" alt=\"\"></a></p><p>A simple height comparison makes the David and Goliath story vivid: Goliath at 9&#x27;6&quot;, David perhaps around 5&#x27;, and one perspective-shifting moment that makes the scene come alive. Watch the full video here: 👉 https://l.awmi.net/Stay-Full-of-God26-06 #DavidAndGoliath #BibleStories #BiblicalHistory…</p>",
+   "posted": "2026-11-30T22:23:00-06:00"
+  },
+  {
+   "id": "580dcc2065957d1e",
+   "title": "🎬 The Babylon Bee · 10 Ways To Save Money On Christmas Gifts This Year",
+   "link": "https://babylonbee.com/news/10-ways-to-save-money-on-christmas-gifts-this-year/",
+   "image": "https://media.babylonbee.com/articles/6b0df3dbef70a6b0df3dbef70b.jpg",
+   "audio": "",
+   "audio_type": "",
+   "kind": "story",
+   "source": "The Babylon Bee",
+   "person": "The Babylon Bee",
+   "category": "entertainment",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b0df3dbef70a6b0df3dbef70b.jpg\" alt=\"\"></p><p>Christmas is supposed to be the season of giving, but often it feels like the season of taking (money out of your wallet). It doesn&#x27;t have to be that way.</p><p><a href=\"https://babylonbee.com/news/10-ways-to-save-money-on-christmas-gifts-this-year/\">Read the full story →</a></p>",
+   "posted": "2026-11-30T22:22:00-06:00"
+  },
+  {
+   "id": "a29e07e0573cd59a",
+   "title": "🎥 Andrew Wommack · Your Self-Image Shapes Your Success: Change How You See Yourself #shorts",
+   "link": "https://www.youtube.com/shorts/N54i5SHtE74",
+   "image": "https://i3.ytimg.com/vi/N54i5SHtE74/hqdefault.jpg",
+   "video_id": "N54i5SHtE74",
+   "kind": "video",
+   "source": "Andrew Wommack",
+   "person": "Andrew Wommack",
+   "category": "leaders",
+   "must_see_source": false,
+   "lookback": 90,
+   "html": "<p><iframe src=\"https://www.youtube.com/embed/N54i5SHtE74\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/N54i5SHtE74\"><img src=\"https://i3.ytimg.com/vi/N54i5SHtE74/hqdefault.jpg\" alt=\"\"></a></p><p>The picture you hold of yourself can shape your choices and limit your potential. Proverbs 23:7 reminds us that what we believe in our hearts influences who we become. Watch the full video here: 👉 https://l.awmi.net/Stay-Full-of-God26-06 #SelfImage #Mindset #PersonalGrowth #Proverbs</p>",
+   "posted": "2026-11-30T22:21:00-06:00"
+  },
   {
    "id": "c7cf9dff37a911ea",
    "title": "🎥 Tim Tebow · While You Shop On Cyber Monday",
@@ -2845,106 +2917,10 @@
    "lookback": 90,
    "html": "<p><iframe src=\"https://www.youtube.com/embed/ltJvb2UUSHY\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/ltJvb2UUSHY\"><img src=\"https://i1.ytimg.com/vi/ltJvb2UUSHY/hqdefault.jpg\" alt=\"\"></a></p><p>&quot;For God so loved the world that he gave his one and only Son, that whoever believes in him shall not perish but have eternal life.&quot; - John 3:16 🎙️: The George Janko Show</p>",
    "posted": "2026-11-25T10:25:00-06:00"
-  },
-  {
-   "id": "mem-202611251029-9134d1b409a601a2",
-   "kind": "memory",
-   "category": "memory",
-   "person": "Memory",
-   "source": "Memory work",
-   "ref": "Deuteronomy 28:2–8",
-   "title": "📖 Deuteronomy 28:2–8",
-   "link": "https://sdarroh.github.io/good-feed/#mem-202611251029-9134d1b409a601a2",
-   "image": "https://sdarroh.github.io/good-feed/cards/memory-verse.png",
-   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/memory-verse.png\" alt=\"\"></p><p>And all these blessings shall come upon you and overtake you, because you obey the voice of the LORD your God:<br>“Blessed shall you be in the city, and blessed shall you be in the country.<br>“Blessed shall be the fruit of your body, the produce of your ground and the increase of your herds, the increase of your cattle and the offspring of your flocks.<br>“Blessed shall be your basket and your kneading bowl.<br>“Blessed shall you be when you come in, and blessed shall you be when you go out.<br>“The LORD will cause your enemies who rise against you to be defeated before your face; they shall come out against you one way and flee before you seven ways.<br>“The LORD will command the blessing on you in your storehouses and in all to which you set your hand, and He will bless you in the land which the LORD your God is giving you.</p><p><em>— Deuteronomy 28:2–8</em></p><p><small>Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved.</small></p>",
-   "posted": "2026-11-25T10:24:00-06:00"
-  },
-  {
-   "id": "42ec178d4144951f",
-   "title": "🎥 Vlad Savchuk · How to overcome recurring sin",
-   "link": "https://www.youtube.com/shorts/Hi1BpXv1RgM",
-   "image": "https://i1.ytimg.com/vi/Hi1BpXv1RgM/hqdefault.jpg",
-   "video_id": "Hi1BpXv1RgM",
-   "kind": "video",
-   "source": "Vlad Savchuk",
-   "person": "Vlad Savchuk",
-   "category": "leaders",
-   "must_see_source": false,
-   "lookback": 90,
-   "html": "<p><iframe src=\"https://www.youtube.com/embed/Hi1BpXv1RgM\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/Hi1BpXv1RgM\"><img src=\"https://i1.ytimg.com/vi/Hi1BpXv1RgM/hqdefault.jpg\" alt=\"\"></a></p><p>How to overcome recurring sin ____________ Subscribe to my YouTube channels: https://youtube.com/@vladhungrygen?si=nPd7k9k7U6qQp0bK https://youtube.com/@vladsguidedprayer?si=eVM_p6Ed4q6S6tdv https://youtube.com/@vladsavchukespanol?si=Vdpb-bJ4t4-5HgpW…</p>",
-   "posted": "2026-11-25T10:23:00-06:00"
-  },
-  {
-   "id": "11c50ce14bdddbe8",
-   "title": "☀️ Crosswalk · School Community Honors Former Custodian With a Recognition Few Ever Receive",
-   "link": "https://www.crosswalk.com/headlines/topics/positive-stories/school-names-elementary-after-beloved-former-custodian.html",
-   "image": "https://media.swncdn.com/via/images/cms-admin/2026/11/25/98036/98036-godupdate-article-images---2026-11-25t085832_source_file.png",
-   "audio": "",
-   "audio_type": "",
-   "kind": "story",
-   "source": "Crosswalk",
-   "person": "Crosswalk",
-   "category": "news",
-   "must_see_source": false,
-   "lookback": 14,
-   "html": "<p><img src=\"https://media.swncdn.com/via/images/cms-admin/2026/11/25/98036/98036-godupdate-article-images---2026-11-25t085832_source_file.png\" alt=\"\"></p><p>Marilyn Hampton spent 39 years serving students and staff in the Aubrey Independent School District, doing far more than keeping the halls clean. Now the Texas district is honoring her decades of kindness, hard work, and encouragement by naming a new elementary school Marilyn Hampton Elementary.</p><p><a href=\"https://www.crosswalk.com/headlines/topics/positive-stories/school-names-elementary-after-beloved-former-custodian.html\">Read the full story →</a></p>",
-   "posted": "2026-11-25T10:22:00-06:00"
-  },
-  {
-   "id": "vine-2026-11-25",
-   "kind": "devotional",
-   "category": "devotional",
-   "person": "The True Vine",
-   "source": "The True Vine",
-   "title": "🌿 The True Vine · Day 25: Even as I Have Loved You",
-   "link": "https://media.sabda.org/alkitab-12/ccel/m/murray/true_vin/vine28.htm",
-   "image": "https://sdarroh.github.io/good-feed/cards/vine-25.png",
-   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/vine-25.png\" alt=\"\"></p>\n<p><em>This is My Commandment, That Ye Love One Another, Even as I Have Loved You</em>--John 15:12 <br> <br> This is the second time our Lord uses the expression--<em>Even as I.</em> The first time it was of His relation to the Father, keeping His commandments, and abiding in His love. Even so we are to keep Christ's commandments, and abide in His love. The second time He speaks of His relation to us as the rule of our love to our brethren: \"Love one another, as I have loved you.\" In each case His disposition and conduct is to be the law for ours. It is again the truth we have more than once insisted on--perfect likeness between the Vine and the branch.<br> <em>Even as I</em>--But is it not a vain thing to imagine that we can keep His commandments, and love the brethren, even as He kept His Father's, and as He loved us? And must not the attempt end in failure and discouragement? Undoubtedly, if we seek to carry out the injunction in our strength, or without a full apprehension of the truth of the Vine and its branches. But if we understand that the \"even as I\" is just the one great lesson of the parable, the one continual language of the Vine to the branch, we shall see that it is not the question of what we feel able to accomplish, but of what Christ is able to work in us. These high and holy commands--\"Obey, even as I! Love, even as I\"--are just meant to bring us to the consciousness of our impotence, and through that to waken us to the need and the beauty and the sufficiency of what is provided for us in the Vine. We shall begin to hear the Vine speaking every moment to the branch: \"Even as I. Even as I: My life is your life; and have a share in all My fullness; the Spirit in you, and the fruit that comes from you, is all just the same as in Me. Be not afraid, but let your faith grasp each \"Even as I\" as the divine assurance that because I live in you, you may and can live like Me.\"<br> But why, if this really be the meaning of the parable, if this really be the life a branch may live,who do so few realize it? Because they do not know the heavenly mystery of the Vine. They know much of the parable and its beautiful lessons. But the hidden spiritual mystery of the Vine in His divine omnipotence and nearness, bearing and supplying them all the day--this they do not know, because they have not waited on God's Spirit to reveal it to them.<br> <em>Love one another, even as I have loved you</em>--\"Ye, even as I.\" How are we to begin if we are really to learn the mystery? With the confession that we need to be brought to an entirely new mode of life, because we have never yet known Christ as the Vine in the completeness of His quickening and transforming power. With the surrender to be cleansed from all that is of self, and detached from all that is in the world, to live only and wholly as Christ lived for the glory of the Father. And then with the faith that this \"even as I\" is in very deed what Christ is ready to make true, the very life the Vine will maintain in the branch wholly dependent upon Him.<br> <em>Even as I.</em> Ever again it is, my blessed Lord, as the Vine, so the branch--one life, one spirit, one obedience, one joy, one love.<br> Lord Jesus,<em> in the faith that Thou art my Vine, and that I am Thy branch,</em> I accept Thy command as a promise, and take Thy \"even as I\" as the simple revelation of what Thou dost work in me. Yea, Lord, as Thou hast loved, I will love.</p>\n<p><small>Andrew Murray, <em>The True Vine</em> (1898), day 25 of 31. Public domain. <a href=\"https://media.sabda.org/alkitab-12/ccel/m/murray/true_vin/vine28.htm\">Source</a></small></p>",
-   "posted": "2026-11-25T06:25:00-06:00"
-  },
-  {
-   "id": "spurgeon-2026-11-25",
-   "kind": "devotional",
-   "category": "devotional",
-   "person": "Spurgeon",
-   "source": "Spurgeon",
-   "title": "🌅 Morning and Evening · November 25: \"To preach deliverance to the captives.\"",
-   "link": "https://www.blueletterbible.org/devotionals/me/view.cfm?Time=am&doy=329",
-   "image": "https://sdarroh.github.io/good-feed/cards/spurgeon.png",
-   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/spurgeon.png\" alt=\"\"></p><blockquote><p>&quot;To preach deliverance to the captives.&quot;<br><em>— Luke 4:18</em></p></blockquote><p>None but Jesus can give deliverance to captives. Real liberty cometh from him only. It is a liberty righteously bestowed; for the Son, who is Heir of all things, has a right to make men free. The saints honour the justice of God, which now secures their salvation. It is a liberty which has been dearly purchased. Christ speaks it by his power, but he bought it by his blood. He makes thee free, but it is by his own bonds. Thou goest clear, because he bare thy burden for thee: thou art set at liberty, because he has suffered in thy stead. But, though dearly purchased, he freely gives it. Jesus asks nothing of us as a preparation for this liberty. He finds us sitting in sackcloth and ashes, and bids us put on the beautiful array of freedom; he saves us just as we are, and all without our help or merit. When Jesus sets free, the liberty is perpetually entailed; no chains can bind again. Let the Master say to me, &quot;Captive, I have delivered thee,&quot; and it is done forever. Satan may plot to enslave us, but if the Lord be on our side, whom shall we fear? The world, with its temptations, may seek to ensnare us, but mightier is he who is for us than all they who be against us. The machinations of our own deceitful hearts may harass and annoy us, but he who hath begun the good work in us will carry it on and perfect it to the end. The foes of God and the enemies of man may gather their hosts together, and come with concentrated fury against us, but if God acquitteth, who is he that condemneth? Not more free is the eagle which mounts to his rocky eyrie, and afterwards outsoars the clouds, than the soul which Christ hath delivered. If we are no more under the law, but free from its curse, let our liberty be practically exhibited in our serving God with gratitude and delight. &quot;I am thy servant, and the son of thine handmaid: thou hast loosed my bonds.&quot; &quot;Lord, what wilt thou have me to do?&quot;</p><p><small>C. H. Spurgeon, <em>Morning and Evening</em> (1865–68), morning reading. Public domain, text from CCEL.</small></p>",
-   "posted": "2026-11-25T06:24:00-06:00"
-  },
-  {
-   "id": "votd-2026-11-25",
-   "kind": "devotional",
-   "category": "devotional",
-   "person": "Verse of the Day",
-   "source": "Verse of the Day",
-   "title": "☀️ Verse of the Day · Colossians 3:17",
-   "link": "https://www.biblegateway.com/passage/?search=Colossians%203%3A17&amp;version=NKJV",
-   "image": "https://sdarroh.github.io/good-feed/cards/votd.png",
-   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/votd.png\" alt=\"\"></p><blockquote><p>And whatever you do in word or deed, do all in the name of the Lord Jesus, giving thanks to God the Father through Him.</p></blockquote><p><em>— Colossians 3:17 (NKJV)</em></p><p><small>Verse of the Day from <a href=\"https://www.biblegateway.com\">BibleGateway.com</a>.</small></p>",
-   "posted": "2026-11-25T06:23:00-06:00"
-  },
-  {
-   "id": "d6769e3b19225064",
-   "title": "🌍 Mission Network News · “I would never renounce my faith”: A testimony of courage in Libya",
-   "link": "https://www.mnnonline.org/news/i-would-never-renounce-my-faith-a-testimony-of-courage-in-libya/",
-   "image": "https://www.mnnonline.org/wp-content/uploads/2026/11/Tripoli_Skyline_edit-300x224.jpg",
-   "audio": "",
-   "audio_type": "",
-   "kind": "story",
-   "source": "Mission Network News",
-   "person": "Mission Network News",
-   "category": "missions",
-   "must_see_source": false,
-   "lookback": 14,
-   "html": "<p><img src=\"https://www.mnnonline.org/wp-content/uploads/2026/11/Tripoli_Skyline_edit-300x224.jpg\" alt=\"\"></p><p>Libya (MNN) — For many North African Christians, traveling abroad in search of work comes with significant risks. The recent death of an Egyptian church deacon highlights the dangers facing Christian migrant workers in Libya. Milad Malak served as a deacon at his church in Egypt. In September, he…</p><p><a href=\"https://www.mnnonline.org/news/i-would-never-renounce-my-faith-a-testimony-of-courage-in-libya/\">Read the full story →</a></p>",
-   "posted": "2026-11-25T06:22:00-06:00"
   }
  ],
  "vine_last": "2026-11-30",
- "last_memory_ref": "Psalm 23",
+ "last_memory_ref": "Deuteronomy 28:2–8",
  "votd_last": "2026-11-30",
  "spurgeon_last": "2026-11-30"
 }
