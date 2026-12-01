@@ -159,7 +159,6 @@
   }
  },
  "batches_done": [
-  "2026-11-26@12",
   "2026-11-26@15",
   "2026-11-26@18",
   "2026-11-26@21",
@@ -188,26 +187,10 @@
   "2026-11-30@18",
   "2026-11-30@21",
   "2026-12-01@6",
-  "2026-12-01@9"
+  "2026-12-01@9",
+  "2026-12-01@12"
  ],
  "pool": {
-  "c1324199cf04446e": {
-   "id": "c1324199cf04446e",
-   "title": "Nvidia Excitedly Welcomes New CEO Jesús Huárez",
-   "link": "https://babylonbee.com/news/nvidia-excitedly-welcomes-new-ceo-jess-hurez/",
-   "published": "Tue, 17 Nov 2026 12:16:44 -0500",
-   "summary": "<img src=\"https://media.babylonbee.com/articles/6afc8b481ebd16afc8b481ebd2.jpg\" width=\"400\" style=\"width: 100%; max-width: 400px;\"><p>SANTA CLARA, CA — Just one week after ousting founder Jensen Huang, the board of Nvidia excitedly announced the hiring of its new CEO, Jesús Huárez.</p>",
-   "image": "https://media.babylonbee.com/articles/6afc8b481ebd16afc8b481ebd2.jpg",
-   "audio": "",
-   "audio_type": "",
-   "kind": "story",
-   "source": "The Babylon Bee",
-   "person": "The Babylon Bee",
-   "category": "entertainment",
-   "must_see_source": false,
-   "lookback": 14,
-   "seen": "2026-11-17T12:36:00-06:00"
-  },
   "81e16a7f683f94a1": {
    "id": "81e16a7f683f94a1",
    "title": "Mom Looks Forward To Taking A Break From Her Usual Week Of Cooking And Cleaning For Special Week Of Thanksgiving Cooking And Cleaning",
@@ -275,6 +258,24 @@
    "must_see_source": false,
    "lookback": 14,
    "seen": "2026-11-18T16:07:00-06:00"
+  },
+  "bb3b001612b64198": {
+   "id": "bb3b001612b64198",
+   "title": "Ms. Rachel To Now Be Broadcast Exclusively On Al Jazeera",
+   "link": "https://babylonbee.com/news/ms-rachel-to-now-be-broadcast-exclusively-on-al-jazeera/",
+   "published": "Tue, 01 Dec 2026 12:54:31 -0500",
+   "summary": "<img src=\"https://media.babylonbee.com/articles/6b0f09c107a9d6b0f09c107a9e.jpg\" width=\"400\" style=\"width: 100%; max-width: 400px;\"><p>DOHA — In a major announcement that had long been expected by insiders throughout the media industry, YouTube star Ms. Rachel signed a lucrative agreement for her show to now be broadcast exclusively on Al Jazeera.</p>",
+   "image": "https://media.babylonbee.com/articles/6b0f09c107a9d6b0f09c107a9e.jpg",
+   "audio": "",
+   "audio_type": "",
+   "duration": "",
+   "kind": "story",
+   "source": "The Babylon Bee",
+   "person": "The Babylon Bee",
+   "category": "entertainment",
+   "must_see_source": false,
+   "lookback": 14,
+   "seen": "2026-12-01T12:39:00-06:00"
   }
  },
  "released_ids": {
@@ -689,10 +690,75 @@
   "280f49bad2045de1": "2026-12-01",
   "44994d9a7c5fabc4": "2026-12-01",
   "41bbf8d2f0779af7": "2026-12-01",
-  "5a3b78d169a09ff6": "2026-12-01"
+  "5a3b78d169a09ff6": "2026-12-01",
+  "c8756f1a9648aa92": "2026-12-01",
+  "c2130f9d35b089f8": "2026-12-01",
+  "b2f297cb88c4424a": "2026-12-01",
+  "5da3f36902c81ef2": "2026-12-01"
  },
  "warned": {},
  "feed": [
+  {
+   "id": "c8756f1a9648aa92",
+   "title": "☀️ K-LOVE · Twenty-Two Cars. One Prayer. (+Podcast)",
+   "link": "https://www.klove.com/news/god-stories/twenty-two-cars-one-prayer-andpodcast-58981",
+   "image": "https://cdn.klove.inc/news/124153/124153.webp",
+   "scraped": true,
+   "kind": "story",
+   "source": "K-LOVE",
+   "person": "K-LOVE",
+   "category": "news",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://cdn.klove.inc/news/124153/124153.webp\" alt=\"\"></p><p>Positive Encouraging K-LOVE</p><p><a href=\"https://www.klove.com/news/god-stories/twenty-two-cars-one-prayer-andpodcast-58981\">Read the full story →</a></p>",
+   "posted": "2026-12-01T12:39:00-06:00"
+  },
+  {
+   "id": "c2130f9d35b089f8",
+   "title": "🎥 Ashley & Carlie Terradez · Your generosity doesn't just change the lives of others—it changes yours, too! ❤️",
+   "link": "https://www.youtube.com/shorts/pdz4Wn8JPxc",
+   "image": "https://i1.ytimg.com/vi/pdz4Wn8JPxc/hqdefault.jpg",
+   "video_id": "pdz4Wn8JPxc",
+   "kind": "video",
+   "source": "Ashley & Carlie Terradez",
+   "person": "Terradez",
+   "category": "leaders",
+   "must_see_source": false,
+   "lookback": 90,
+   "html": "<p><iframe src=\"https://www.youtube.com/embed/pdz4Wn8JPxc\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/pdz4Wn8JPxc\"><img src=\"https://i1.ytimg.com/vi/pdz4Wn8JPxc/hqdefault.jpg\" alt=\"\"></a></p><p>Jesus said, “It is more blessed to give than to receive.” (Acts 20:35) When we give, we honor the Lord with our finances and become a part of what He is doing around the world. God is a generous God, and He has called us to be generous people! Every seed sown into Terradez Ministries helps us…</p>",
+   "posted": "2026-12-01T12:38:00-06:00"
+  },
+  {
+   "id": "b2f297cb88c4424a",
+   "title": "☀️ Crosswalk · Struggling Mom Reaches the Checkout—Then a Cashier’s Unexpected Kindness Leaves Her in Tears",
+   "link": "https://www.crosswalk.com/headlines/topics/positive-stories/cashier-pays-for-struggling-moms-groceries.html",
+   "image": "https://media.swncdn.com/via/images/cms-admin/2026/12/01/101583/101583-godupdate-article-images---2026-12-01t095135_source_file.png",
+   "audio": "",
+   "audio_type": "",
+   "kind": "story",
+   "source": "Crosswalk",
+   "person": "Crosswalk",
+   "category": "news",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://media.swncdn.com/via/images/cms-admin/2026/12/01/101583/101583-godupdate-article-images---2026-12-01t095135_source_file.png\" alt=\"\"></p><p>Gina Coleman was preparing to leave the grocery store empty-handed when she discovered her gift cards were for a different retailer. Remembering her own childhood financial struggles, cashier Ada Everingham quietly paid the $150 grocery bill, giving the grateful mother a beautiful reminder that…</p><p><a href=\"https://www.crosswalk.com/headlines/topics/positive-stories/cashier-pays-for-struggling-moms-groceries.html\">Read the full story →</a></p>",
+   "posted": "2026-12-01T12:37:00-06:00"
+  },
+  {
+   "id": "5da3f36902c81ef2",
+   "title": "☀️ K-LOVE · Making God's Word Sing: 'The Music Bible' (+Podcast)",
+   "link": "https://www.klove.com/news/god-stories/making-gods-word-sing-the-music-bible-andpodcast-59487",
+   "image": "https://cdn.klove.inc/news/128009/128009.webp",
+   "scraped": true,
+   "kind": "story",
+   "source": "K-LOVE",
+   "person": "K-LOVE",
+   "category": "news",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://cdn.klove.inc/news/128009/128009.webp\" alt=\"\"></p><p>Positive Encouraging K-LOVE</p><p><a href=\"https://www.klove.com/news/god-stories/making-gods-word-sing-the-music-bible-andpodcast-59487\">Read the full story →</a></p>",
+   "posted": "2026-12-01T12:36:00-06:00"
+  },
   {
    "id": "5a3b78d169a09ff6",
    "title": "☀️ Crosswalk · After Fire Damages Her Home, Neighbors Rally Around the Woman Known for Spreading Holiday Joy",
@@ -2856,72 +2922,10 @@
    "lookback": 14,
    "html": "<p><img src=\"https://media.babylonbee.com/articles/6b070aebb2dce6b070aebb2dcf.jpg\" alt=\"\"></p><p>U.S. — After the U.S. Army detonated five tons of lead azide this morning, the nation breathed a deep sigh of relief as the resulting toxic cloud was blown toward Ohio.</p><p><a href=\"https://babylonbee.com/news/nation-breathes-sigh-of-relief-as-toxic-lead-cloud-to-only-wind-up-covering-ohio/\">Read the full story →</a></p>",
    "posted": "2026-11-25T18:03:00-06:00"
-  },
-  {
-   "id": "6718a906509e8ae9",
-   "title": "🎧 24 min · Kirk Cameron · Boys Will Find a Father Figure. The Question Is Who Ep 226",
-   "link": "https://thekirkcameronshow.podbean.com/e/episode-226/",
-   "image": "https://pbcdn1.podbean.com/imglogo/image-logo/21805283/32212341d949dffc8409335ac74fb55d.png",
-   "audio": "https://mgln.ai/e/p671818/mcdn.podbean.com/mf/web/pyrmhsxn5q33g8fy/e226_KCS.mp3",
-   "audio_type": "audio/mpeg",
-   "kind": "listen",
-   "show": "The Kirk Cameron Show",
-   "source": "Kirk Cameron",
-   "person": "Kirk Cameron",
-   "category": "leaders",
-   "must_see_source": false,
-   "lookback": 14,
-   "html": "<p><img src=\"https://pbcdn1.podbean.com/imglogo/image-logo/21805283/32212341d949dffc8409335ac74fb55d.png\" alt=\"\"></p><p><em>The Kirk Cameron Show · 24 min</em></p><p><strong>▶ 90-second preview</strong> (from 8:23)</p><p><audio controls preload=\"none\" src=\"https://sdarroh.github.io/good-feed/clips/20261125-37f9ab856a1abf7d.mp3\"></audio></p><p>What does a father actually give his son? It&#x27;s more than paying the bills, and it&#x27;s more than just being around. A dad teaches a boy how to become a man. When that dad isn&#x27;t there, a boy goes looking for someone else to show him, even if that someone leads him into a gang.</p><p>James brought me the research he&#x27;s been digging into for his show Real Men, and the numbers stopped me cold. Young men who grow up without a father at home are more than twice as likely to end up behind bars. We hear from former gang members who put it plainly: every guy in the crew was missing a dad. Then we look at how Paul became a father to Timothy, and why your kids are always playing follow the leader.</p><p>Red Truck Men: https://redtruckmen.org</p><p>Alliance Defending Freedom: https://JoinADF.com/Kirk</p><p>Sign up for Kirk&#x27;s newsletter: https://kirkcameron.beehiiv.com/subsc...</p><p>Want to partner with Kirk?: https://www.kirkcameron.com/advertise</p><p>Editing and production services provided by thepodcastupload.com</p><p>#KirkCameron #TheKirkCameronShow #Fatherhood #FatherlessGeneration #BiblicalManhood #RealMen #FatherFigure #RaisingBoys #ChristianParenting #FaithAndFamily #Proverbs22 #Ephesians6 #ChristianPodcast #FaithAndCulture</p><p><a href=\"https://mgln.ai/e/p671818/mcdn.podbean.com/mf/web/pyrmhsxn5q33g8fy/e226_KCS.mp3\">▶ Play the full episode (24 min)</a></p>",
-   "posted": "2026-11-25T15:20:00-06:00"
-  },
-  {
-   "id": "b6f151879a4b7cb6",
-   "title": "🌍 Free Burma Rangers · Our Faith Cannot Be Broken: The Bombing and Reclaiming of a Karenni Church",
-   "link": "https://www.freeburmarangers.org/post/our-faith-cannot-be-broken-the-bombing-and-reclaiming-of-a-karenni-church",
-   "image": "https://static.wixstatic.com/media/b5a899_75b8fd25ee01404b95ffd68d6ae792a6~mv2.jpg/v1/fit/w_1000,h_1000,al_c,q_80/file.png",
-   "audio": "",
-   "audio_type": "",
-   "kind": "story",
-   "source": "Free Burma Rangers",
-   "person": "Free Burma Rangers",
-   "category": "missions",
-   "must_see_source": false,
-   "lookback": 60,
-   "html": "<p><img src=\"https://static.wixstatic.com/media/b5a899_75b8fd25ee01404b95ffd68d6ae792a6~mv2.jpg/v1/fit/w_1000,h_1000,al_c,q_80/file.png\" alt=\"\"></p><p>Canaan Baptist Church as previously displaced villagers return for a church service. Across Burma, the constant threat of airstrikes, landmines, and ground assaults by the Burma Army causes great fear among the civilian population. Teachers struggle to maintain classrooms. Parents try to subdue the…</p><p><a href=\"https://www.freeburmarangers.org/post/our-faith-cannot-be-broken-the-bombing-and-reclaiming-of-a-karenni-church\">Read the full story →</a></p>",
-   "posted": "2026-11-25T15:19:00-06:00"
-  },
-  {
-   "id": "e5ccdf44b358aee3",
-   "title": "🏛️ Faithwire · Her Parents Gave Up Two Children to Save Their Lives: Then God Changed Everything",
-   "link": "https://www.faithwire.com/2026/11/25/her-parents-gave-up-two-children-to-save-their-lives-then-god-changed-everything/",
-   "image": "https://www.faithwire.com/wp-content/uploads/2026/11/Screenshot-2026-11-25-at-1.59.43-PM-1024x513.jpg",
-   "audio": "",
-   "audio_type": "",
-   "kind": "story",
-   "source": "Faithwire",
-   "person": "Faithwire",
-   "category": "politics",
-   "must_see_source": false,
-   "lookback": 14,
-   "html": "<p><img src=\"https://www.faithwire.com/wp-content/uploads/2026/11/Screenshot-2026-11-25-at-1.59.43-PM-1024x513.jpg\" alt=\"\"></p><p>Miquette McMahon’s mission to educate young Haitians and spread the Gospel began decades ago, when she faced severe poverty and learned firsthand what it means to suffer. McMahon, founder of Teach Haiti , an organization that provides holistic education to kids in Haiti, told CBN News she grew up…</p><p><a href=\"https://www.faithwire.com/2026/11/25/her-parents-gave-up-two-children-to-save-their-lives-then-god-changed-everything/\">Read the full story →</a></p>",
-   "posted": "2026-11-25T15:18:00-06:00"
-  },
-  {
-   "id": "mem-202611251520-06bf0b31a8d0a376",
-   "kind": "memory",
-   "category": "memory",
-   "person": "Memory",
-   "source": "Memory work",
-   "ref": "Isaiah 58:6–9a",
-   "title": "✏️ Fill in the blanks · Isaiah 58:6–9a",
-   "link": "https://sdarroh.github.io/good-feed/#mem-202611251520-06bf0b31a8d0a376",
-   "image": "https://sdarroh.github.io/good-feed/cards/memory-blanks.png",
-   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/memory-blanks.png\" alt=\"\"></p><p>“Is this not the _____ that I _____ chosen:<br>To loose the bonds of __________,<br>To undo the heavy burdens,<br>To let the _________ go free,<br>And that you break every yoke?<br>Is it not to _____ your _____ with the hungry,<br>And that you bring to your house the poor who are cast out;<br>_____ you see the naked, that you cover him,<br>And not hide ________ from your own _____?<br>_____ _____ light _____ break _____ like the morning,<br>Your _______ shall spring _____ speedily,<br>And your _____________ shall go ______ you;<br>The _____ of the LORD shall be your rear guard.<br>Then you shall _____, and the LORD will answer;<br>You shall cry, and He will say, ‘_____ I am.’</p><p><em>— Isaiah 58:6–9a</em></p><p> </p><p> </p><p> </p><p> </p><p> </p><p> </p><hr><p><strong>↓ Check yourself</strong></p><p>“Is this not the fast that I have chosen:<br>To loose the bonds of wickedness,<br>To undo the heavy burdens,<br>To let the oppressed go free,<br>And that you break every yoke?<br>Is it not to share your bread with the hungry,<br>And that you bring to your house the poor who are cast out;<br>When you see the naked, that you cover him,<br>And not hide yourself from your own flesh?<br>Then your light shall break forth like the morning,<br>Your healing shall spring forth speedily,<br>And your righteousness shall go before you;<br>The glory of the LORD shall be your rear guard.<br>Then you shall call, and the LORD will answer;<br>You shall cry, and He will say, ‘Here I am.’</p><p><em>— Isaiah 58:6–9a</em></p><p><small>Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved.</small></p>",
-   "posted": "2026-11-25T15:17:00-06:00"
   }
  ],
  "vine_last": "2026-12-01",
- "last_memory_ref": "Isaiah 55:8–11",
+ "last_memory_ref": "Psalm 91",
  "votd_last": "2026-12-01",
  "spurgeon_last": "2026-12-01"
 }
