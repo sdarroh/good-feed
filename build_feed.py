@@ -685,6 +685,20 @@ def passage_html(p: dict, transform=lambda t: html.escape(t)) -> str:
     return "".join("<p>" + "<br>".join(transform(line) for line in st) + "</p>" for st in p["stanzas"])
 
 
+# Words never blanked: articles, prepositions, conjunctions, pronouns, helper verbs and the like.
+FUNCTION_WORDS = set("""
+a an the and but or nor for yet so of in on at by to from with without into unto upon onto over under
+through throughout before after above below beneath beside besides among against about around toward
+towards within until till as than that which who whom whose what whatever when whenever where wherever
+while whether if because though although lest not no also even then there here thus therefore very
+too just only i me my mine myself you your yours yourself yourselves he him his himself she her hers
+herself it its itself we us our ours ourselves they them their theirs themselves thy thee thou thine ye
+is am are was were be been being have has had having do does did shall will should would may might
+can could must let this these those all any each every some such own both either neither much many more
+most other another one yea o oh lo amen
+""".split())
+
+
 def memory_post(p: dict, style: str, now: datetime, base: str, notice: str, rng) -> dict:
     gap = "<p>\u00a0</p>" * 6
     check = "<hr><p><strong>\u2193 Check yourself</strong></p>"
@@ -692,8 +706,14 @@ def memory_post(p: dict, style: str, now: datetime, base: str, notice: str, rng)
     ref_line = f"<p><em>\u2014 {html.escape(ref)}</em></p>"
     if style == "blanks":
         def blank(t):
-            return html.escape(WORD.sub(lambda m: "_" * max(5, len(m.group(1)))
-                                        if len(m.group(1)) >= 4 and rng.random() < 0.33 else m.group(1), t))
+            # only "content" words (nouns, verbs, adjectives) get blanked
+            def one(m):
+                w = m.group(1)
+                base = re.sub(r"[\u2019']s?$", "", w).lower()
+                if base in FUNCTION_WORDS or len(base) < 3 or rng.random() >= 0.4:
+                    return w
+                return "_" * max(5, len(w))
+            return html.escape(WORD.sub(one, t))
         title = f"\u270F\uFE0F Fill in the blanks \u00b7 {ref}"
         body = passage_html(p, blank) + ref_line + gap + check + passage_html(p) + ref_line
     elif style == "recite":
