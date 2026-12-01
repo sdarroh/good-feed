@@ -159,7 +159,6 @@
   }
  },
  "batches_done": [
-  "2026-11-25@18",
   "2026-11-25@21",
   "2026-11-26@6",
   "2026-11-26@9",
@@ -188,39 +187,10 @@
   "2026-11-30@6",
   "2026-11-30@9",
   "2026-11-30@12",
-  "2026-11-30@15"
+  "2026-11-30@15",
+  "2026-11-30@18"
  ],
  "pool": {
-  "e8f6d6bee5443cc9": {
-   "id": "e8f6d6bee5443cc9",
-   "title": "8 Laws Congress Will Pass When The Democrats Take Over In 2027",
-   "link": "https://babylonbee.com/news/8-laws-congress-will-pass-when-the-democrats-take-over-in-2027/",
-   "published": "Mon, 16 Nov 2026 17:17:07 -0500",
-   "summary": "<img src=\"https://media.babylonbee.com/articles/6afb76c1ad3886afb76c1ad389.jpg\" width=\"400\" style=\"width: 100%; max-width: 400px;\"><p>The Democrats will be back in control of Congress in January, but what are they planning? We spoke with top Democratic strategists to find out, and the answers may surprise you.</p>",
-   "image": "https://media.babylonbee.com/articles/6afb76c1ad3886afb76c1ad389.jpg",
-   "audio": "",
-   "audio_type": "",
-   "kind": "story",
-   "source": "The Babylon Bee",
-   "person": "The Babylon Bee",
-   "category": "entertainment",
-   "seen": "2026-11-16T19:33:00-06:00"
-  },
-  "ebc56b10756fc9f4": {
-   "id": "ebc56b10756fc9f4",
-   "title": "Grandma Types Heartfelt Birthday Message In Internet Explorer Browser Address Bar",
-   "link": "https://babylonbee.com/news/grandma-types-heartfelt-birthday-message-in-internet-explorer-browser-address-bar/",
-   "published": "Mon, 16 Nov 2026 16:10:49 -0500",
-   "summary": "<img src=\"https://media.babylonbee.com/articles/6afb7059841406afb705984141.jpg\" width=\"400\" style=\"width: 100%; max-width: 400px;\"><p>FORT WAYNE, IN — Local grandmother Darlene Whitaker poured her heart into a birthday message for her grandson on Monday, carefully typing the entire thing into the Internet Explorer navigation bar.</p>",
-   "image": "https://media.babylonbee.com/articles/6afb7059841406afb705984141.jpg",
-   "audio": "",
-   "audio_type": "",
-   "kind": "story",
-   "source": "The Babylon Bee",
-   "person": "The Babylon Bee",
-   "category": "entertainment",
-   "seen": "2026-11-16T19:33:00-06:00"
-  },
   "c1324199cf04446e": {
    "id": "c1324199cf04446e",
    "title": "Nvidia Excitedly Welcomes New CEO Jesús Huárez",
@@ -305,6 +275,42 @@
    "must_see_source": false,
    "lookback": 14,
    "seen": "2026-11-18T16:07:00-06:00"
+  },
+  "580dcc2065957d1e": {
+   "id": "580dcc2065957d1e",
+   "title": "10 Ways To Save Money On Christmas Gifts This Year",
+   "link": "https://babylonbee.com/news/10-ways-to-save-money-on-christmas-gifts-this-year/",
+   "published": "Mon, 30 Nov 2026 17:15:27 -0500",
+   "summary": "<img src=\"https://media.babylonbee.com/articles/6b0df3dbef70a6b0df3dbef70b.jpg\" width=\"400\" style=\"width: 100%; max-width: 400px;\"><p>Christmas is supposed to be the season of giving, but often it feels like the season of taking (money out of your wallet). It doesn't have to be that way.</p>",
+   "image": "https://media.babylonbee.com/articles/6b0df3dbef70a6b0df3dbef70b.jpg",
+   "audio": "",
+   "audio_type": "",
+   "duration": "",
+   "kind": "story",
+   "source": "The Babylon Bee",
+   "person": "The Babylon Bee",
+   "category": "entertainment",
+   "must_see_source": false,
+   "lookback": 14,
+   "seen": "2026-11-30T18:08:00-06:00"
+  },
+  "69df8445c4b2fa33": {
+   "id": "69df8445c4b2fa33",
+   "title": "Christian Man Avoids Lust By Only Shopping At Walmart",
+   "link": "https://babylonbee.com/news/christian-man-avoids-lust-by-only-shopping-at-walmart/",
+   "published": "Mon, 30 Nov 2026 16:14:19 -0500",
+   "summary": "<img src=\"https://media.babylonbee.com/articles/6b0de5e4026096b0de5e40260a.jpg\" width=\"400\" style=\"width: 100%; max-width: 400px;\"><p>NEWARK, NJ — A local Christian reportedly developed an extraordinary method to keep himself free of lust: shopping exclusively at Walmart.</p>",
+   "image": "https://media.babylonbee.com/articles/6b0de5e4026096b0de5e40260a.jpg",
+   "audio": "",
+   "audio_type": "",
+   "duration": "",
+   "kind": "story",
+   "source": "The Babylon Bee",
+   "person": "The Babylon Bee",
+   "category": "entertainment",
+   "must_see_source": false,
+   "lookback": 14,
+   "seen": "2026-11-30T18:08:00-06:00"
   }
  },
  "released_ids": {
@@ -704,10 +710,39 @@
   "ab62a2ac693e1337": "2026-11-30",
   "adc1052cd8eabb28": "2026-11-30",
   "e4284a9fcf63d1a2": "2026-11-30",
-  "42ce15c07f029afd": "2026-11-30"
+  "42ce15c07f029afd": "2026-11-30",
+  "c7cf9dff37a911ea": "2026-11-30"
  },
  "warned": {},
  "feed": [
+  {
+   "id": "c7cf9dff37a911ea",
+   "title": "🎥 Tim Tebow · While You Shop On Cyber Monday",
+   "link": "https://www.youtube.com/shorts/c4DaO93tyek",
+   "image": "https://i4.ytimg.com/vi/c4DaO93tyek/hqdefault.jpg",
+   "video_id": "c4DaO93tyek",
+   "kind": "video",
+   "source": "Tim Tebow",
+   "person": "Tim Tebow",
+   "category": "leaders",
+   "must_see_source": false,
+   "lookback": 90,
+   "html": "<p><iframe src=\"https://www.youtube.com/embed/c4DaO93tyek\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/c4DaO93tyek\"><img src=\"https://i4.ytimg.com/vi/c4DaO93tyek/hqdefault.jpg\" alt=\"\"></a></p><p>Today is Cyber Monday, and everyone is shopping for the best deals. Some men in America are shopping too, but they’re buying sex with children. Every day, roughly 300,000 sex ads are posted online in the United States, and tens of thousands of them feature children. We’re on a mission to stop this…</p>",
+   "posted": "2026-11-30T18:08:00-06:00"
+  },
+  {
+   "id": "mem-202611301808-06bf0b31a8d0a376",
+   "kind": "memory",
+   "category": "memory",
+   "person": "Memory",
+   "source": "Memory work",
+   "ref": "Isaiah 58:6–9a",
+   "title": "✏️ Fill in the blanks · Isaiah 58:6–9a",
+   "link": "https://sdarroh.github.io/good-feed/#mem-202611301808-06bf0b31a8d0a376",
+   "image": "https://sdarroh.github.io/good-feed/cards/memory-blanks.png",
+   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/memory-blanks.png\" alt=\"\"></p><p>“Is _____ not the fast that I have ______:<br>To loose the bonds of wickedness,<br>To _____ the heavy burdens,<br>To let the oppressed go free,<br>And _____ you break every yoke?<br>Is it not to share your bread _____ the hungry,<br>And that you _____ to _____ house the _____ who are cast out;<br>When you see the _____, that you cover him,<br>And not _____ ________ _____ _____ own flesh?<br>_____ your light _____ _____ forth _____ the morning,<br>_____ healing shall ______ _____ speedily,<br>And _____ _____________ shall go before you;<br>The glory of the LORD shall be your _____ guard.<br>_____ you shall call, and the LORD _____ answer;<br>You _____ cry, and He will say, ‘Here I am.’</p><p><em>— Isaiah 58:6–9a</em></p><p> </p><p> </p><p> </p><p> </p><p> </p><p> </p><hr><p><strong>↓ Check yourself</strong></p><p>“Is this not the fast that I have chosen:<br>To loose the bonds of wickedness,<br>To undo the heavy burdens,<br>To let the oppressed go free,<br>And that you break every yoke?<br>Is it not to share your bread with the hungry,<br>And that you bring to your house the poor who are cast out;<br>When you see the naked, that you cover him,<br>And not hide yourself from your own flesh?<br>Then your light shall break forth like the morning,<br>Your healing shall spring forth speedily,<br>And your righteousness shall go before you;<br>The glory of the LORD shall be your rear guard.<br>Then you shall call, and the LORD will answer;<br>You shall cry, and He will say, ‘Here I am.’</p><p><em>— Isaiah 58:6–9a</em></p><p><small>Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved.</small></p>",
+   "posted": "2026-11-30T18:07:00-06:00"
+  },
   {
    "id": "cc9aa1aef8cb77ca",
    "title": "🎬 The Babylon Bee · Hell Kicks Off Christmas Season With 24-Hour Loop Of ‘Santa Baby’",
@@ -2906,43 +2941,10 @@
    "lookback": 14,
    "html": "<p><img src=\"https://www.mnnonline.org/wp-content/uploads/2026/11/Tripoli_Skyline_edit-300x224.jpg\" alt=\"\"></p><p>Libya (MNN) — For many North African Christians, traveling abroad in search of work comes with significant risks. The recent death of an Egyptian church deacon highlights the dangers facing Christian migrant workers in Libya. Milad Malak served as a deacon at his church in Egypt. In September, he…</p><p><a href=\"https://www.mnnonline.org/news/i-would-never-renounce-my-faith-a-testimony-of-courage-in-libya/\">Read the full story →</a></p>",
    "posted": "2026-11-25T06:22:00-06:00"
-  },
-  {
-   "id": "c08f20036dc8c110",
-   "title": "🎧 28 min · Andrew Wommack · Discover the Keys to Staying Full of God: Episode 3",
-   "link": "https://www.spreaker.com/episode/discover-the-keys-to-staying-full-of-god-episode-3--76142826",
-   "image": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/2ad1c6f640bd03d507b4b263340c324f.jpg",
-   "audio": "https://api.spreaker.com/download/episode/76142826/spreaker_56c75702_e952_4863_8417_e05751a360a6.mp3",
-   "audio_type": "audio/mpeg",
-   "kind": "listen",
-   "show": "The Gospel Truth",
-   "source": "Andrew Wommack",
-   "person": "Andrew Wommack",
-   "category": "leaders",
-   "must_see_source": false,
-   "lookback": 14,
-   "html": "<p><img src=\"https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/2ad1c6f640bd03d507b4b263340c324f.jpg\" alt=\"\"></p><p><em>The Gospel Truth · 28 min</em></p><p><strong>▶ 90-second preview</strong> (from 9:58)</p><p><audio controls preload=\"none\" src=\"https://sdarroh.github.io/good-feed/clips/20261125-9fc17a8f60c41e1e.mp3\"></audio></p><p>Are you tired of the ups and downs of the Christian life? Join Andrew Wommack as he shares the truth that you don’t have to live from one spiritual high to the next. Learn how to remain in the fullness and blessing of God every day. As Psalm 16:11 says, in His presence there is “fulness of joy” and “pleasures for evermore.”</p><p><a href=\"https://api.spreaker.com/download/episode/76142826/spreaker_56c75702_e952_4863_8417_e05751a360a6.mp3\">▶ Play the full episode (28 min)</a></p>",
-   "posted": "2026-11-25T06:21:00-06:00"
-  },
-  {
-   "id": "231442be9a7613a0",
-   "title": "🌍 Mission Network News · As tensions simmer in Iraq, what’s next for Christians and Iran-backed militias?",
-   "link": "https://www.mnnonline.org/news/as-tensions-simmer-in-iraq-whats-next-for-christians-and-iran-backed-militias/",
-   "image": "https://www.mnnonline.org/wp-content/uploads/2026/11/amirhadi-manavi-moghadam-xPYgyIArups-unsplash-300x200.jpg",
-   "audio": "",
-   "audio_type": "",
-   "kind": "story",
-   "source": "Mission Network News",
-   "person": "Mission Network News",
-   "category": "missions",
-   "must_see_source": false,
-   "lookback": 14,
-   "html": "<p><img src=\"https://www.mnnonline.org/wp-content/uploads/2026/11/amirhadi-manavi-moghadam-xPYgyIArups-unsplash-300x200.jpg\" alt=\"\"></p><p>Iraq (MNN) — Iraq’s prime minister, Ali al-Zaidi, confronted the Iran-backed militia Kataib Hezbollah this month. The group has allegedly been smuggling oil south of Baghdad, according to an investigation. The confrontation is part of al-Zaidi’s broader measures to reinforce state control in Iraq.…</p><p><a href=\"https://www.mnnonline.org/news/as-tensions-simmer-in-iraq-whats-next-for-christians-and-iran-backed-militias/\">Read the full story →</a></p>",
-   "posted": "2026-11-25T06:20:00-06:00"
   }
  ],
  "vine_last": "2026-11-30",
- "last_memory_ref": "Isaiah 55:8–11",
+ "last_memory_ref": "Psalm 23",
  "votd_last": "2026-11-30",
  "spurgeon_last": "2026-11-30"
 }
