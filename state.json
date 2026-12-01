@@ -159,7 +159,6 @@
   }
  },
  "batches_done": [
-  "2026-11-26@9",
   "2026-11-26@12",
   "2026-11-26@15",
   "2026-11-26@18",
@@ -188,7 +187,8 @@
   "2026-11-30@15",
   "2026-11-30@18",
   "2026-11-30@21",
-  "2026-12-01@6"
+  "2026-12-01@6",
+  "2026-12-01@9"
  ],
  "pool": {
   "c1324199cf04446e": {
@@ -688,10 +688,27 @@
   "84f5f8a0404957da": "2026-12-01",
   "280f49bad2045de1": "2026-12-01",
   "44994d9a7c5fabc4": "2026-12-01",
-  "41bbf8d2f0779af7": "2026-12-01"
+  "41bbf8d2f0779af7": "2026-12-01",
+  "5a3b78d169a09ff6": "2026-12-01"
  },
  "warned": {},
  "feed": [
+  {
+   "id": "5a3b78d169a09ff6",
+   "title": "☀️ Crosswalk · After Fire Damages Her Home, Neighbors Rally Around the Woman Known for Spreading Holiday Joy",
+   "link": "https://www.crosswalk.com/headlines/topics/positive-stories/neighbors-rally-around-woman-after-house-fire.html",
+   "image": "https://media.swncdn.com/via/images/cms-admin/2026/12/01/101536/101536-godupdate-article-images---2026-12-01t081302_source_file.png",
+   "audio": "",
+   "audio_type": "",
+   "kind": "story",
+   "source": "Crosswalk",
+   "person": "Crosswalk",
+   "category": "news",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://media.swncdn.com/via/images/cms-admin/2026/12/01/101536/101536-godupdate-article-images---2026-12-01t081302_source_file.png\" alt=\"\"></p><p>After a fire damaged Jennifer Houghton’s Dallas home and destroyed much of the holiday collection she had spent years sharing with neighbors, her daughter organized a surprise. Friends and community members arrived with pumpkins, transforming her empty porch into a reminder that joy and love can…</p><p><a href=\"https://www.crosswalk.com/headlines/topics/positive-stories/neighbors-rally-around-woman-after-house-fire.html\">Read the full story →</a></p>",
+   "posted": "2026-12-01T10:05:00-06:00"
+  },
   {
    "id": "vine-2026-12-01",
    "kind": "devotional",
@@ -2901,22 +2918,6 @@
    "image": "https://sdarroh.github.io/good-feed/cards/memory-blanks.png",
    "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/memory-blanks.png\" alt=\"\"></p><p>“Is this not the _____ that I _____ chosen:<br>To loose the bonds of __________,<br>To undo the heavy burdens,<br>To let the _________ go free,<br>And that you break every yoke?<br>Is it not to _____ your _____ with the hungry,<br>And that you bring to your house the poor who are cast out;<br>_____ you see the naked, that you cover him,<br>And not hide ________ from your own _____?<br>_____ _____ light _____ break _____ like the morning,<br>Your _______ shall spring _____ speedily,<br>And your _____________ shall go ______ you;<br>The _____ of the LORD shall be your rear guard.<br>Then you shall _____, and the LORD will answer;<br>You shall cry, and He will say, ‘_____ I am.’</p><p><em>— Isaiah 58:6–9a</em></p><p> </p><p> </p><p> </p><p> </p><p> </p><p> </p><hr><p><strong>↓ Check yourself</strong></p><p>“Is this not the fast that I have chosen:<br>To loose the bonds of wickedness,<br>To undo the heavy burdens,<br>To let the oppressed go free,<br>And that you break every yoke?<br>Is it not to share your bread with the hungry,<br>And that you bring to your house the poor who are cast out;<br>When you see the naked, that you cover him,<br>And not hide yourself from your own flesh?<br>Then your light shall break forth like the morning,<br>Your healing shall spring forth speedily,<br>And your righteousness shall go before you;<br>The glory of the LORD shall be your rear guard.<br>Then you shall call, and the LORD will answer;<br>You shall cry, and He will say, ‘Here I am.’</p><p><em>— Isaiah 58:6–9a</em></p><p><small>Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved.</small></p>",
    "posted": "2026-11-25T15:17:00-06:00"
-  },
-  {
-   "id": "34859662260b841f",
-   "title": "🎬 The Babylon Bee · University Of Michigan Replaces Fight Song With Islamic Call To Prayer",
-   "link": "https://babylonbee.com/news/university-of-michigan-replaces-fight-song-with-islamic-call-to-prayer/",
-   "image": "https://media.babylonbee.com/articles/6b05e6577ce376b05e6577ce38.jpg",
-   "audio": "",
-   "audio_type": "",
-   "kind": "story",
-   "source": "The Babylon Bee",
-   "person": "The Babylon Bee",
-   "category": "entertainment",
-   "must_see_source": false,
-   "lookback": 14,
-   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b05e6577ce376b05e6577ce38.jpg\" alt=\"\"></p><p>ANN ARBOR, MI — The University of Michigan officially announced that it has replaced its famous fight song, &quot;The Victors,&quot; which plays when the Michigan Wolverines score a touchdown, with the Islamic call to prayer.</p><p><a href=\"https://babylonbee.com/news/university-of-michigan-replaces-fight-song-with-islamic-call-to-prayer/\">Read the full story →</a></p>",
-   "posted": "2026-11-25T15:16:00-06:00"
   }
  ],
  "vine_last": "2026-12-01",
