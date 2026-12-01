@@ -21,7 +21,7 @@
   "podcast_cap": 3,
 
   "memory_cards_per_day": 5,
-  "memory_styles": {"verse": 1, "blanks": 1, "where": 1},
+  "memory_styles": {"verse": 1, "blanks": 1, "recite": 1},
   "scripture_notice": "Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved.",
 
   "watch_words": ["Free Burma Rangers", "Dave Eubank", "David Eubank", "Tim Tebow", "Caviezel", "Finochio"],

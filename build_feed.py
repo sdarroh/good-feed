@@ -50,7 +50,7 @@ DEFAULTS = {
     "feed_title": "Good Feed", "timezone": "America/Chicago", "posts_per_day": 40,
     "batch_hours": [6, 9, 12, 15, 18, 21], "pool_days": 14,
     "person_cap": 5, "category_caps": {}, "default_category_cap": 5, "podcast_cap": 2,
-    "memory_cards_per_day": 5, "memory_styles": {"verse": 1, "blanks": 1, "where": 1},
+    "memory_cards_per_day": 5, "memory_styles": {"verse": 1, "blanks": 1, "recite": 1},
     "scripture_notice": "", "watch_words": [], "watch_lookback_days": 60, "watch_boost": 3, "must_see_per_day": 3, "true_vine": True, "spurgeon": True, "verse_of_the_day": True, "verse_of_the_day_version": "NKJV", "warn_after_days": 3,
 }
 
@@ -696,10 +696,10 @@ def memory_post(p: dict, style: str, now: datetime, base: str, notice: str, rng)
                                         if len(m.group(1)) >= 4 and rng.random() < 0.33 else m.group(1), t))
         title = f"\u270F\uFE0F Fill in the blanks \u00b7 {ref}"
         body = passage_html(p, blank) + ref_line + gap + check + passage_html(p) + ref_line
-    elif style == "where":
-        title = "\u2753 Where is this from?"
-        body = (passage_html(p) + "<p>Name the reference before you scroll.</p>"
-                + gap + check + f"<p><strong>{html.escape(ref)}</strong></p>")
+    elif style == "recite":
+        title = f"\U0001F5E3\uFE0F Recite \u00b7 {ref}"
+        body = (f"<h2>{html.escape(ref)}</h2><p>Say it from memory, then scroll down to check.</p>"
+                + gap + check + passage_html(p) + ref_line)
     else:
         style = "verse"
         title = f"\U0001F4D6 {ref}"

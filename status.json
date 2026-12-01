@@ -148,25 +148,6 @@
   "using": "Page links: https://www.klove.com/faith/news/god-stories",
   "error": ""
  },
- "Kirk Cameron (YouTube)": {
-  "first_tried": "2026-11-17T12:36:00-06:00",
-  "ok": true,
-  "error": "",
-  "last_error": "2026-11-17T12:36:00-06:00",
-  "last_ok": "2026-12-01T07:25:00-06:00",
-  "found": 15,
-  "added": 0,
-  "using": "YouTube Shorts: UCSDO9_MeVGzzN_twa0ze7fw (newest 2026-06-21)"
- },
- "Kirk Cameron (podcast)": {
-  "first_tried": "2026-11-17T12:36:00-06:00",
-  "ok": true,
-  "last_ok": "2026-12-01T07:25:00-06:00",
-  "found": 10,
-  "added": 0,
-  "using": "Podcast: The Kirk Cameron Show (https://feed.podbean.com/thekirkcameronshow/feed.xml)",
-  "error": ""
- },
  "Libertarian Christian Institute (podcast)": {
   "first_tried": "2026-11-23T14:36:00-06:00",
   "ok": true,
