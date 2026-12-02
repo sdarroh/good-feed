@@ -159,7 +159,6 @@
   }
  },
  "batches_done": [
-  "2026-11-27@15",
   "2026-11-27@18",
   "2026-11-27@21",
   "2026-11-28@6",
@@ -188,7 +187,8 @@
   "2026-12-01@21",
   "2026-12-02@6",
   "2026-12-02@9",
-  "2026-12-02@12"
+  "2026-12-02@12",
+  "2026-12-02@15"
  ],
  "pool": {
   "1c0b5b6e1cca43ce": {
@@ -262,6 +262,24 @@
    "must_see_source": false,
    "lookback": 14,
    "seen": "2026-12-02T14:20:00-06:00"
+  },
+  "f6db25db02248e1c": {
+   "id": "f6db25db02248e1c",
+   "title": "Is There A Baby In Your House? Know The Signs",
+   "link": "https://babylonbee.com/news/is-there-a-baby-in-your-house-know-the-signs/",
+   "published": "Wed, 02 Dec 2026 16:41:42 -0500",
+   "summary": "<img src=\"https://media.babylonbee.com/articles/6b108cb65da116b108cb65da12.jpg\" width=\"400\" style=\"width: 100%; max-width: 400px;\"><p>Sometimes, you may have a small, infant human living inside your own home and not even know it. Thankfully, there are certain things to look for to find out.</p>",
+   "image": "https://media.babylonbee.com/articles/6b108cb65da116b108cb65da12.jpg",
+   "audio": "",
+   "audio_type": "",
+   "duration": "",
+   "kind": "story",
+   "source": "The Babylon Bee",
+   "person": "The Babylon Bee",
+   "category": "entertainment",
+   "must_see_source": false,
+   "lookback": 14,
+   "seen": "2026-12-02T17:05:00-06:00"
   }
  },
  "released_ids": {
@@ -707,10 +725,77 @@
   "9170a6b27f0888a5": "2026-12-02",
   "1bb460c327907c1b": "2026-12-02",
   "2fcccf262bf77792": "2026-12-02",
-  "2e0035cb9729ec64": "2026-12-02"
+  "2e0035cb9729ec64": "2026-12-02",
+  "16ab098dedc15fdd": "2026-12-02",
+  "f010e4f29997a08f": "2026-12-02",
+  "f490b69accbd053f": "2026-12-02",
+  "4ff3d5900bad598a": "2026-12-02"
  },
  "warned": {},
  "feed": [
+  {
+   "id": "16ab098dedc15fdd",
+   "title": "🌍 God Reports · Israel’s survival paved the way for Messiah",
+   "link": "https://www.godreports.com/2026/12/israels-survival-paved-the-way-for-messiah/",
+   "image": "https://www.godreports.com/wp-content/uploads/2026/12/Screen-Shot-2026-12-02-at-2.54.12-PM-copy-350x250.png",
+   "audio": "",
+   "audio_type": "",
+   "kind": "story",
+   "source": "God Reports",
+   "person": "God Reports",
+   "category": "missions",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://www.godreports.com/wp-content/uploads/2026/12/Screen-Shot-2026-12-02-at-2.54.12-PM-copy-350x250.png\" alt=\"\"></p><p>By Charles Gardner — Colourful lights are switched on at this time of year as a signal for traditional festive fun, partying and the lifting of spirits. Some households literally light up their neighbourhood with their illuminations. It’s also the start of the commercial race for our patronage and…</p><p><a href=\"https://www.godreports.com/2026/12/israels-survival-paved-the-way-for-messiah/\">Read the full story →</a></p>",
+   "posted": "2026-12-02T17:05:00-06:00"
+  },
+  {
+   "id": "f010e4f29997a08f",
+   "title": "🏛️ Faithwire · YouVersion Bible App Reveals Its Global Verse of the Year for 2026",
+   "link": "https://www.faithwire.com/2026/12/02/youversion-bible-app-reveals-its-global-verse-of-the-year-for-2026/",
+   "image": "https://www.faithwire.com/wp-content/uploads/2019/04/rod-long-355994-unsplash-1024x683.jpg",
+   "audio": "",
+   "audio_type": "",
+   "kind": "story",
+   "source": "Faithwire",
+   "person": "Faithwire",
+   "category": "politics",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://www.faithwire.com/wp-content/uploads/2019/04/rod-long-355994-unsplash-1024x683.jpg\" alt=\"\"></p><p>The YouVersion Bible app has named its Global Verse of the Year, and it’s a shift from the previous six years. In 2026, the popular Bible-reading platform announced, its verse of the year is Romans 12:2. In that passage, Paul wrote, “Do not be conformed to this world, but be transformed by the…</p><p><a href=\"https://www.faithwire.com/2026/12/02/youversion-bible-app-reveals-its-global-verse-of-the-year-for-2026/\">Read the full story →</a></p>",
+   "posted": "2026-12-02T17:04:00-06:00"
+  },
+  {
+   "id": "f490b69accbd053f",
+   "title": "🎥 Ashley & Carlie Terradez · There’s nothing quite like experiencing the Bible come alive right before your eyes! 🇮🇱",
+   "link": "https://www.youtube.com/shorts/24tsHWEev3I",
+   "image": "https://i3.ytimg.com/vi/24tsHWEev3I/hqdefault.jpg",
+   "video_id": "24tsHWEev3I",
+   "kind": "video",
+   "source": "Ashley & Carlie Terradez",
+   "person": "Terradez",
+   "category": "leaders",
+   "must_see_source": false,
+   "lookback": 90,
+   "html": "<p><iframe src=\"https://www.youtube.com/embed/24tsHWEev3I\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/24tsHWEev3I\"><img src=\"https://i3.ytimg.com/vi/24tsHWEev3I/hqdefault.jpg\" alt=\"\"></a></p><p>Take a glimpse into our last trip to the Holy Land and imagine being there with us in 2027! Join Ashley and Carlie Terradez, in partnership with Christ for all Nations (CFAN), for eight unforgettable days exploring the land of the Bible. From praying in the Garden of Gethsemane to standing on the…</p>",
+   "posted": "2026-12-02T17:03:00-06:00"
+  },
+  {
+   "id": "4ff3d5900bad598a",
+   "title": "🏛️ Faithwire · Chris Pratt’s Mission to ‘Meet the Cultural Moment,’ Hopes For His Biggest Legacy",
+   "link": "https://www.faithwire.com/2026/12/02/chris-pratts-mission-to-meet-the-cultural-moment-hopes-for-his-biggest-legacy/",
+   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f447.png",
+   "audio": "",
+   "audio_type": "",
+   "kind": "story",
+   "source": "Faithwire",
+   "person": "Faithwire",
+   "category": "politics",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://s.w.org/images/core/emoji/17.0.2/72x72/1f447.png\" alt=\"\"></p><p>Actor Chris Pratt is on a mission to positively impact young people — and create projects that heal divides. Pratt told CBN News that he took on his new role in “Way of the Warrior Kid,” which recently began streaming on Apple TV, to help “uplift mentorship” and inspire kids and young people to…</p><p><a href=\"https://www.faithwire.com/2026/12/02/chris-pratts-mission-to-meet-the-cultural-moment-hopes-for-his-biggest-legacy/\">Read the full story →</a></p>",
+   "posted": "2026-12-02T17:02:00-06:00"
+  },
   {
    "id": "bc858ff73d3a630d",
    "title": "🎬 The Babylon Bee · Trump Orders All Flags To Half-Staff After He Dies In 'GTA6'",
@@ -2873,73 +2958,10 @@
    "lookback": 14,
    "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/cat-missions.png\" alt=\"\"></p><p>A young Christian is caring for his younger brothers who have also placed their faith in Christ. Bashar was 14 years old when he became a follower of Christ. His father died that same year, and when his mother remarried, her new Muslim husband rejected Bashar and his three younger brothers, who had…</p><p><a href=\"https://www.persecution.com/stories/teenage-christian-convert-cares-for-rejected-siblings/\">Read the full story →</a></p>",
    "posted": "2026-11-27T06:07:00-06:00"
-  },
-  {
-   "id": "04edd8043cd16db4",
-   "title": "☀️ K-LOVE · The Conversion Of Granger Smith: A Life Lived Differently - And 11 Toxic Traits He Believes Kept Him From The Living Water Of Jesus (+Vidcast)",
-   "link": "https://www.klove.com/news/god-stories/the-conversion-of-granger-smith-a-life-lived-differently-and-11-toxic-traits-he-believes-kept-him-from-the-living-water-of-jesus-andvidcast-58941",
-   "image": "https://cdn.klove.inc/news/123741/123741.webp",
-   "scraped": true,
-   "kind": "story",
-   "source": "K-LOVE",
-   "person": "K-LOVE",
-   "category": "news",
-   "must_see_source": false,
-   "lookback": 14,
-   "html": "<p><img src=\"https://cdn.klove.inc/news/123741/123741.webp\" alt=\"\"></p><p>Positive Encouraging K-LOVE</p><p><a href=\"https://www.klove.com/news/god-stories/the-conversion-of-granger-smith-a-life-lived-differently-and-11-toxic-traits-he-believes-kept-him-from-the-living-water-of-jesus-andvidcast-58941\">Read the full story →</a></p>",
-   "posted": "2026-11-27T06:06:00-06:00"
-  },
-  {
-   "id": "184b4e6672f708b8",
-   "title": "🌍 Mission Network News · Education in Sudan has been torn apart by war. Christians are stepping in with prayer",
-   "link": "https://www.mnnonline.org/news/education-in-sudan-has-been-torn-apart-by-war-christians-are-stepping-in-with-prayer/",
-   "image": "https://www.mnnonline.org/wp-content/uploads/2026/11/Village_school_in_Northern_Bahr_el_Ghazal_Sudan-225x300.jpg",
-   "audio": "",
-   "audio_type": "",
-   "kind": "story",
-   "source": "Mission Network News",
-   "person": "Mission Network News",
-   "category": "missions",
-   "must_see_source": false,
-   "lookback": 14,
-   "html": "<p><img src=\"https://www.mnnonline.org/wp-content/uploads/2026/11/Village_school_in_Northern_Bahr_el_Ghazal_Sudan-225x300.jpg\" alt=\"\"></p><p>Sudan (MNN) — Nearly half of all school buildings in Sudan have stopped being used as classrooms as the ongoing war continues to disrupt education. Sixty percent of Sudanese people are impoverished, and countless families cannot afford to send children back to school. Many families find it safer to…</p><p><a href=\"https://www.mnnonline.org/news/education-in-sudan-has-been-torn-apart-by-war-christians-are-stepping-in-with-prayer/\">Read the full story →</a></p>",
-   "posted": "2026-11-27T06:05:00-06:00"
-  },
-  {
-   "id": "aa24838b977935d9",
-   "title": "🎧 28 min · Andrew Wommack · Discover the Keys to Staying Full of God: Episode 5",
-   "link": "https://www.spreaker.com/episode/discover-the-keys-to-staying-full-of-god-episode-5--76142888",
-   "image": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/2ad1c6f640bd03d507b4b263340c324f.jpg",
-   "audio": "https://api.spreaker.com/download/episode/76142888/spreaker_53c73844_7a95_4bd7_a21e_89c27529c2ea.mp3",
-   "audio_type": "audio/mpeg",
-   "kind": "listen",
-   "show": "The Gospel Truth",
-   "source": "Andrew Wommack",
-   "person": "Andrew Wommack",
-   "category": "leaders",
-   "must_see_source": false,
-   "lookback": 14,
-   "html": "<p><img src=\"https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/2ad1c6f640bd03d507b4b263340c324f.jpg\" alt=\"\"></p><p><em>The Gospel Truth · 28 min</em></p><p><strong>▶ 90-second preview</strong> (from 9:58)</p><p><audio controls preload=\"none\" src=\"https://sdarroh.github.io/good-feed/clips/20261127-b90c2fa9e9ec4bbf.mp3\"></audio></p><p>Are you tired of the ups and downs of the Christian life? Join Andrew Wommack as he shares the truth that you don’t have to live from one spiritual high to the next. Learn how to remain in the fullness and blessing of God every day. As Psalm 16:11 says, in His presence there is “fulness of joy” and “pleasures for evermore.”</p><p><a href=\"https://api.spreaker.com/download/episode/76142888/spreaker_53c73844_7a95_4bd7_a21e_89c27529c2ea.mp3\">▶ Play the full episode (28 min)</a></p>",
-   "posted": "2026-11-27T06:04:00-06:00"
-  },
-  {
-   "id": "e6e85bf3e321f421",
-   "title": "🎥 Andrew Wommack · Stop Magnifying Your Problems—Start Praising God #shorts",
-   "link": "https://www.youtube.com/shorts/xV3sy4sOjLY",
-   "image": "https://i1.ytimg.com/vi/xV3sy4sOjLY/hqdefault.jpg",
-   "video_id": "xV3sy4sOjLY",
-   "kind": "video",
-   "source": "Andrew Wommack",
-   "person": "Andrew Wommack",
-   "category": "leaders",
-   "must_see_source": false,
-   "lookback": 90,
-   "html": "<p><iframe src=\"https://www.youtube.com/embed/xV3sy4sOjLY\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/xV3sy4sOjLY\"><img src=\"https://i1.ytimg.com/vi/xV3sy4sOjLY/hqdefault.jpg\" alt=\"\"></a></p><p>Problems are real, but magnifying them can overshadow gratitude. This message challenges believers to focus more on God and what they have than on what they lack. Watch the full video here: 👉 https://l.awmi.net/Stay-Full-of-God26-04 #Faith #Christianity #Gratitude #Perspective</p>",
-   "posted": "2026-11-26T21:19:00-06:00"
   }
  ],
  "vine_last": "2026-12-02",
- "last_memory_ref": "Isaiah 58:6–9a",
+ "last_memory_ref": "Isaiah 54:9–10",
  "votd_last": "2026-12-02",
  "spurgeon_last": "2026-12-01"
 }
