@@ -159,7 +159,6 @@
   }
  },
  "batches_done": [
-  "2026-11-26@21",
   "2026-11-27@6",
   "2026-11-27@9",
   "2026-11-27@12",
@@ -188,7 +187,8 @@
   "2026-12-01@9",
   "2026-12-01@12",
   "2026-12-01@15",
-  "2026-12-01@18"
+  "2026-12-01@18",
+  "2026-12-01@21"
  ],
  "pool": {
   "aaaf10ad5364728f": {
@@ -233,42 +233,6 @@
    "published": "Tue, 01 Dec 2026 17:06:14 -0500",
    "summary": "<img src=\"https://media.babylonbee.com/articles/6b0f15acc1dbd6b0f15acc1dbe.jpg\" width=\"400\" style=\"width: 100%; max-width: 400px;\"><p>SPRINGFIELD, MO — A so-called &#34;man&#34; reportedly ate a candy cane this afternoon without slowly shaping the long end into a deadly prison shank.</p>",
    "image": "https://media.babylonbee.com/articles/6b0f15acc1dbd6b0f15acc1dbe.jpg",
-   "audio": "",
-   "audio_type": "",
-   "duration": "",
-   "kind": "story",
-   "source": "The Babylon Bee",
-   "person": "The Babylon Bee",
-   "category": "entertainment",
-   "must_see_source": false,
-   "lookback": 14,
-   "seen": "2026-12-01T20:37:00-06:00"
-  },
-  "ab247b93f43ac2aa": {
-   "id": "ab247b93f43ac2aa",
-   "title": "Joseph Exhausted After Spending Two Hours Installing Car Seat On Donkey",
-   "link": "https://babylonbee.com/news/joseph-exhausted-after-spending-two-hours-installing-car-seat-on-donkey/",
-   "published": "Tue, 01 Dec 2026 16:50:39 -0500",
-   "summary": "<img src=\"https://media.babylonbee.com/articles/6b0f32d3a7b5a6b0f32d3a7b5b.jpg\" width=\"400\" style=\"width: 100%; max-width: 400px;\"><p>BETHLEHEM — Joseph of Nazareth reportedly spent the better part of his day installing Baby Jesus' infant car seat onto the family donkey.</p>",
-   "image": "https://media.babylonbee.com/articles/6b0f32d3a7b5a6b0f32d3a7b5b.jpg",
-   "audio": "",
-   "audio_type": "",
-   "duration": "",
-   "kind": "story",
-   "source": "The Babylon Bee",
-   "person": "The Babylon Bee",
-   "category": "entertainment",
-   "must_see_source": false,
-   "lookback": 14,
-   "seen": "2026-12-01T20:37:00-06:00"
-  },
-  "cf9a30788e9d3946": {
-   "id": "cf9a30788e9d3946",
-   "title": "Heaven Clarifies God Promised Not To Flood Whole Earth, But L.A. Is Fair Game",
-   "link": "https://babylonbee.com/news/heaven-clarifies-god-promised-not-to-flood-whole-earth-but-la-is-fair-game/",
-   "published": "Tue, 01 Dec 2026 16:36:10 -0500",
-   "summary": "<img src=\"https://media.babylonbee.com/articles/6b0f3ccd0cb3b6b0f3ccd0cb3c.jpg\" width=\"400\" style=\"width: 100%; max-width: 400px;\"><p>HEAVEN — Amid heavy rainfall in Southern California, angelic sources reminded mankind that while God certainly promised never again to flood the Earth, the city of Los Angeles remained fair game.</p>",
-   "image": "https://media.babylonbee.com/articles/6b0f3ccd0cb3b6b0f3ccd0cb3c.jpg",
    "audio": "",
    "audio_type": "",
    "duration": "",
@@ -707,10 +671,70 @@
   "fb5fe8898e6ae9e0": "2026-12-01",
   "34f968bbfe2b16e5": "2026-12-01",
   "90066808d604dd27": "2026-12-01",
-  "c0e929263c5284be": "2026-12-01"
+  "c0e929263c5284be": "2026-12-01",
+  "cf9a30788e9d3946": "2026-12-01",
+  "ab247b93f43ac2aa": "2026-12-01"
  },
  "warned": {},
  "feed": [
+  {
+   "id": "cf9a30788e9d3946",
+   "title": "🎬 The Babylon Bee · Heaven Clarifies God Promised Not To Flood Whole Earth, But L.A. Is Fair Game",
+   "link": "https://babylonbee.com/news/heaven-clarifies-god-promised-not-to-flood-whole-earth-but-la-is-fair-game/",
+   "image": "https://media.babylonbee.com/articles/6b0f3ccd0cb3b6b0f3ccd0cb3c.jpg",
+   "audio": "",
+   "audio_type": "",
+   "kind": "story",
+   "source": "The Babylon Bee",
+   "person": "The Babylon Bee",
+   "category": "entertainment",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b0f3ccd0cb3b6b0f3ccd0cb3c.jpg\" alt=\"\"></p><p>HEAVEN — Amid heavy rainfall in Southern California, angelic sources reminded mankind that while God certainly promised never again to flood the Earth, the city of Los Angeles remained fair game.</p><p><a href=\"https://babylonbee.com/news/heaven-clarifies-god-promised-not-to-flood-whole-earth-but-la-is-fair-game/\">Read the full story →</a></p>",
+   "posted": "2026-12-01T23:28:00-06:00"
+  },
+  {
+   "id": "mem-202612012328-3afaca54fc7f72aa",
+   "kind": "memory",
+   "category": "memory",
+   "person": "Memory",
+   "source": "Memory work",
+   "ref": "Psalm 91",
+   "title": "🗣️ Recite · Psalm 91",
+   "link": "https://sdarroh.github.io/good-feed/#mem-202612012328-3afaca54fc7f72aa",
+   "image": "https://sdarroh.github.io/good-feed/cards/memory-recite.png",
+   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/memory-recite.png\" alt=\"\"></p><h2>Psalm 91</h2><p>Say it from memory, then scroll down to check.</p><p> </p><p> </p><p> </p><p> </p><p> </p><p> </p><hr><p><strong>↓ Check yourself</strong></p><p>He who dwells in the secret place of the Most High<br>Shall abide under the shadow of the Almighty.<br>I will say of the LORD, “He is my refuge and my fortress;<br>My God, in Him I will trust.”</p><p>Surely He shall deliver you from the snare of the fowler<br>And from the perilous pestilence.<br>He shall cover you with His feathers,<br>And under His wings you shall take refuge;<br>His truth shall be your shield and buckler.<br>You shall not be afraid of the terror by night,<br>Nor of the arrow that flies by day,<br>Nor of the pestilence that walks in darkness,<br>Nor of the destruction that lays waste at noonday.<br>A thousand may fall at your side,<br>And ten thousand at your right hand;<br>But it shall not come near you.<br>Only with your eyes shall you look,<br>And see the reward of the wicked.</p><p>Because you have made the LORD, who is my refuge,<br>Even the Most High, your dwelling place,<br>No evil shall befall you,<br>Nor shall any plague come near your dwelling;<br>For He shall give His angels charge over you,<br>To keep you in all your ways.<br>In their hands they shall bear you up,<br>Lest you dash your foot against a stone.<br>You shall tread upon the lion and the cobra,<br>The young lion and the serpent you shall trample underfoot.</p><p>“Because he has set his love upon Me, therefore I will deliver him;<br>I will set him on high, because he has known My name.<br>He shall call upon Me, and I will answer him;<br>I will be with him in trouble;<br>I will deliver him and honor him.<br>With long life I will satisfy him,<br>And show him My salvation.”</p><p><em>— Psalm 91</em></p><p><small>Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved.</small></p>",
+   "posted": "2026-12-01T23:27:00-06:00"
+  },
+  {
+   "id": "ab247b93f43ac2aa",
+   "title": "🎬 The Babylon Bee · Joseph Exhausted After Spending Two Hours Installing Car Seat On Donkey",
+   "link": "https://babylonbee.com/news/joseph-exhausted-after-spending-two-hours-installing-car-seat-on-donkey/",
+   "image": "https://media.babylonbee.com/articles/6b0f32d3a7b5a6b0f32d3a7b5b.jpg",
+   "audio": "",
+   "audio_type": "",
+   "kind": "story",
+   "source": "The Babylon Bee",
+   "person": "The Babylon Bee",
+   "category": "entertainment",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b0f32d3a7b5a6b0f32d3a7b5b.jpg\" alt=\"\"></p><p>BETHLEHEM — Joseph of Nazareth reportedly spent the better part of his day installing Baby Jesus&#x27; infant car seat onto the family donkey.</p><p><a href=\"https://babylonbee.com/news/joseph-exhausted-after-spending-two-hours-installing-car-seat-on-donkey/\">Read the full story →</a></p>",
+   "posted": "2026-12-01T23:26:00-06:00"
+  },
+  {
+   "id": "mem-202612012328-96c70f7c0b43ada2",
+   "kind": "memory",
+   "category": "memory",
+   "person": "Memory",
+   "source": "Memory work",
+   "ref": "Isaiah 55:8–11",
+   "title": "📖 Isaiah 55:8–11",
+   "link": "https://sdarroh.github.io/good-feed/#mem-202612012328-96c70f7c0b43ada2",
+   "image": "https://sdarroh.github.io/good-feed/cards/memory-verse.png",
+   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/memory-verse.png\" alt=\"\"></p><p>“For My thoughts are not your thoughts,<br>Nor are your ways My ways,” says the LORD.<br>“For as the heavens are higher than the earth,<br>So are My ways higher than your ways,<br>And My thoughts than your thoughts.</p><p>“For as the rain comes down, and the snow from heaven,<br>And do not return there,<br>But water the earth,<br>And make it bring forth and bud,<br>That it may give seed to the sower<br>And bread to the eater,<br>So shall My word be that goes forth from My mouth;<br>It shall not return to Me void,<br>But it shall accomplish what I please,<br>And it shall prosper in the thing for which I sent it.</p><p><em>— Isaiah 55:8–11</em></p><p><small>Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved.</small></p>",
+   "posted": "2026-12-01T23:25:00-06:00"
+  },
   {
    "id": "mem-202612012037-96c70f7c0b43ada2",
    "kind": "memory",
@@ -2879,62 +2903,10 @@
    "lookback": 14,
    "html": "<p><img src=\"https://cdn.klove.inc/news/127956/127956.webp\" alt=\"\"></p><p>Positive Encouraging K-LOVE</p><p><a href=\"https://www.klove.com/news/god-stories/we-see-smiles-and-we-hear-happiness-safe-trail-hikes-for-people-with-physical-disabilities-and-podcast-59483\">Read the full story →</a></p>",
    "posted": "2026-11-26T10:22:00-06:00"
-  },
-  {
-   "id": "60fa0e7f8941b6de",
-   "title": "🌍 Mission Network News · Sudanese women propel Gospel despite war",
-   "link": "https://www.mnnonline.org/news/sudanese-women-propel-gospel-despite-war/",
-   "image": "https://www.mnnonline.org/wp-content/uploads/2026/11/pexels-speakmediauganda-34222337-300x200.jpg",
-   "audio": "",
-   "audio_type": "",
-   "kind": "story",
-   "source": "Mission Network News",
-   "person": "Mission Network News",
-   "category": "missions",
-   "must_see_source": false,
-   "lookback": 14,
-   "html": "<p><img src=\"https://www.mnnonline.org/wp-content/uploads/2026/11/pexels-speakmediauganda-34222337-300x200.jpg\" alt=\"\"></p><p>Sudan (MNN) – As the war in Sudan continues to be marked by pain and suffering, Christian women faithfully care for their families and share the Gospel among refugees. Amanda Jackson with 3P Ministries recently had the opportunity to meet with Christian women working in ministry who have been…</p><p><a href=\"https://www.mnnonline.org/news/sudanese-women-propel-gospel-despite-war/\">Read the full story →</a></p>",
-   "posted": "2026-11-26T10:21:00-06:00"
-  },
-  {
-   "id": "vine-2026-11-26",
-   "kind": "devotional",
-   "category": "devotional",
-   "person": "The True Vine",
-   "source": "The True Vine",
-   "title": "🌿 The True Vine · Day 26: Christ's Friendship: Its Origin",
-   "link": "https://media.sabda.org/alkitab-12/ccel/m/murray/true_vin/vine29.htm",
-   "image": "https://sdarroh.github.io/good-feed/cards/vine-26.png",
-   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/vine-26.png\" alt=\"\"></p>\n<p><em>Greater Love Hath No Man Than This, That a Man Lay Down His Life for His Friends</em>--John 15:13 <br> <br> In the three following verses our Lord speaks of His relation to His disciples under a new aspect--that of friendship. He point us to the love in which it on His side has its origin (v.13): to the obedience on our part by which it is maintained (v.14); and then to the holy intimacy to which it leads (v.15).<br> Our relation to Christ is one of love. In speaking of this previously, He showed us what His love was in its heavenly glory; the same love with which the Father had loved Him. Here we have it in its earthly manifestation--lay down His life for us. \"Greater love hath no man than this, that a man lay down his life for his friends.\" Christ does indeed long to have us know that the secret root and strength of all He is and does for us as the Vine is love. As we learn to believe this, we shall feel that here is something which we not only need to think and know about, but a living power, a divine life which we need to receive within us. Christ and His love are inseparable; they are identical. God is love, and Christ is love. God and Christ and the divine love can only be known by having them, by their life and power working within us. \"This is eternal life, that they know thee\"; there is no knowing God but by having the life; the life working in us alone gives the knowledge. And even so the love; if we would know it, we must drink of its living stream, we must have it shed forth by the Holy Spirit in us.<br> \"Greater love hath no man than this, that a man give his life for his friends.\" The life is the most precious thing a man has; the life is all he is; the life is himself. This is the highest measure of love: when a man gives his life, he hold nothing back, he gives all he has and is. It is this our Lord Jesus wants to make clear to us concerning His mystery of the Vine; with all He has He has placed Himself at our disposal. He wants us to count Him our very own; He wants to be wholly our possession, that we may be wholly His possession. He gave His life for us in death not merely as a passing act, that when accomplished was done with; no, but as a making Himself ours for eternity. Life for life; He gave His life for us to possess that we might give our life for Him to possess. This is what is taught by the parable of the Vine and the branch, in their wonderful identification, in their perfect union.<br> It is as we know something of this, not by reason or imagination, but deep down in the heart and life, that we shall begin to see what ought to be our life as branches of the heavenly Vine. He gave Himself to death; He lost Himself, that we might find life in Him. This is the true Vine, who only lives to live in us. This is the beginning and the root of that holy friendship to which Christ invites us.<br> Great is the mystery of godliness! Let us confess our ignorance and unbelief. Let us cease from our own understanding and our own efforts to master it. Let us wait for the Holy Spirit who dwells within us to reveal it. Let us trust His infinite love, which gave its life for us, to take possession and rejoice in making us wholly its own.<br> <em>His life for His friends.</em> How wonderful the lessons of the Vine, giving its very life to its branches! And Jesus gave His life for His friends. And that love gives itself to them and in them. My heavenly Vine, oh, teach me how wholly Thou longest to live in me!</p>\n<p><small>Andrew Murray, <em>The True Vine</em> (1898), day 26 of 31. Public domain. <a href=\"https://media.sabda.org/alkitab-12/ccel/m/murray/true_vin/vine29.htm\">Source</a></small></p>",
-   "posted": "2026-11-26T06:22:00-06:00"
-  },
-  {
-   "id": "spurgeon-2026-11-26",
-   "kind": "devotional",
-   "category": "devotional",
-   "person": "Spurgeon",
-   "source": "Spurgeon",
-   "title": "🌅 Morning and Evening · November 26: \"Whatsoever thy hand findeth to do, do it with thy might.\"",
-   "link": "https://www.blueletterbible.org/devotionals/me/view.cfm?Time=am&doy=330",
-   "image": "https://sdarroh.github.io/good-feed/cards/spurgeon.png",
-   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/spurgeon.png\" alt=\"\"></p><blockquote><p>&quot;Whatsoever thy hand findeth to do, do it with thy might.&quot;<br><em>— Ecclesiastes 9:10</em></p></blockquote><p>&quot;Whatsoever thy hand findeth to do,&quot; refers to works that are possible. There are many things which our heart findeth to do which we never shall do. It is well it is in our heart; but if we would be eminently useful, we must not be content with forming schemes in our heart, and talking of them; we must practically carry out &quot;whatsoever our hand findeth to do.&quot; One good deed is more worth than a thousand brilliant theories. Let us not wait for large opportunities, or for a different kind of work, but do just the things we &quot;find to do&quot; day by day. We have no other time in which to live. The past is gone; the future has not arrived; we never shall have any time but time present. Then do not wait until your experience has ripened into maturity before you attempt to serve God. Endeavour now to bring forth fruit. Serve God now, but be careful as to the way in which you perform what you find to do—&quot;do it with thy might.&quot; Do it promptly; do not fritter away your life in thinking of what you intend to do to-morrow as if that could recompense for the idleness of today. No man ever served God by doing things to-morrow. If we honour Christ and are blessed, it is by the things which we do today. Whatever you do for Christ throw your whole soul into it. Do not give Christ a little slurred labour, done as a matter of course now and then; but when you do serve him, do it with heart, and soul, and strength.</p><p>But where is the might of a Christian? It is not in himself, for he is perfect weakness. His might lieth in the Lord of Hosts. Then let us seek his help; let us proceed with prayer and faith, and when we have done what our &quot;hand findeth to do,&quot; let us wait upon the Lord for his blessing. What we do thus will be well done, and will not fail in its effect.</p><p><small>C. H. Spurgeon, <em>Morning and Evening</em> (1865–68), morning reading. Public domain, text from CCEL.</small></p>",
-   "posted": "2026-11-26T06:21:00-06:00"
-  },
-  {
-   "id": "votd-2026-11-26",
-   "kind": "devotional",
-   "category": "devotional",
-   "person": "Verse of the Day",
-   "source": "Verse of the Day",
-   "title": "☀️ Verse of the Day · Hebrews 12:28",
-   "link": "https://www.biblegateway.com/passage/?search=Hebrews%2012%3A28&amp;version=NKJV",
-   "image": "https://sdarroh.github.io/good-feed/cards/votd.png",
-   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/votd.png\" alt=\"\"></p><blockquote><p>Therefore, since we are receiving a kingdom which cannot be shaken, let us have grace, by which we may serve God acceptably with reverence and godly fear.</p></blockquote><p><em>— Hebrews 12:28 (NKJV)</em></p><p><small>Verse of the Day from <a href=\"https://www.biblegateway.com\">BibleGateway.com</a>.</small></p>",
-   "posted": "2026-11-26T06:20:00-06:00"
   }
  ],
  "vine_last": "2026-12-01",
- "last_memory_ref": "Psalm 1",
+ "last_memory_ref": "Psalm 91",
  "votd_last": "2026-12-01",
  "spurgeon_last": "2026-12-01"
 }
