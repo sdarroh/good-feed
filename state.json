@@ -159,7 +159,6 @@
   }
  },
  "batches_done": [
-  "2026-11-27@18",
   "2026-11-27@21",
   "2026-11-28@6",
   "2026-11-28@9",
@@ -188,7 +187,8 @@
   "2026-12-02@6",
   "2026-12-02@9",
   "2026-12-02@12",
-  "2026-12-02@15"
+  "2026-12-02@15",
+  "2026-12-02@18"
  ],
  "pool": {
   "1c0b5b6e1cca43ce": {
@@ -729,10 +729,26 @@
   "16ab098dedc15fdd": "2026-12-02",
   "f010e4f29997a08f": "2026-12-02",
   "f490b69accbd053f": "2026-12-02",
-  "4ff3d5900bad598a": "2026-12-02"
+  "4ff3d5900bad598a": "2026-12-02",
+  "9bfe71aa1a0229fd": "2026-12-02"
  },
  "warned": {},
  "feed": [
+  {
+   "id": "9bfe71aa1a0229fd",
+   "title": "🎥 Andrew Wommack · Jesus Said You Can Do These Works—Can You See Yourself Doing Them? #shorts",
+   "link": "https://www.youtube.com/shorts/XbPnTBbj11Y",
+   "image": "https://i1.ytimg.com/vi/XbPnTBbj11Y/hqdefault.jpg",
+   "video_id": "XbPnTBbj11Y",
+   "kind": "video",
+   "source": "Andrew Wommack",
+   "person": "Andrew Wommack",
+   "category": "leaders",
+   "must_see_source": false,
+   "lookback": 90,
+   "html": "<p><iframe src=\"https://www.youtube.com/embed/XbPnTBbj11Y\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/XbPnTBbj11Y\"><img src=\"https://i1.ytimg.com/vi/XbPnTBbj11Y/hqdefault.jpg\" alt=\"\"></a></p><p>Jesus’ teachings invite believers to picture themselves carrying out the works He did. Watch the full video here: 👉 https://l.awmi.net/Stay-Full-of-God26-08 #JesusTeachings #ChristianFaith #BibleStudy</p>",
+   "posted": "2026-12-02T19:14:00-06:00"
+  },
   {
    "id": "16ab098dedc15fdd",
    "title": "🌍 God Reports · Israel’s survival paved the way for Messiah",
@@ -2942,26 +2958,10 @@
    "lookback": 90,
    "html": "<p><iframe src=\"https://www.youtube.com/embed/VlkQ76AEFSA\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/VlkQ76AEFSA\"><img src=\"https://i3.ytimg.com/vi/VlkQ76AEFSA/hqdefault.jpg\" alt=\"\"></a></p><p>Right now, your inbox is full of holiday deals. But there’s another marketplace open, one where children are being sold for sex. Every day, roughly 300,000 sex ads are posted online in America, and tens of thousands of them feature children. Buyers don’t see a daughter or a son. They see a product.…</p>",
    "posted": "2026-11-27T06:08:00-06:00"
-  },
-  {
-   "id": "4c5973b24b998f7b",
-   "title": "🌍 Voice of the Martyrs · Teenage Christian Convert Cares for Rejected Siblings",
-   "link": "https://www.persecution.com/stories/teenage-christian-convert-cares-for-rejected-siblings/",
-   "image": "https://sdarroh.github.io/good-feed/cards/cat-missions.png",
-   "audio": "",
-   "audio_type": "",
-   "kind": "story",
-   "source": "Voice of the Martyrs",
-   "person": "Voice of the Martyrs",
-   "category": "missions",
-   "must_see_source": false,
-   "lookback": 14,
-   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/cat-missions.png\" alt=\"\"></p><p>A young Christian is caring for his younger brothers who have also placed their faith in Christ. Bashar was 14 years old when he became a follower of Christ. His father died that same year, and when his mother remarried, her new Muslim husband rejected Bashar and his three younger brothers, who had…</p><p><a href=\"https://www.persecution.com/stories/teenage-christian-convert-cares-for-rejected-siblings/\">Read the full story →</a></p>",
-   "posted": "2026-11-27T06:07:00-06:00"
   }
  ],
  "vine_last": "2026-12-02",
- "last_memory_ref": "Isaiah 54:9–10",
+ "last_memory_ref": "Ephesians 3:14–21",
  "votd_last": "2026-12-02",
  "spurgeon_last": "2026-12-01"
 }
