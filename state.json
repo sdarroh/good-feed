@@ -159,7 +159,6 @@
   }
  },
  "batches_done": [
-  "2026-11-28@12",
   "2026-11-28@15",
   "2026-11-28@18",
   "2026-11-28@21",
@@ -188,7 +187,8 @@
   "2026-12-02@18",
   "2026-12-02@21",
   "2026-12-03@6",
-  "2026-12-03@9"
+  "2026-12-03@9",
+  "2026-12-03@12"
  ],
  "pool": {
   "00d36632fd403b32": {
@@ -262,6 +262,42 @@
    "must_see_source": false,
    "lookback": 14,
    "seen": "2026-12-03T06:36:00-06:00"
+  },
+  "b074fe3b3d48ee75": {
+   "id": "b074fe3b3d48ee75",
+   "title": "Noah Frustrated By Incessant Flood Warning Phone Notifications",
+   "link": "https://babylonbee.com/news/noah-frustrated-by-incessant-flood-warning-phone-notifications/",
+   "published": "Thu, 03 Dec 2026 13:03:38 -0500",
+   "summary": "<img src=\"https://media.babylonbee.com/articles/6b11ae8f2ace66b11ae8f2ace7.jpg\" width=\"400\" style=\"width: 100%; max-width: 400px;\"><p>MESOPOTAMIA — Trying to catch a bit of rest aboard his massive boat, Noah became increasingly frustrated by the incessant flood warning notifications dinging on his phone.</p>",
+   "image": "https://media.babylonbee.com/articles/6b11ae8f2ace66b11ae8f2ace7.jpg",
+   "audio": "",
+   "audio_type": "",
+   "duration": "",
+   "kind": "story",
+   "source": "The Babylon Bee",
+   "person": "The Babylon Bee",
+   "category": "entertainment",
+   "must_see_source": false,
+   "lookback": 14,
+   "seen": "2026-12-03T12:17:00-06:00"
+  },
+  "cecf3838970eb446": {
+   "id": "cecf3838970eb446",
+   "title": "Democrats Demand Americans Immediately Hand Over All Their AR-47s And AK-15s",
+   "link": "https://babylonbee.com/news/democrats-demand-americans-immediately-hand-over-all-their-ar-47s-and-ak-15s/",
+   "published": "Thu, 03 Dec 2026 12:27:26 -0500",
+   "summary": "<img src=\"https://media.babylonbee.com/articles/6b11a512909cd6b11a512909ce.jpg\" width=\"400\" style=\"width: 100%; max-width: 400px;\"><p>U.S. — Vowing to enact stiff new gun control legislation, Democratic leaders demanded that Republicans go ahead and start handing over all their AR-47s and AK-15s.</p>",
+   "image": "https://media.babylonbee.com/articles/6b11a512909cd6b11a512909ce.jpg",
+   "audio": "",
+   "audio_type": "",
+   "duration": "",
+   "kind": "story",
+   "source": "The Babylon Bee",
+   "person": "The Babylon Bee",
+   "category": "entertainment",
+   "must_see_source": false,
+   "lookback": 14,
+   "seen": "2026-12-03T12:17:00-06:00"
   }
  },
  "released_ids": {
