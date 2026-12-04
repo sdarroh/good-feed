@@ -159,7 +159,6 @@
   }
  },
  "batches_done": [
-  "2026-11-28@21",
   "2026-11-29@6",
   "2026-11-29@9",
   "2026-11-29@12",
@@ -188,7 +187,8 @@
   "2026-12-03@9",
   "2026-12-03@12",
   "2026-12-03@15",
-  "2026-12-03@18"
+  "2026-12-03@18",
+  "2026-12-03@21"
  ],
  "pool": {
   "00d36632fd403b32": {
@@ -771,10 +771,55 @@
   "86d7b148f0df2cbb": "2026-12-03",
   "773e94aa4127f928": "2026-12-03",
   "eb293b5bdb81ad67": "2026-12-03",
-  "115e66d736c83b03": "2026-12-03"
+  "115e66d736c83b03": "2026-12-03",
+  "0d4206a23ab063f0": "2026-12-03",
+  "79e750b84f4225f0": "2026-12-03"
  },
  "warned": {},
  "feed": [
+  {
+   "id": "0d4206a23ab063f0",
+   "title": "🎥 Andrew Wommack · Shame and Condemnation Have No Place in Your New Identity",
+   "link": "https://www.youtube.com/shorts/2CqJ5MAHIi0",
+   "image": "https://i3.ytimg.com/vi/2CqJ5MAHIi0/hqdefault.jpg",
+   "video_id": "2CqJ5MAHIi0",
+   "kind": "video",
+   "source": "Andrew Wommack",
+   "person": "Andrew Wommack",
+   "category": "leaders",
+   "must_see_source": false,
+   "lookback": 90,
+   "html": "<p><iframe src=\"https://www.youtube.com/embed/2CqJ5MAHIi0\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/2CqJ5MAHIi0\"><img src=\"https://i3.ytimg.com/vi/2CqJ5MAHIi0/hqdefault.jpg\" alt=\"\"></a></p><p>If you could truly grasp this truth, that you are a new creation in Christ, shame and condemnation would no longer have a hold on you. We may do things that are unworthy in our bodies and souls, but the sin nature that used to be a part of us is dead and gone. Discover more about your new identity…</p>",
+   "posted": "2026-12-03T21:50:00-06:00"
+  },
+  {
+   "id": "mem-202612032150-636b18226d6343ba",
+   "kind": "memory",
+   "category": "memory",
+   "person": "Memory",
+   "source": "Memory work",
+   "ref": "Deuteronomy 28:2–8",
+   "title": "✏️ Fill in the blanks · Deuteronomy 28:2–8",
+   "link": "https://sdarroh.github.io/good-feed/#mem-202612032150-636b18226d6343ba",
+   "image": "https://sdarroh.github.io/good-feed/cards/memory-blanks.png",
+   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/memory-blanks.png\" alt=\"\"></p><p>And all these _________ shall _____ upon you and overtake you, because you _____ the voice of the _____ your _____:<br>“Blessed shall you be in the city, and blessed shall you be in the country.<br>“_______ shall be the fruit of your body, the _______ of your ground and the increase of your herds, the increase of your cattle and the _________ of your flocks.<br>“_______ shall be your ______ and your ________ bowl.<br>“_______ shall you be when you come in, and blessed shall you be when you go _____.<br>“The LORD will cause your _______ who _____ against you to be ________ before your face; they shall come _____ against you one _____ and flee before you _____ ways.<br>“The LORD will command the ________ on you in your storehouses and in all to which you set your hand, and He will _____ you in the land which the _____ your God is giving you.</p><p><em>— Deuteronomy 28:2–8</em></p><p> </p><p> </p><p> </p><p> </p><p> </p><p> </p><hr><p><strong>↓ Check yourself</strong></p><p>And all these blessings shall come upon you and overtake you, because you obey the voice of the LORD your God:<br>“Blessed shall you be in the city, and blessed shall you be in the country.<br>“Blessed shall be the fruit of your body, the produce of your ground and the increase of your herds, the increase of your cattle and the offspring of your flocks.<br>“Blessed shall be your basket and your kneading bowl.<br>“Blessed shall you be when you come in, and blessed shall you be when you go out.<br>“The LORD will cause your enemies who rise against you to be defeated before your face; they shall come out against you one way and flee before you seven ways.<br>“The LORD will command the blessing on you in your storehouses and in all to which you set your hand, and He will bless you in the land which the LORD your God is giving you.</p><p><em>— Deuteronomy 28:2–8</em></p><p><small>Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved.</small></p>",
+   "posted": "2026-12-03T21:49:00-06:00"
+  },
+  {
+   "id": "79e750b84f4225f0",
+   "title": "🎥 Andrew Wommack · Faith, Healing, and Provision: Stop Settling for Less #shorts",
+   "link": "https://www.youtube.com/shorts/95l1GBQEw_U",
+   "image": "https://i2.ytimg.com/vi/95l1GBQEw_U/hqdefault.jpg",
+   "video_id": "95l1GBQEw_U",
+   "kind": "video",
+   "source": "Andrew Wommack",
+   "person": "Andrew Wommack",
+   "category": "leaders",
+   "must_see_source": false,
+   "lookback": 90,
+   "html": "<p><iframe src=\"https://www.youtube.com/embed/95l1GBQEw_U\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/95l1GBQEw_U\"><img src=\"https://i2.ytimg.com/vi/95l1GBQEw_U/hqdefault.jpg\" alt=\"\"></a></p><p>A message about faith, healing, and provision: when natural solutions become the first and only focus, they can crowd out trust in God. The challenge is to seek God first and refuse to settle for less. Watch the full video here: 👉 https://l.awmi.net/Stay-Full-of-God26-09 #Faith…</p>",
+   "posted": "2026-12-03T21:48:00-06:00"
+  },
   {
    "id": "115e66d736c83b03",
    "title": "🎥 Andrew Wommack · Romans 1:21: How to Keep Walking in God’s Blessing #shorts",
@@ -2969,46 +3014,10 @@
    "lookback": 90,
    "html": "<p><iframe src=\"https://www.youtube.com/embed/4qF3w7mvR9s\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/4qF3w7mvR9s\"><img src=\"https://i1.ytimg.com/vi/4qF3w7mvR9s/hqdefault.jpg\" alt=\"\"></a></p><p>Our Identity Bundle from the Abundant Life Family Christmas Collection makes a beautiful, faith-filled gift for someone you love! For just $56, you&#x27;ll receive: 🤍 Our cozy Identity Scripture Blanket 📖 Abundant Life 365 Devotional ✍️ Abundant Life 365 Journal Give a gift that will remind someone of…</p>",
    "posted": "2026-11-28T13:13:00-06:00"
-  },
-  {
-   "id": "vine-2026-11-28",
-   "kind": "devotional",
-   "category": "devotional",
-   "person": "The True Vine",
-   "source": "The True Vine",
-   "title": "🌿 The True Vine · Day 28: Christ's Friendship: Its Intimacy",
-   "link": "https://media.sabda.org/alkitab-12/ccel/m/murray/true_vin/vine31.htm",
-   "image": "https://sdarroh.github.io/good-feed/cards/vine-28.png",
-   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/vine-28.png\" alt=\"\"></p>\n<p><em>No Longer Do I Call You Servants; for the Servant Knoweth Not What His Lord Doeth: But I Have Called You Friends; for All Things That I Heard From My Father, I Have Made Known Unto You</em>--John 15:15 <br> <br> The highest proof of true friendship, and one great source of its blessedness, is the intimacy that holds nothing back, and admits the friend to share our inmost secrets. It is a blessed thing to be Christ's servant; His redeemed ones delight to call themselves His slaves. Christ had often spoken of the disciples as His servants. In His great love our Lord now says: \"No longer do I call you servants\"; with the coming of the Holy Spirit a new era was to be inaugurated. \"The servant knoweth not what his Lord doeth\"--he has to obey without being consulted or admitted into the secret of all his master's plans. \"But, I have called you friends, for all things I heard from my Father I have made known unto you.\" Christ's friends share with Him in all the secrets the Father has entrusted to Him.<br> Let us think what this means. When Christ spoke of keeping His Father's commandments, He did not mean merely what was written in Holy Scripture, but those special commandments which were communicated to Him day by day, and from hour to hour. It was of these He said: \"The Father loveth the Son, and showeth him all things that he doeth, and he will show him greater things.\" All that Christ did was God's working. God showed it to Christ, so that He carried out the Father's will and purpose, not, as man often does, blindly and unintelligently, but with full understanding and approval. As one who stood in God's counsel, He knew God's plan.<br> And this now is the blessedness of being Christ's friends, that we do not, as servants, do His will without much spiritual insight into its meaning and aim, but are admitted, as an inner circle, into some knowledge of God's more secret thoughts. From the Day of Pentecost on, by the Holy Spirit, Christ was to lead His disciples into the spiritual apprehension of the mysteries of the kingdom, of which He had hitherto spoken only by parables.<br> Friendship delights in fellowship. Friends hold council. Friends dare trust to each other what they would not for anything have others know. What is it that gives a Christian access to this holy intimacy with Jesus? That gives him the spiritual capacity for receiving the communications Christ has to make of what the Father has shown Him? \"Ye are my friends if ye do what I command you.\" It is loving obedience that purifies the soul. That refers not only to the commandments of the Word, but to that blessed application of the Word to our daily life, which none but our Lord Himself can give. But as these are waited for in dependence and humility, and faithfully obeyed, the soul becomes fitted for ever closer fellowship, and the daily life may become a continual experience: \"I have called you friends; for all things I have heard from my Father, I have made known unto you.\"<br> <em>I have called you friends.</em> What an unspeakable honor! What a heavenly privilege! O Saviour, speak the word with power into my soul: \"I have called you My friend, whom I love, whom I trust, to whom I make known all that passes between my Father and Me.\"</p>\n<p><small>Andrew Murray, <em>The True Vine</em> (1898), day 28 of 31. Public domain. <a href=\"https://media.sabda.org/alkitab-12/ccel/m/murray/true_vin/vine31.htm\">Source</a></small></p>",
-   "posted": "2026-11-28T06:04:00-06:00"
-  },
-  {
-   "id": "spurgeon-2026-11-28",
-   "kind": "devotional",
-   "category": "devotional",
-   "person": "Spurgeon",
-   "source": "Spurgeon",
-   "title": "🌅 Morning and Evening · November 28: \"For I rejoiced greatly, when the brethren came and testified of the truth that is in thee, even as thou walkest in the truth.\"",
-   "link": "https://www.blueletterbible.org/devotionals/me/view.cfm?Time=am&doy=332",
-   "image": "https://sdarroh.github.io/good-feed/cards/spurgeon.png",
-   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/spurgeon.png\" alt=\"\"></p><blockquote><p>&quot;For I rejoiced greatly, when the brethren came and testified of the truth that is in thee, even as thou walkest in the truth.&quot;<br><em>— 3 John 3</em></p></blockquote><p>The truth was in Gaius, and Gaius walked in the truth. If the first had not been the case, the second could never have occurred; and if the second could not be said of him the first would have been a mere pretence. Truth must enter into the soul, penetrate and saturate it, or else it is of no value. Doctrines held as a matter of creed are like bread in the hand, which ministers no nourishment to the frame; but doctrine accepted by the heart, is as food digested, which, by assimilation, sustains and builds up the body. In us truth must be a living force, an active energy, an indwelling reality, a part of the woof and warp of our being. If it be in us, we cannot henceforth part with it. A man may lose his garments or his limbs, but his inward parts are vital, and cannot be torn away without absolute loss of life. A Christian can die, but he cannot deny the truth. Now it is a rule of nature that the inward affects the outward, as light shines from the centre of the lantern through the glass: when, therefore, the truth is kindled within, its brightness soon beams forth in the outward life and conversation. It is said that the food of certain worms colours the cocoons of silk which they spin: and just so the nutriment upon which a man&#x27;s inward nature lives gives a tinge to every word and deed proceeding from him. To walk in the truth, imports a life of integrity, holiness, faithfulness, and simplicity—the natural product of those principles of truth which the gospel teaches, and which the Spirit of God enables us to receive. We may judge of the secrets of the soul by their manifestation in the man&#x27;s conversation. Be it ours today, O gracious Spirit, to be ruled and governed by thy divine authority, so that nothing false or sinful may reign in our hearts, lest it extend its malignant influence to our daily walk among men.</p><p><small>C. H. Spurgeon, <em>Morning and Evening</em> (1865–68), morning reading. Public domain, text from CCEL.</small></p>",
-   "posted": "2026-11-28T06:03:00-06:00"
-  },
-  {
-   "id": "votd-2026-11-28",
-   "kind": "devotional",
-   "category": "devotional",
-   "person": "Verse of the Day",
-   "source": "Verse of the Day",
-   "title": "☀️ Verse of the Day · 1 Chronicles 16:8",
-   "link": "https://www.biblegateway.com/passage/?search=1%20Chronicles%2016%3A8&amp;version=NKJV",
-   "image": "https://sdarroh.github.io/good-feed/cards/votd.png",
-   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/votd.png\" alt=\"\"></p><blockquote><p>Oh, give thanks to the Lord! Call upon His name; Make known His deeds among the peoples!</p></blockquote><p><em>— 1 Chronicles 16:8 (NKJV)</em></p><p><small>Verse of the Day from <a href=\"https://www.biblegateway.com\">BibleGateway.com</a>.</small></p>",
-   "posted": "2026-11-28T06:02:00-06:00"
   }
  ],
  "vine_last": "2026-12-03",
- "last_memory_ref": "Isaiah 55:8–11",
+ "last_memory_ref": "Deuteronomy 28:2–8",
  "votd_last": "2026-12-03",
  "spurgeon_last": "2026-12-01"
 }
