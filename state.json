@@ -159,7 +159,6 @@
   }
  },
  "batches_done": [
-  "2026-11-29@12",
   "2026-11-29@15",
   "2026-11-29@18",
   "2026-11-29@21",
@@ -188,7 +187,8 @@
   "2026-12-03@18",
   "2026-12-03@21",
   "2026-12-04@6",
-  "2026-12-04@9"
+  "2026-12-04@9",
+  "2026-12-04@12"
  ],
  "pool": {
   "00d36632fd403b32": {
@@ -262,6 +262,42 @@
    "must_see_source": false,
    "lookback": 14,
    "seen": "2026-12-03T12:17:00-06:00"
+  },
+  "36e5ba9b1adaf6c3": {
+   "id": "36e5ba9b1adaf6c3",
+   "title": "Cow Wondering Why The Heck Someone Put A Baby In His Feed Trough",
+   "link": "https://babylonbee.com/news/cow-wondering-why-the-heck-someone-put-a-baby-in-his-feed-trough/",
+   "published": "Fri, 04 Dec 2026 13:56:20 -0500",
+   "summary": "<img src=\"https://media.babylonbee.com/articles/6b130b9d18c286b130b9d18c29.jpg\" width=\"400\" style=\"width: 100%; max-width: 400px;\"><p>BETHLEHEM — A local cow reportedly spent yesterday evening staring in confusion at a newborn infant wrapped in swaddling cloths who had been placed directly inside the feed trough the cow always eats from.</p>",
+   "image": "https://media.babylonbee.com/articles/6b130b9d18c286b130b9d18c29.jpg",
+   "audio": "",
+   "audio_type": "",
+   "duration": "",
+   "kind": "story",
+   "source": "The Babylon Bee",
+   "person": "The Babylon Bee",
+   "category": "entertainment",
+   "must_see_source": false,
+   "lookback": 14,
+   "seen": "2026-12-04T13:29:00-06:00"
+  },
+  "65a625e1f2f3d738": {
+   "id": "65a625e1f2f3d738",
+   "title": "Mamdani Imposes 60% Tax On All Presents Delivered By Santa",
+   "link": "https://babylonbee.com/news/mamdani-imposes-60-tax-on-all-presents-delivered-by-santa/",
+   "published": "Fri, 04 Dec 2026 12:55:41 -0500",
+   "summary": "<img src=\"https://media.babylonbee.com/articles/6b12fe7fd2cbe6b12fe7fd2cbf.jpg\" width=\"400\" style=\"width: 100%; max-width: 400px;\"><p>NEW YORK, NY — As part of his plan to generate more revenue for the city, New York Mayor Zohran Mamdani announced on Friday that he was implementing a 60% tax on all Christmas presents delivered by Santa Claus.</p>",
+   "image": "https://media.babylonbee.com/articles/6b12fe7fd2cbe6b12fe7fd2cbf.jpg",
+   "audio": "",
+   "audio_type": "",
+   "duration": "",
+   "kind": "story",
+   "source": "The Babylon Bee",
+   "person": "The Babylon Bee",
+   "category": "entertainment",
+   "must_see_source": false,
+   "lookback": 14,
+   "seen": "2026-12-04T13:29:00-06:00"
   }
  },
  "released_ids": {
