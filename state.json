@@ -159,7 +159,6 @@
   }
  },
  "batches_done": [
-  "2026-11-28@18",
   "2026-11-28@21",
   "2026-11-29@6",
   "2026-11-29@9",
@@ -188,7 +187,8 @@
   "2026-12-03@6",
   "2026-12-03@9",
   "2026-12-03@12",
-  "2026-12-03@15"
+  "2026-12-03@15",
+  "2026-12-03@18"
  ],
  "pool": {
   "00d36632fd403b32": {
@@ -770,10 +770,39 @@
   "30f4cfc4fa1e791e": "2026-12-03",
   "86d7b148f0df2cbb": "2026-12-03",
   "773e94aa4127f928": "2026-12-03",
-  "eb293b5bdb81ad67": "2026-12-03"
+  "eb293b5bdb81ad67": "2026-12-03",
+  "115e66d736c83b03": "2026-12-03"
  },
  "warned": {},
  "feed": [
+  {
+   "id": "115e66d736c83b03",
+   "title": "🎥 Andrew Wommack · Romans 1:21: How to Keep Walking in God’s Blessing #shorts",
+   "link": "https://www.youtube.com/shorts/nsJ3alLk7yU",
+   "image": "https://i3.ytimg.com/vi/nsJ3alLk7yU/hqdefault.jpg",
+   "video_id": "nsJ3alLk7yU",
+   "kind": "video",
+   "source": "Andrew Wommack",
+   "person": "Andrew Wommack",
+   "category": "leaders",
+   "must_see_source": false,
+   "lookback": 90,
+   "html": "<p><iframe src=\"https://www.youtube.com/embed/nsJ3alLk7yU\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/nsJ3alLk7yU\"><img src=\"https://i3.ytimg.com/vi/nsJ3alLk7yU/hqdefault.jpg\" alt=\"\"></a></p><p>Romans 1:21 traces choices that lead people away from God’s blessings. This message points to the opposite path: staying close to God and continuing to walk in victory. Watch the full video here: 👉 https://l.awmi.net/Stay-Full-of-God26-09 #Romans1 #ChristianFaith #GodsBlessing #WalkInVictory</p>",
+   "posted": "2026-12-03T19:27:00-06:00"
+  },
+  {
+   "id": "mem-202612031927-3c785fe7feed37e8",
+   "kind": "memory",
+   "category": "memory",
+   "person": "Memory",
+   "source": "Memory work",
+   "ref": "Isaiah 55:8–11",
+   "title": "🗣️ Recite · Isaiah 55:8–11",
+   "link": "https://sdarroh.github.io/good-feed/#mem-202612031927-3c785fe7feed37e8",
+   "image": "https://sdarroh.github.io/good-feed/cards/memory-recite.png",
+   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/memory-recite.png\" alt=\"\"></p><h2>Isaiah 55:8–11</h2><p>Say it from memory, then scroll down to check.</p><p> </p><p> </p><p> </p><p> </p><p> </p><p> </p><hr><p><strong>↓ Check yourself</strong></p><p>“For My thoughts are not your thoughts,<br>Nor are your ways My ways,” says the LORD.<br>“For as the heavens are higher than the earth,<br>So are My ways higher than your ways,<br>And My thoughts than your thoughts.</p><p>“For as the rain comes down, and the snow from heaven,<br>And do not return there,<br>But water the earth,<br>And make it bring forth and bud,<br>That it may give seed to the sower<br>And bread to the eater,<br>So shall My word be that goes forth from My mouth;<br>It shall not return to Me void,<br>But it shall accomplish what I please,<br>And it shall prosper in the thing for which I sent it.</p><p><em>— Isaiah 55:8–11</em></p><p><small>Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved.</small></p>",
+   "posted": "2026-12-03T19:26:00-06:00"
+  },
   {
    "id": "57532ebe9efe36ae",
    "title": "🎬 The Babylon Bee · Dad Gets Choked Up Watching Teenage Son Honk At Idiot Driver For The First Time",
@@ -2976,42 +3005,10 @@
    "image": "https://sdarroh.github.io/good-feed/cards/votd.png",
    "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/votd.png\" alt=\"\"></p><blockquote><p>Oh, give thanks to the Lord! Call upon His name; Make known His deeds among the peoples!</p></blockquote><p><em>— 1 Chronicles 16:8 (NKJV)</em></p><p><small>Verse of the Day from <a href=\"https://www.biblegateway.com\">BibleGateway.com</a>.</small></p>",
    "posted": "2026-11-28T06:02:00-06:00"
-  },
-  {
-   "id": "f80553f62caaa805",
-   "title": "🎧 Bob Murphy · Ep. 542 Dave Chappelle's Non Sequitur",
-   "link": "https://www.bobmurphyshow.com/ep-542-dave-chappelles-non-sequitur",
-   "image": "https://artwork.captivate.fm/216a119f-ca56-4ce1-af88-3c6a69bbc10b/bms_square_logo.png",
-   "audio": "https://episodes.captivate.fm/episode/8806f669-d65c-4ea5-bf80-8d97e2cf9df3.mp3",
-   "audio_type": "audio/mpeg",
-   "kind": "listen",
-   "show": "Bob Murphy Show",
-   "source": "Bob Murphy",
-   "person": "Bob Murphy",
-   "category": "business",
-   "must_see_source": false,
-   "lookback": 14,
-   "html": "<p><img src=\"https://artwork.captivate.fm/216a119f-ca56-4ce1-af88-3c6a69bbc10b/bms_square_logo.png\" alt=\"\"></p><p><em>Bob Murphy Show</em></p><p><strong>▶ 90-second preview</strong> (from 28:26)</p><p><audio controls preload=\"none\" src=\"https://sdarroh.github.io/good-feed/clips/20261128-cb4cc52fa1f57e38.mp3\"></audio></p><p>Adam Haman returns to help Bob assess Dave Chappelle&#x27;s comedic trap involving Charlie Kirk, and to respond to a string of libertarians giving their most non-libertarian opinion.<br>Mentioned in the Episode and Other Links of Interest:</p><p>• The YouTube version of this episode.</p><p>• The prior BMS ep 541 featuring a full critique of Darryl Cooper.</p><p>• Matt Walsh analyzing a rap video.</p><p>• The HamanNature substack.</p><p>• Help support the Bob Murphy Show.</p><p><a href=\"https://episodes.captivate.fm/episode/8806f669-d65c-4ea5-bf80-8d97e2cf9df3.mp3\">▶ Play the full episode</a></p>",
-   "posted": "2026-11-28T06:01:00-06:00"
-  },
-  {
-   "id": "9b2979a7f4c6dd81",
-   "title": "☀️ K-LOVE · Brilliant Artist Now Living For God (+ Podcast)",
-   "link": "https://www.klove.com/news/god-stories/brilliant-artist-now-living-for-god-and-podcast-58366",
-   "image": "https://cdn.klove.inc/news/119129.jpg",
-   "scraped": true,
-   "kind": "story",
-   "source": "K-LOVE",
-   "person": "K-LOVE",
-   "category": "news",
-   "must_see_source": false,
-   "lookback": 14,
-   "html": "<p><img src=\"https://cdn.klove.inc/news/119129.jpg\" alt=\"\"></p><p>Positive Encouraging K-LOVE</p><p><a href=\"https://www.klove.com/news/god-stories/brilliant-artist-now-living-for-god-and-podcast-58366\">Read the full story →</a></p>",
-   "posted": "2026-11-27T21:12:00-06:00"
   }
  ],
  "vine_last": "2026-12-03",
- "last_memory_ref": "Isaiah 54:9–10",
+ "last_memory_ref": "Isaiah 55:8–11",
  "votd_last": "2026-12-03",
  "spurgeon_last": "2026-12-01"
 }
