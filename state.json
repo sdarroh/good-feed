@@ -159,7 +159,6 @@
   }
  },
  "batches_done": [
-  "2026-11-30@6",
   "2026-11-30@9",
   "2026-11-30@12",
   "2026-11-30@15",
@@ -188,7 +187,8 @@
   "2026-12-04@12",
   "2026-12-04@15",
   "2026-12-04@18",
-  "2026-12-04@21"
+  "2026-12-04@21",
+  "2026-12-05@6"
  ],
  "pool": {
   "00d36632fd403b32": {
@@ -807,10 +807,51 @@
   "3265606b4040d16e": "2026-12-04",
   "a11f116232c88447": "2026-12-04",
   "ddaf6a4edcc20ec3": "2026-12-04",
-  "1fdc57dd41a74c06": "2026-12-04"
+  "1fdc57dd41a74c06": "2026-12-04",
+  "1534a93866a4462b": "2026-12-05"
  },
  "warned": {},
  "feed": [
+  {
+   "id": "vine-2026-12-05",
+   "kind": "devotional",
+   "category": "devotional",
+   "person": "The True Vine",
+   "source": "The True Vine",
+   "title": "🌿 The True Vine · Day 5: More Fruit",
+   "link": "https://media.sabda.org/alkitab-12/ccel/m/murray/true_vin/vine08.htm",
+   "image": "https://sdarroh.github.io/good-feed/cards/vine-05.png",
+   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/vine-05.png\" alt=\"\"></p>\n<p><em>And Every Branch That Beareth Fruit, He Cleanseth, That it May Bear More Fruit</em>--John 15:2 <br> <br> The thought of fruit is so prominent in the eye of Him who sees things as they are, fruit is so truly the one thing God has set His heart upon, that our Lord, after having said that the branch that bears no fruit is taken away, at once adds: and where there is fruit, the one desire of the Husbandman is more fruit. As the gift of His grace, as the token of spiritual vigor, as the showing forth of the glory of God and of Christ, as the only way for satisfying the need of the world, God longs and fits for, more fruit.<br> <em>More Fruit</em>--This is a very searching word. As churches and individuals we are in danger of nothing so much as self-contentment. The secret spirit of Laodicea--we are rich and increased in goods, and have need of nothing--may prevail where it is not suspected. The divine warning--poor and wretched and miserable--finds little response just where it is most needed.<br> Let us not rest content with the thought that we are taking an equal share with others in the work that is being done, or that men are satisfied with our efforts in Christ's service, or even point to us as examples. Let our only desire be to know whether we are bearing all the fruit Christ is willing to give through us as living branches, in close and living union with Himself, whether we are satisfying the loving heart of the great Husbandman, our Father in Heaven, in His desire for more fruit.<br> <em>More Fruit</em>--The word comes with divine authority to search and test our life: the true disciple will heartily surrender himself to its holy light, and will earnestly ask that God Himself may show what there may be lacking in the measure or the character of the fruit he bears. Do let us believe that the Word is meant to lead us on to a fuller experience of the Father's purpose of love, of Christ's fullness, and of the wonderful privilege of bearing much fruit in the salvation of men.<br> <em>More Fruit</em>--The word is a most encouraging one. Let us listen to it. It is just to the branch that is bearing fruit that the message comes: more fruit. God does not demand this as Pharaoh the task-master, or as Moses the lawgiver, without providing the means. He comes as a Father, who gives what He asks, and works what He commands. He comes to us as the living branches of the living Vine, and offers to work the more fruit in us, if we but yield ourselves into His hands. Shall we not admit the claim, accept the offer, and look to Him to work it in us?<br> \"That it may bear more fruit\": do let us believe that as the owner of a vine does everything to make the fruitage as rich and large as possible, the divine Husbandman will do all that is needed to make us bear more fruit. All He asks is, that we set our heart's desire on it, entrust ourselves to His working and care, and joyfully look to Him to do His perfect work in us. God has set His heart on more fruit; Christ waits to work it in us; let us joyfully look up to our divine Husbandman and our heavenly Vine, to ensure our bearing more fruit.<br> Our Father which art in Heaven, Thou art the heavenly Husbandman. And Christ is the heavenly Vine. And I am a heavenly branch, partaker of His heavenly life, to bear His heavenly fruit. Father, let the power of His life so fill me, that I may ever bear more fruit, to the glory of Thy name.</p>\n<p><small>Andrew Murray, <em>The True Vine</em> (1898), day 5 of 31. Public domain. <a href=\"https://media.sabda.org/alkitab-12/ccel/m/murray/true_vin/vine08.htm\">Source</a></small></p>",
+   "posted": "2026-12-05T06:13:00-06:00"
+  },
+  {
+   "id": "votd-2026-12-05",
+   "kind": "devotional",
+   "category": "devotional",
+   "person": "Verse of the Day",
+   "source": "Verse of the Day",
+   "title": "☀️ Verse of the Day · Mark 13:35",
+   "link": "https://www.biblegateway.com/passage/?search=Mark%2013%3A35&amp;version=NKJV",
+   "image": "https://sdarroh.github.io/good-feed/cards/votd.png",
+   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/votd.png\" alt=\"\"></p><blockquote><p>Watch therefore, for you do not know when the master of the house is coming—in the evening, at midnight, at the crowing of the rooster, or in the morning—</p></blockquote><p><em>— Mark 13:35 (NKJV)</em></p><p><small>Verse of the Day from <a href=\"https://www.biblegateway.com\">BibleGateway.com</a>.</small></p>",
+   "posted": "2026-12-05T06:12:00-06:00"
+  },
+  {
+   "id": "1534a93866a4462b",
+   "title": "🌍 Mission Network News · Winterization ministry in Lebanon builds relationships",
+   "link": "https://www.mnnonline.org/news/winterization-ministry-in-lebanon-builds-relationships/",
+   "image": "https://www.mnnonline.org/wp-content/uploads/2025/02/HFL_winterization-supplies-300x200.jpg",
+   "audio": "",
+   "audio_type": "",
+   "kind": "story",
+   "source": "Mission Network News",
+   "person": "Mission Network News",
+   "category": "missions",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://www.mnnonline.org/wp-content/uploads/2025/02/HFL_winterization-supplies-300x200.jpg\" alt=\"\"></p><p>Lebanon (MNN) — As winter approaches, Heart for Lebanon prepares for its winterization ministry by ensuring families have habitable environments. Needs in Lebanon The families the ministry serves average six individuals and are typically multi-generational. The harsh winter weather in Lebanon is…</p><p><a href=\"https://www.mnnonline.org/news/winterization-ministry-in-lebanon-builds-relationships/\">Read the full story →</a></p>",
+   "posted": "2026-12-05T06:11:00-06:00"
+  },
   {
    "id": "mem-202612042122-93f582640ab2481b",
    "kind": "memory",
@@ -3017,52 +3058,10 @@
    "lookback": 14,
    "html": "<p><img src=\"https://media.babylonbee.com/articles/6afe028a3438d6afe028a3438e.jpg\" alt=\"\"></p><p>U.S. — Early reviews for one of the most eagerly anticipated games in years began to trickle in, with many gamers expressing disappointment as Grand Theft Auto VI just turned out to be footage of normal life in California.</p><p><a href=\"https://babylonbee.com/news/disappointment-as-gta-vi-just-turns-out-to-be-footage-of-normal-life-in-california/\">Read the full story →</a></p>",
    "posted": "2026-11-29T21:21:00-06:00"
-  },
-  {
-   "id": "mem-202611292123-636b18226d6343ba",
-   "kind": "memory",
-   "category": "memory",
-   "person": "Memory",
-   "source": "Memory work",
-   "ref": "Deuteronomy 28:2–8",
-   "title": "✏️ Fill in the blanks · Deuteronomy 28:2–8",
-   "link": "https://sdarroh.github.io/good-feed/#mem-202611292123-636b18226d6343ba",
-   "image": "https://sdarroh.github.io/good-feed/cards/memory-blanks.png",
-   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/memory-blanks.png\" alt=\"\"></p><p>And all _____ _________ _____ come upon you and overtake you, _______ you _____ the voice of the LORD your God:<br>“Blessed shall you be in the city, and blessed shall you be in the country.<br>“Blessed _____ be the fruit of your body, the produce of your ground and the increase of your herds, the increase of _____ cattle and the _________ of _____ flocks.<br>“_______ _____ be your basket and your kneading bowl.<br>“Blessed shall you be when you come in, and blessed shall you be when you go out.<br>“The _____ will _____ _____ enemies who rise against you to be defeated before _____ face; _____ shall come out _______ you one way and _____ ______ you seven ways.<br>“The LORD _____ _______ the blessing on you in _____ storehouses and in all to which you set your hand, and He will bless you in the land _____ the LORD your God is giving you.</p><p><em>— Deuteronomy 28:2–8</em></p><p> </p><p> </p><p> </p><p> </p><p> </p><p> </p><hr><p><strong>↓ Check yourself</strong></p><p>And all these blessings shall come upon you and overtake you, because you obey the voice of the LORD your God:<br>“Blessed shall you be in the city, and blessed shall you be in the country.<br>“Blessed shall be the fruit of your body, the produce of your ground and the increase of your herds, the increase of your cattle and the offspring of your flocks.<br>“Blessed shall be your basket and your kneading bowl.<br>“Blessed shall you be when you come in, and blessed shall you be when you go out.<br>“The LORD will cause your enemies who rise against you to be defeated before your face; they shall come out against you one way and flee before you seven ways.<br>“The LORD will command the blessing on you in your storehouses and in all to which you set your hand, and He will bless you in the land which the LORD your God is giving you.</p><p><em>— Deuteronomy 28:2–8</em></p><p><small>Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved.</small></p>",
-   "posted": "2026-11-29T21:20:00-06:00"
-  },
-  {
-   "id": "mem-202611291802-b5f3598f3076ca29",
-   "kind": "memory",
-   "category": "memory",
-   "person": "Memory",
-   "source": "Memory work",
-   "ref": "Isaiah 54:9–10",
-   "title": "✏️ Fill in the blanks · Isaiah 54:9–10",
-   "link": "https://sdarroh.github.io/good-feed/#mem-202611291802-b5f3598f3076ca29",
-   "image": "https://sdarroh.github.io/good-feed/cards/memory-blanks.png",
-   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/memory-blanks.png\" alt=\"\"></p><p>“For _____ is like the waters of Noah to Me;<br>For as I have _____<br>That the ______ of Noah _____ no longer cover the _____,<br>So _____ I _____<br>That I _____ not be _____ with you, nor rebuke you.<br>For the mountains shall depart<br>And the hills be _______,<br>But My ________ shall not ______ from you,<br>Nor shall My covenant of peace be removed,”<br>Says the LORD, who has mercy on you.</p><p><em>— Isaiah 54:9–10</em></p><p> </p><p> </p><p> </p><p> </p><p> </p><p> </p><hr><p><strong>↓ Check yourself</strong></p><p>“For this is like the waters of Noah to Me;<br>For as I have sworn<br>That the waters of Noah would no longer cover the earth,<br>So have I sworn<br>That I would not be angry with you, nor rebuke you.<br>For the mountains shall depart<br>And the hills be removed,<br>But My kindness shall not depart from you,<br>Nor shall My covenant of peace be removed,”<br>Says the LORD, who has mercy on you.</p><p><em>— Isaiah 54:9–10</em></p><p><small>Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved.</small></p>",
-   "posted": "2026-11-29T18:02:00-06:00"
-  },
-  {
-   "id": "4dab58ce2d20caa5",
-   "title": "🎬 The Babylon Bee · 9 Simple Strategies To Protect Yourself From A Muslim Attacker",
-   "link": "https://babylonbee.com/news/9-simple-strategies-to-protect-yourself-from-a-muslim-attacker/",
-   "image": "https://media.babylonbee.com/articles/6afe26e65585a6afe26e65585b.jpg",
-   "audio": "",
-   "audio_type": "",
-   "kind": "story",
-   "source": "The Babylon Bee",
-   "person": "The Babylon Bee",
-   "category": "entertainment",
-   "must_see_source": false,
-   "lookback": 14,
-   "html": "<p><img src=\"https://media.babylonbee.com/articles/6afe26e65585a6afe26e65585b.jpg\" alt=\"\"></p><p>The odds of being violently attacked by a Muslim are increasing by the day, but that doesn&#x27;t mean you should resign yourself to it being inevitable. There are ways to protect yourself.</p><p><a href=\"https://babylonbee.com/news/9-simple-strategies-to-protect-yourself-from-a-muslim-attacker/\">Read the full story →</a></p>",
-   "posted": "2026-11-29T15:09:00-06:00"
   }
  ],
- "vine_last": "2026-12-04",
- "last_memory_ref": "Psalm 23",
- "votd_last": "2026-12-04",
+ "vine_last": "2026-12-05",
+ "last_memory_ref": "Psalm 103:1–6",
+ "votd_last": "2026-12-05",
  "spurgeon_last": "2026-12-01"
 }
