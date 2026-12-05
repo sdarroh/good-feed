@@ -159,7 +159,6 @@
   }
  },
  "batches_done": [
-  "2026-11-29@18",
   "2026-11-29@21",
   "2026-11-30@6",
   "2026-11-30@9",
@@ -188,7 +187,8 @@
   "2026-12-04@6",
   "2026-12-04@9",
   "2026-12-04@12",
-  "2026-12-04@15"
+  "2026-12-04@15",
+  "2026-12-04@18"
  ],
  "pool": {
   "00d36632fd403b32": {
@@ -263,24 +263,6 @@
    "lookback": 14,
    "seen": "2026-12-03T12:17:00-06:00"
   },
-  "36e5ba9b1adaf6c3": {
-   "id": "36e5ba9b1adaf6c3",
-   "title": "Cow Wondering Why The Heck Someone Put A Baby In His Feed Trough",
-   "link": "https://babylonbee.com/news/cow-wondering-why-the-heck-someone-put-a-baby-in-his-feed-trough/",
-   "published": "Fri, 04 Dec 2026 13:56:20 -0500",
-   "summary": "<img src=\"https://media.babylonbee.com/articles/6b130b9d18c286b130b9d18c29.jpg\" width=\"400\" style=\"width: 100%; max-width: 400px;\"><p>BETHLEHEM — A local cow reportedly spent yesterday evening staring in confusion at a newborn infant wrapped in swaddling cloths who had been placed directly inside the feed trough the cow always eats from.</p>",
-   "image": "https://media.babylonbee.com/articles/6b130b9d18c286b130b9d18c29.jpg",
-   "audio": "",
-   "audio_type": "",
-   "duration": "",
-   "kind": "story",
-   "source": "The Babylon Bee",
-   "person": "The Babylon Bee",
-   "category": "entertainment",
-   "must_see_source": false,
-   "lookback": 14,
-   "seen": "2026-12-04T13:29:00-06:00"
-  },
   "65a625e1f2f3d738": {
    "id": "65a625e1f2f3d738",
    "title": "Mamdani Imposes 60% Tax On All Presents Delivered By Santa",
@@ -299,13 +281,13 @@
    "lookback": 14,
    "seen": "2026-12-04T13:29:00-06:00"
   },
-  "a20f204b6fc8f047": {
-   "id": "a20f204b6fc8f047",
-   "title": "Too Far? 49ers Defense Celebrates Interception By Performing ‘Fiddler On The Roof’ In Its Entirety",
-   "link": "https://babylonbee.com/news/too-far-49ers-defense-celebrates-interception-by-performing-fiddler-on-the-roof-in-its-entirety/",
-   "published": "Fri, 04 Dec 2026 15:44:26 -0500",
-   "summary": "<img src=\"https://media.babylonbee.com/articles/6b131c90a3aef6b131c90a3af0.jpg\" width=\"400\" style=\"width: 100%; max-width: 400px;\"><p>SANTA CLARA, CA — Raising concerns that NFL turnover celebrations may be getting out of hand, the San Francisco 49ers defense celebrated an interception last Sunday by performing the musical Fiddler on the Roof in its entirety.</p>",
-   "image": "https://media.babylonbee.com/articles/6b131c90a3aef6b131c90a3af0.jpg",
+  "b1afef67b5038aea": {
+   "id": "b1afef67b5038aea",
+   "title": "Father Beginning To Suspect Rules Of Lightsaber Duel Rigged So Kid Will Never Lose",
+   "link": "https://babylonbee.com/news/father-beginning-to-suspect-rules-of-lightsaber-duel-rigged-so-kid-will-never-lose/",
+   "published": "Fri, 04 Dec 2026 16:55:28 -0500",
+   "summary": "<img src=\"https://media.babylonbee.com/articles/6b1319ab474356b1319ab47436.jpg\" width=\"400\" style=\"width: 100%; max-width: 400px;\"><p>MIAMISBURG, OH — Lying on the floor in fake agony as his imaginary limb went flying off the edge of Tyler Land, a floating platform in Cloud City, Greg Halvorsen began to suspect that the rules of a lightsaber duel were somehow rigged so that his kid would never lose.</p>",
+   "image": "https://media.babylonbee.com/articles/6b1319ab474356b1319ab47436.jpg",
    "audio": "",
    "audio_type": "",
    "duration": "",
@@ -315,15 +297,15 @@
    "category": "entertainment",
    "must_see_source": false,
    "lookback": 14,
-   "seen": "2026-12-04T15:10:00-06:00"
+   "seen": "2026-12-04T18:14:00-06:00"
   },
-  "3265606b4040d16e": {
-   "id": "3265606b4040d16e",
-   "title": "Monopoly Community Chest Card Informs Player He Lost His Life Savings Investing In Bitcoin",
-   "link": "https://babylonbee.com/news/monopoly-community-chest-card-informs-player-he-lost-his-life-savings-investing-in-bitcoin/",
-   "published": "Fri, 04 Dec 2026 14:42:58 -0500",
-   "summary": "<img src=\"https://media.babylonbee.com/articles/6b13164fe55d26b13164fe55d3.jpg\" width=\"400\" style=\"width: 100%; max-width: 400px;\"><p>CAMAS, WA — A family game night took an unexpected turn Thursday evening when local player Trevor Jordan drew a Monopoly Community Chest card that informed him that he had lost his life savings from investing in Bitcoin.</p>",
-   "image": "https://media.babylonbee.com/articles/6b13164fe55d26b13164fe55d3.jpg",
+  "698e43232d6758f6": {
+   "id": "698e43232d6758f6",
+   "title": "Liberals Come Out Against Assault Rifle Ban After Remembering They Can Use Them To Kill Conservatives",
+   "link": "https://babylonbee.com/news/liberals-come-out-against-assault-rifle-ban-after-remembering-they-can-use-them-to-kill-conservatives/",
+   "published": "Fri, 04 Dec 2026 16:33:17 -0500",
+   "summary": "<img src=\"https://media.babylonbee.com/articles/6b13312bc3c566b13312bc3c57.jpg\" width=\"400\" style=\"width: 100%; max-width: 400px;\"><p>U.S. — In an unexpected turn of events, liberals across the United States came out against the proposed assault rifle ban after remembering that they could use assault rifles to kill conservatives.</p>",
+   "image": "https://media.babylonbee.com/articles/6b13312bc3c566b13312bc3c57.jpg",
    "audio": "",
    "audio_type": "",
    "duration": "",
@@ -333,7 +315,7 @@
    "category": "entertainment",
    "must_see_source": false,
    "lookback": 14,
-   "seen": "2026-12-04T15:10:00-06:00"
+   "seen": "2026-12-04T18:14:00-06:00"
   }
  },
  "released_ids": {
@@ -817,10 +799,108 @@
   "302d2fe4b1d40b34": "2026-12-04",
   "b074fe3b3d48ee75": "2026-12-04",
   "42fd4711b06871c0": "2026-12-04",
-  "1623f0deb4325bee": "2026-12-04"
+  "1623f0deb4325bee": "2026-12-04",
+  "ea56e81ed5acdd74": "2026-12-04",
+  "46ca12ac9eb0f41c": "2026-12-04",
+  "36e5ba9b1adaf6c3": "2026-12-04",
+  "a20f204b6fc8f047": "2026-12-04",
+  "3265606b4040d16e": "2026-12-04"
  },
  "warned": {},
  "feed": [
+  {
+   "id": "ea56e81ed5acdd74",
+   "title": "🎬 The Babylon Bee · Are Christians Allowed To Play Video Games? Only If It's One Of These 15 Titles",
+   "link": "https://babylonbee.com/news/are-christians-allowed-to-play-video-games-only-if-its-one-of-these-15-titles/",
+   "image": "https://media.babylonbee.com/articles/6b131eefbdc4b6b131eefbdc4c.jpg",
+   "audio": "",
+   "audio_type": "",
+   "kind": "story",
+   "source": "The Babylon Bee",
+   "person": "The Babylon Bee",
+   "category": "entertainment",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b131eefbdc4b6b131eefbdc4c.jpg\" alt=\"\"></p><p>With the release of Grand Theft Auto VI, one of the most violent and worldly video games ever created, Christians are once again asking themselves if they should be playing video games at all. And we&#x27;re here with the answer.</p><p><a href=\"https://babylonbee.com/news/are-christians-allowed-to-play-video-games-only-if-its-one-of-these-15-titles/\">Read the full story →</a></p>",
+   "posted": "2026-12-04T18:14:00-06:00"
+  },
+  {
+   "id": "mem-202612041814-0f12faf52f21a301",
+   "kind": "memory",
+   "category": "memory",
+   "person": "Memory",
+   "source": "Memory work",
+   "ref": "Psalm 91",
+   "title": "✏️ Fill in the blanks · Psalm 91",
+   "link": "https://sdarroh.github.io/good-feed/#mem-202612041814-0f12faf52f21a301",
+   "image": "https://sdarroh.github.io/good-feed/cards/memory-blanks.png",
+   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/memory-blanks.png\" alt=\"\"></p><p>He who dwells in the secret _____ of the Most _____<br>Shall _____ under the ______ of the Almighty.<br>I will say of the LORD, “He is my refuge and my ________;<br>My God, in Him I will trust.”</p><p>______ He shall deliver you from the snare of the fowler<br>And from the ________ __________.<br>He shall cover you with His feathers,<br>And under His _____ you shall take refuge;<br>His _____ shall be your shield and _______.<br>You shall not be afraid of the terror by _____,<br>Nor of the _____ that _____ by _____,<br>Nor of the __________ that walks in ________,<br>Nor of the ___________ that lays _____ at _______.<br>A ________ may _____ at your side,<br>And ten thousand at your right _____;<br>But it shall not come _____ you.<br>Only with your eyes shall you _____,<br>And see the reward of the ______.</p><p>Because you have _____ the LORD, who is my refuge,<br>Even the Most High, your ________ place,<br>No _____ shall ______ you,<br>Nor shall any plague _____ near your dwelling;<br>For He shall give His angels charge over you,<br>To _____ you in all your ways.<br>In their _____ they shall _____ you up,<br>Lest you _____ your foot against a _____.<br>You shall _____ upon the lion and the cobra,<br>The young _____ and the _______ you shall trample _________.</p><p>“Because he has _____ his _____ upon Me, therefore I will _______ him;<br>I will set him on high, because he has known My _____.<br>He shall call upon Me, and I will answer him;<br>I will be with him in _______;<br>I will deliver him and _____ him.<br>With long life I will satisfy him,<br>And _____ him My _________.”</p><p><em>— Psalm 91</em></p><p> </p><p> </p><p> </p><p> </p><p> </p><p> </p><hr><p><strong>↓ Check yourself</strong></p><p>He who dwells in the secret place of the Most High<br>Shall abide under the shadow of the Almighty.<br>I will say of the LORD, “He is my refuge and my fortress;<br>My God, in Him I will trust.”</p><p>Surely He shall deliver you from the snare of the fowler<br>And from the perilous pestilence.<br>He shall cover you with His feathers,<br>And under His wings you shall take refuge;<br>His truth shall be your shield and buckler.<br>You shall not be afraid of the terror by night,<br>Nor of the arrow that flies by day,<br>Nor of the pestilence that walks in darkness,<br>Nor of the destruction that lays waste at noonday.<br>A thousand may fall at your side,<br>And ten thousand at your right hand;<br>But it shall not come near you.<br>Only with your eyes shall you look,<br>And see the reward of the wicked.</p><p>Because you have made the LORD, who is my refuge,<br>Even the Most High, your dwelling place,<br>No evil shall befall you,<br>Nor shall any plague come near your dwelling;<br>For He shall give His angels charge over you,<br>To keep you in all your ways.<br>In their hands they shall bear you up,<br>Lest you dash your foot against a stone.<br>You shall tread upon the lion and the cobra,<br>The young lion and the serpent you shall trample underfoot.</p><p>“Because he has set his love upon Me, therefore I will deliver him;<br>I will set him on high, because he has known My name.<br>He shall call upon Me, and I will answer him;<br>I will be with him in trouble;<br>I will deliver him and honor him.<br>With long life I will satisfy him,<br>And show him My salvation.”</p><p><em>— Psalm 91</em></p><p><small>Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved.</small></p>",
+   "posted": "2026-12-04T18:13:00-06:00"
+  },
+  {
+   "id": "46ca12ac9eb0f41c",
+   "title": "🎬 The Babylon Bee · Wise Men Delayed Three Hours Waiting For CVS Employee To Unlock The Frankincense",
+   "link": "https://babylonbee.com/news/wise-men-delayed-three-hours-waiting-for-cvs-employee-to-unlock-the-frankincense/",
+   "image": "https://media.babylonbee.com/articles/6b13341520f606b13341520f61.jpg",
+   "audio": "",
+   "audio_type": "",
+   "kind": "story",
+   "source": "The Babylon Bee",
+   "person": "The Babylon Bee",
+   "category": "entertainment",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b13341520f606b13341520f61.jpg\" alt=\"\"></p><p>BETHLEHEM — Three wise men on their way to worship the newborn King were reportedly delayed for three hours while waiting for a CVS employee to come unlock the glass case containing the frankincense.</p><p><a href=\"https://babylonbee.com/news/wise-men-delayed-three-hours-waiting-for-cvs-employee-to-unlock-the-frankincense/\">Read the full story →</a></p>",
+   "posted": "2026-12-04T18:12:00-06:00"
+  },
+  {
+   "id": "36e5ba9b1adaf6c3",
+   "title": "🎬 The Babylon Bee · Cow Wondering Why The Heck Someone Put A Baby In His Feed Trough",
+   "link": "https://babylonbee.com/news/cow-wondering-why-the-heck-someone-put-a-baby-in-his-feed-trough/",
+   "image": "https://media.babylonbee.com/articles/6b130b9d18c286b130b9d18c29.jpg",
+   "audio": "",
+   "audio_type": "",
+   "kind": "story",
+   "source": "The Babylon Bee",
+   "person": "The Babylon Bee",
+   "category": "entertainment",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b130b9d18c286b130b9d18c29.jpg\" alt=\"\"></p><p>BETHLEHEM — A local cow reportedly spent yesterday evening staring in confusion at a newborn infant wrapped in swaddling cloths who had been placed directly inside the feed trough the cow always eats from.</p><p><a href=\"https://babylonbee.com/news/cow-wondering-why-the-heck-someone-put-a-baby-in-his-feed-trough/\">Read the full story →</a></p>",
+   "posted": "2026-12-04T18:11:00-06:00"
+  },
+  {
+   "id": "a20f204b6fc8f047",
+   "title": "🎬 The Babylon Bee · Too Far? 49ers Defense Celebrates Interception By Performing ‘Fiddler On The Roof’ In Its Entirety",
+   "link": "https://babylonbee.com/news/too-far-49ers-defense-celebrates-interception-by-performing-fiddler-on-the-roof-in-its-entirety/",
+   "image": "https://media.babylonbee.com/articles/6b131c90a3aef6b131c90a3af0.jpg",
+   "audio": "",
+   "audio_type": "",
+   "kind": "story",
+   "source": "The Babylon Bee",
+   "person": "The Babylon Bee",
+   "category": "entertainment",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b131c90a3aef6b131c90a3af0.jpg\" alt=\"\"></p><p>SANTA CLARA, CA — Raising concerns that NFL turnover celebrations may be getting out of hand, the San Francisco 49ers defense celebrated an interception last Sunday by performing the musical Fiddler on the Roof in its entirety.</p><p><a href=\"https://babylonbee.com/news/too-far-49ers-defense-celebrates-interception-by-performing-fiddler-on-the-roof-in-its-entirety/\">Read the full story →</a></p>",
+   "posted": "2026-12-04T18:10:00-06:00"
+  },
+  {
+   "id": "3265606b4040d16e",
+   "title": "🎬 The Babylon Bee · Monopoly Community Chest Card Informs Player He Lost His Life Savings Investing In Bitcoin",
+   "link": "https://babylonbee.com/news/monopoly-community-chest-card-informs-player-he-lost-his-life-savings-investing-in-bitcoin/",
+   "image": "https://media.babylonbee.com/articles/6b13164fe55d26b13164fe55d3.jpg",
+   "audio": "",
+   "audio_type": "",
+   "kind": "story",
+   "source": "The Babylon Bee",
+   "person": "The Babylon Bee",
+   "category": "entertainment",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b13164fe55d26b13164fe55d3.jpg\" alt=\"\"></p><p>CAMAS, WA — A family game night took an unexpected turn Thursday evening when local player Trevor Jordan drew a Monopoly Community Chest card that informed him that he had lost his life savings from investing in Bitcoin.</p><p><a href=\"https://babylonbee.com/news/monopoly-community-chest-card-informs-player-he-lost-his-life-savings-investing-in-bitcoin/\">Read the full story →</a></p>",
+   "posted": "2026-12-04T18:09:00-06:00"
+  },
   {
    "id": "mem-202612040927-9134d1b409a601a2",
    "kind": "memory",
@@ -2979,87 +3059,10 @@
    "lookback": 14,
    "html": "<p><img src=\"https://media.babylonbee.com/articles/6afe2f39288f06afe2f39288f1.jpg\" alt=\"\"></p><p>FRESNO, CA — A friendly game of the classic tabletop role-playing game Dungeons &amp; Dragons ended almost as soon as it had begun this week after the entire group showed up to play as the same disabled androgynous polyqueer half-tiefling character.</p><p><a href=\"https://babylonbee.com/news/awkward-moment-as-entire-dd-group-shows-up-with-same-disabled-androgynous-polyqueer-half-tiefling-character/\">Read the full story →</a></p>",
    "posted": "2026-11-29T15:04:00-06:00"
-  },
-  {
-   "id": "095c7cb7651263d2",
-   "title": "🎥 Tim Hawkins · BIG difference 🤡",
-   "link": "https://www.youtube.com/shorts/Dal9kvDnDnA",
-   "image": "https://i1.ytimg.com/vi/Dal9kvDnDnA/hqdefault.jpg",
-   "video_id": "Dal9kvDnDnA",
-   "kind": "video",
-   "source": "Tim Hawkins",
-   "person": "Tim Hawkins",
-   "category": "entertainment",
-   "must_see_source": false,
-   "lookback": 90,
-   "html": "<p><iframe src=\"https://www.youtube.com/embed/Dal9kvDnDnA\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/Dal9kvDnDnA\"><img src=\"https://i1.ytimg.com/vi/Dal9kvDnDnA/hqdefault.jpg\" alt=\"\"></a></p>",
-   "posted": "2026-11-29T15:03:00-06:00"
-  },
-  {
-   "id": "vine-2026-11-29",
-   "kind": "devotional",
-   "category": "devotional",
-   "person": "The True Vine",
-   "source": "The True Vine",
-   "title": "🌿 The True Vine · Day 29: Election",
-   "link": "https://media.sabda.org/alkitab-12/ccel/m/murray/true_vin/vine32.htm",
-   "image": "https://sdarroh.github.io/good-feed/cards/vine-29.png",
-   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/vine-29.png\" alt=\"\"></p>\n<p><em>Ye Did Not Choose Me, But I Chose You, and Appointed You That Ye Should Go and Bear Fruit</em>--John 15:16 <br> <br> The branch does not choose the vine, or decide on which vine it will grow. The vine brings forth the branch, as and where it will. Even so Christ says: \"Ye did not choose me, but I chose you.\" But some will say is not just this the difference between the branch in the natural and in the spiritual world, that man has a will and a power of choosing, and that it is in virtue of his having decided to accept Christ, his having chosen Him as Lord, that he is now a branch? This is undoubtedly true. And yet it is only half a truth. The lesson of the Vine, and the teaching of our Lord, points to the other half, the deeper, the divine side of our being in Christ. If He had not chosen us, we had never chosen Him. Our choosing Him was the result of His choosing us, and taking hold of us. In the very nature of things, it is His prerogative as Vine to choose and create His own branch. We owe all we are to \"the election of grace.\" If we want to know Christ as the true Vine, the sole origin and strength of the branch life, and ourselves as branches in our absolute, most blessed, and most secure dependence upon Him, let us drink deep of this blessed truth: \"Ye did not choose me, but I chose you.\"<br> And with what view does Christ say this? That they may know what the object is for which He chose them, and find, in their faith in His election, the certainty of fulfilling their destiny. Throughout Scripture this is the great object of the teaching of election. \"Predestinated to be conformed to the image of his son.\" (to be branches in the image and likeness of the Vine). \"Chosen that we should be holy.\" \"Chosen to salvation, through sanctification of the Spirit.\" \"Elect in sanctification of the Spirit unto obedience.\" Some have abused the doctrine of election, and others, for fear of its abuse, have rejected it, because they have overlooked this teaching. They have occupied themselves with its hidden origin in eternity, with the inscrutable mysteries of the counsels of God instead of accepting the revelation of its purpose in time, and the blessings it brings into our Christian life.<br> Just think what these blessings are. In our verse Christ reveals His twofold purpose in choosing us to be His branches: that we may bear fruit on earth, and have power in prayer in Heaven. What confidence the thought that He has chosen us for this gives, that He will not fail to fit us for carrying out His purpose! What assurance that we can bear fruit that will abide, and can pray so as to obtain! What a continual call to the deepest humility and praise, to the most entire dependence and expectancy! He would not choose us for what we are not fit for, or what He could not fit us for. He has chosen us; this is the pledge, He will do all in us.<br> Let us listen in silence of soul to our holy Vine speaking to each of us: \"You did not choose Me!\" And let us say, \"Yea, Lord, but I chose You! Amen, Lord!\" Ask Him to show what this means. In Him, the true Vine, your life as branch has its divine origin, its eternal security, and the power to fulfill His purpose. From Him to whose will of love you owe all, you may expect all. In Him, His purpose, and His power, and His faithfulness, in His love let me abide.<br> <em>I chose you.</em> Lord, teach me what this means--that Thou hast set Thy heart on me, and chosen me to bear fruit that will abide, and to pray prayer that will prevail. In this Thine eternal purpose my soul would rest itself and say: \"What He chose me for I will be, I can be, I shall be.\"</p>\n<p><small>Andrew Murray, <em>The True Vine</em> (1898), day 29 of 31. Public domain. <a href=\"https://media.sabda.org/alkitab-12/ccel/m/murray/true_vin/vine32.htm\">Source</a></small></p>",
-   "posted": "2026-11-29T06:04:00-06:00"
-  },
-  {
-   "id": "spurgeon-2026-11-29",
-   "kind": "devotional",
-   "category": "devotional",
-   "person": "Spurgeon",
-   "source": "Spurgeon",
-   "title": "🌅 Morning and Evening · November 29: \"Thou shalt not go up and down as a talebearer among thy people ... Thou shalt in any wise rebuke thy neighbour, and not suffer sin upon him.\"",
-   "link": "https://www.blueletterbible.org/devotionals/me/view.cfm?Time=am&doy=333",
-   "image": "https://sdarroh.github.io/good-feed/cards/spurgeon.png",
-   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/spurgeon.png\" alt=\"\"></p><blockquote><p>&quot;Thou shalt not go up and down as a talebearer among thy people ... Thou shalt in any wise rebuke thy neighbour, and not suffer sin upon him.&quot;<br><em>— Leviticus 19:16, 17</em></p></blockquote><p>Tale-bearing emits a threefold poison; for it injures the teller, the hearer, and the person concerning whom the tale is told. Whether the report be true or false, we are by this precept of God&#x27;s Word forbidden to spread it. The reputations of the Lord&#x27;s people should be very precious in our sight, and we should count it shame to help the devil to dishonour the Church and the name of the Lord. Some tongues need a bridle rather than a spur. Many glory in pulling down their brethren, as if thereby they raised themselves. Noah&#x27;s wise sons cast a mantle over their father, and he who exposed him earned a fearful curse. We may ourselves one of these dark days need forbearance and silence from our brethren, let us render it cheerfully to those who require it now. Be this our family rule, and our personal bond—Speak evil of no man.</p><p>The Holy Spirit, however, permits us to censure sin, and prescribes the way in which we are to do it. It must be done by rebuking our brother to his face, not by railing behind his back. This course is manly, brotherly, Christlike, and under God&#x27;s blessing will be useful. Does the flesh shrink from it? Then we must lay the greater stress upon our conscience, and keep ourselves to the work, lest by suffering sin upon our friend we become ourselves partakers of it. Hundreds have been saved from gross sins by the timely, wise, affectionate warnings of faithful ministers and brethren. Our Lord Jesus has set us a gracious example of how to deal with erring friends in his warning given to Peter, the prayer with which he preceded it, and the gentle way in which he bore with Peter&#x27;s boastful denial that he needed such a caution.</p><p><small>C. H. Spurgeon, <em>Morning and Evening</em> (1865–68), morning reading. Public domain, text from CCEL.</small></p>",
-   "posted": "2026-11-29T06:03:00-06:00"
-  },
-  {
-   "id": "votd-2026-11-29",
-   "kind": "devotional",
-   "category": "devotional",
-   "person": "Verse of the Day",
-   "source": "Verse of the Day",
-   "title": "☀️ Verse of the Day · Psalm 136:1,26",
-   "link": "https://www.biblegateway.com/passage/?search=Psalm%20136%3A1%2C26&amp;version=NKJV",
-   "image": "https://sdarroh.github.io/good-feed/cards/votd.png",
-   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/votd.png\" alt=\"\"></p><blockquote><p>[Thanksgiving to God for His Enduring Mercy] Oh, give thanks to the Lord, for He is good! For His mercy endures forever.</p></blockquote><p><em>— Psalm 136:1,26 (NKJV)</em></p><p><small>Verse of the Day from <a href=\"https://www.biblegateway.com\">BibleGateway.com</a>.</small></p>",
-   "posted": "2026-11-29T06:02:00-06:00"
-  },
-  {
-   "id": "mem-202611282108-7694acd4aedeea0e",
-   "kind": "memory",
-   "category": "memory",
-   "person": "Memory",
-   "source": "Memory work",
-   "ref": "Isaiah 54:9–10",
-   "title": "📖 Isaiah 54:9–10",
-   "link": "https://sdarroh.github.io/good-feed/#mem-202611282108-7694acd4aedeea0e",
-   "image": "https://sdarroh.github.io/good-feed/cards/memory-verse.png",
-   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/memory-verse.png\" alt=\"\"></p><p>“For this is like the waters of Noah to Me;<br>For as I have sworn<br>That the waters of Noah would no longer cover the earth,<br>So have I sworn<br>That I would not be angry with you, nor rebuke you.<br>For the mountains shall depart<br>And the hills be removed,<br>But My kindness shall not depart from you,<br>Nor shall My covenant of peace be removed,”<br>Says the LORD, who has mercy on you.</p><p><em>— Isaiah 54:9–10</em></p><p><small>Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved.</small></p>",
-   "posted": "2026-11-28T21:08:00-06:00"
-  },
-  {
-   "id": "mem-202611282108-2ad79e8def53aabf",
-   "kind": "memory",
-   "category": "memory",
-   "person": "Memory",
-   "source": "Memory work",
-   "ref": "Psalm 91",
-   "title": "📖 Psalm 91",
-   "link": "https://sdarroh.github.io/good-feed/#mem-202611282108-2ad79e8def53aabf",
-   "image": "https://sdarroh.github.io/good-feed/cards/memory-verse.png",
-   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/memory-verse.png\" alt=\"\"></p><p>He who dwells in the secret place of the Most High<br>Shall abide under the shadow of the Almighty.<br>I will say of the LORD, “He is my refuge and my fortress;<br>My God, in Him I will trust.”</p><p>Surely He shall deliver you from the snare of the fowler<br>And from the perilous pestilence.<br>He shall cover you with His feathers,<br>And under His wings you shall take refuge;<br>His truth shall be your shield and buckler.<br>You shall not be afraid of the terror by night,<br>Nor of the arrow that flies by day,<br>Nor of the pestilence that walks in darkness,<br>Nor of the destruction that lays waste at noonday.<br>A thousand may fall at your side,<br>And ten thousand at your right hand;<br>But it shall not come near you.<br>Only with your eyes shall you look,<br>And see the reward of the wicked.</p><p>Because you have made the LORD, who is my refuge,<br>Even the Most High, your dwelling place,<br>No evil shall befall you,<br>Nor shall any plague come near your dwelling;<br>For He shall give His angels charge over you,<br>To keep you in all your ways.<br>In their hands they shall bear you up,<br>Lest you dash your foot against a stone.<br>You shall tread upon the lion and the cobra,<br>The young lion and the serpent you shall trample underfoot.</p><p>“Because he has set his love upon Me, therefore I will deliver him;<br>I will set him on high, because he has known My name.<br>He shall call upon Me, and I will answer him;<br>I will be with him in trouble;<br>I will deliver him and honor him.<br>With long life I will satisfy him,<br>And show him My salvation.”</p><p><em>— Psalm 91</em></p><p><small>Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved.</small></p>",
-   "posted": "2026-11-28T21:07:00-06:00"
   }
  ],
  "vine_last": "2026-12-04",
- "last_memory_ref": "Proverbs 3:5–6",
+ "last_memory_ref": "Ephesians 3:14–21",
  "votd_last": "2026-12-04",
  "spurgeon_last": "2026-12-01"
 }
