@@ -159,7 +159,6 @@
   }
  },
  "batches_done": [
-  "2026-11-30@15",
   "2026-11-30@18",
   "2026-11-30@21",
   "2026-12-01@6",
@@ -188,7 +187,8 @@
   "2026-12-04@21",
   "2026-12-05@6",
   "2026-12-05@9",
-  "2026-12-05@12"
+  "2026-12-05@12",
+  "2026-12-05@15"
  ],
  "pool": {
   "00d36632fd403b32": {
@@ -828,10 +828,27 @@
   "1fdc57dd41a74c06": "2026-12-04",
   "1534a93866a4462b": "2026-12-05",
   "7940c87c4c502757": "2026-12-05",
-  "9091a993ec26a9c3": "2026-12-05"
+  "9091a993ec26a9c3": "2026-12-05",
+  "fca5fc76abda3880": "2026-12-05"
  },
  "warned": {},
  "feed": [
+  {
+   "id": "fca5fc76abda3880",
+   "title": "🌍 Voice of the Martyrs · IRAN: Samira Argued Against All Religions; Then She Received a Sign From Jesus",
+   "link": "https://www.persecution.com/stories/iran-samira-argued-against-all-religions-then-she-received-a-sign-from-jesus/",
+   "image": "https://sdarroh.github.io/good-feed/cards/cat-missions.png",
+   "audio": "",
+   "audio_type": "",
+   "kind": "story",
+   "source": "Voice of the Martyrs",
+   "person": "Voice of the Martyrs",
+   "category": "missions",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/cat-missions.png\" alt=\"\"></p><p>Samira grew up in a Muslim family. Her father’s dream for his first-born child was that she would become a Quranic scholar. Instead, Samira became an atheist, and even an “atheist evangelist” urging family and friends to reject all religions. Then Samira got a job as an English teacher in China. It…</p><p><a href=\"https://www.persecution.com/stories/iran-samira-argued-against-all-religions-then-she-received-a-sign-from-jesus/\">Read the full story →</a></p>",
+   "posted": "2026-12-05T15:07:00-06:00"
+  },
   {
    "id": "mem-202612050900-7694acd4aedeea0e",
    "kind": "memory",
@@ -3060,25 +3077,10 @@
    "lookback": 14,
    "html": "<p><img src=\"https://www.mnnonline.org/wp-content/uploads/2024/01/piotr-chrobot-KqEYj1VHA_o-unsplash-300x191.jpg\" alt=\"\"></p><p>Lebanon (MNN) – In Lebanon, humanitarian crises are stacking up faster than the country can recover. Right now, more than a million Lebanese are facing acute food insecurity. The World Food Programme says that number is expected to rise going into 2027. Years of economic turmoil, regional conflict…</p><p><a href=\"https://www.mnnonline.org/news/as-lebanon-faces-mounting-food-insecurity-churches-step-up/\">Read the full story →</a></p>",
    "posted": "2026-11-30T07:36:00-06:00"
-  },
-  {
-   "id": "2e3e844f30d3c2ef",
-   "title": "🎥 Tim Tebow · While You Shop On Cyber Monday",
-   "link": "https://www.youtube.com/shorts/kieXxeYFv_4",
-   "image": "https://i4.ytimg.com/vi/kieXxeYFv_4/hqdefault.jpg",
-   "video_id": "kieXxeYFv_4",
-   "kind": "video",
-   "source": "Tim Tebow",
-   "person": "Tim Tebow",
-   "category": "leaders",
-   "must_see_source": false,
-   "lookback": 90,
-   "html": "<p><iframe src=\"https://www.youtube.com/embed/kieXxeYFv_4\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/kieXxeYFv_4\"><img src=\"https://i4.ytimg.com/vi/kieXxeYFv_4/hqdefault.jpg\" alt=\"\"></a></p><p>Today is Cyber Monday, and everyone is shopping for the best deals. Some men in America are shopping too, but they’re buying sex with children. Every day, roughly 300,000 sex ads are posted online in the United States, and tens of thousands of them feature children. Buyers don’t see a daughter or a…</p>",
-   "posted": "2026-11-30T07:35:00-06:00"
   }
  ],
  "vine_last": "2026-12-05",
- "last_memory_ref": "Psalm 103:1–6",
+ "last_memory_ref": "Isaiah 54:9–10",
  "votd_last": "2026-12-05",
  "spurgeon_last": "2026-12-01"
 }
