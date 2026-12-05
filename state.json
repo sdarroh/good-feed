@@ -159,7 +159,6 @@
   }
  },
  "batches_done": [
-  "2026-11-30@9",
   "2026-11-30@12",
   "2026-11-30@15",
   "2026-11-30@18",
@@ -188,7 +187,8 @@
   "2026-12-04@15",
   "2026-12-04@18",
   "2026-12-04@21",
-  "2026-12-05@6"
+  "2026-12-05@6",
+  "2026-12-05@9"
  ],
  "pool": {
   "00d36632fd403b32": {
@@ -316,6 +316,24 @@
    "must_see_source": false,
    "lookback": 14,
    "seen": "2026-12-04T18:14:00-06:00"
+  },
+  "ec667a6297bb08b2": {
+   "id": "ec667a6297bb08b2",
+   "title": "Dad Plans To Avoid Christmas Eve Chaos By Shopping On Christmas Day",
+   "link": "https://babylonbee.com/news/dad-plans-to-avoid-christmas-eve-chaos-by-shopping-on-christmas-day/",
+   "published": "Sat, 05 Dec 2026 07:59:08 -0500",
+   "summary": "<img src=\"https://media.babylonbee.com/articles/6b0f277b553166b0f277b55317.jpg\" width=\"400\" style=\"width: 100%; max-width: 400px;\"><p>INDIANAPOLIS, IN — Determined to avoid the chaos of last-minute Christmas Eve shopping this year, local dad Brian Dawes cleverly decided to simply wait and do his shopping on Christmas Day.</p>",
+   "image": "https://media.babylonbee.com/articles/6b0f277b553166b0f277b55317.jpg",
+   "audio": "",
+   "audio_type": "",
+   "duration": "",
+   "kind": "story",
+   "source": "The Babylon Bee",
+   "person": "The Babylon Bee",
+   "category": "entertainment",
+   "must_see_source": false,
+   "lookback": 14,
+   "seen": "2026-12-05T09:00:00-06:00"
   }
  },
  "released_ids": {
@@ -808,10 +826,70 @@
   "a11f116232c88447": "2026-12-04",
   "ddaf6a4edcc20ec3": "2026-12-04",
   "1fdc57dd41a74c06": "2026-12-04",
-  "1534a93866a4462b": "2026-12-05"
+  "1534a93866a4462b": "2026-12-05",
+  "7940c87c4c502757": "2026-12-05",
+  "9091a993ec26a9c3": "2026-12-05"
  },
  "warned": {},
  "feed": [
+  {
+   "id": "mem-202612050900-7694acd4aedeea0e",
+   "kind": "memory",
+   "category": "memory",
+   "person": "Memory",
+   "source": "Memory work",
+   "ref": "Isaiah 54:9–10",
+   "title": "📖 Isaiah 54:9–10",
+   "link": "https://sdarroh.github.io/good-feed/#mem-202612050900-7694acd4aedeea0e",
+   "image": "https://sdarroh.github.io/good-feed/cards/memory-verse.png",
+   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/memory-verse.png\" alt=\"\"></p><p>“For this is like the waters of Noah to Me;<br>For as I have sworn<br>That the waters of Noah would no longer cover the earth,<br>So have I sworn<br>That I would not be angry with you, nor rebuke you.<br>For the mountains shall depart<br>And the hills be removed,<br>But My kindness shall not depart from you,<br>Nor shall My covenant of peace be removed,”<br>Says the LORD, who has mercy on you.</p><p><em>— Isaiah 54:9–10</em></p><p><small>Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved.</small></p>",
+   "posted": "2026-12-05T09:00:00-06:00"
+  },
+  {
+   "id": "7940c87c4c502757",
+   "title": "🎬 The Babylon Bee · ‘I Can Stop Whenever I Want,’ Says Wife Purchasing 178th Seasonal Wreath",
+   "link": "https://babylonbee.com/news/i-can-stop-whenever-i-want-says-wife-purchasing-178th-seasonal-wreath/",
+   "image": "https://media.babylonbee.com/articles/6b0f021dd6cda6b0f021dd6cdb.jpg",
+   "audio": "",
+   "audio_type": "",
+   "kind": "story",
+   "source": "The Babylon Bee",
+   "person": "The Babylon Bee",
+   "category": "entertainment",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b0f021dd6cda6b0f021dd6cdb.jpg\" alt=\"\"></p><p>FRANKLIN, TN — Local wife Emily Henderson insisted her seasonal decorating habit was completely under control as she carried her 178th wreath to the register at Hobby Lobby.</p><p><a href=\"https://babylonbee.com/news/i-can-stop-whenever-i-want-says-wife-purchasing-178th-seasonal-wreath/\">Read the full story →</a></p>",
+   "posted": "2026-12-05T08:59:00-06:00"
+  },
+  {
+   "id": "mem-202612050900-893159bdd995899c",
+   "kind": "memory",
+   "category": "memory",
+   "person": "Memory",
+   "source": "Memory work",
+   "ref": "Psalm 103:1–6",
+   "title": "📖 Psalm 103:1–6",
+   "link": "https://sdarroh.github.io/good-feed/#mem-202612050900-893159bdd995899c",
+   "image": "https://sdarroh.github.io/good-feed/cards/memory-verse.png",
+   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/memory-verse.png\" alt=\"\"></p><p>Bless the LORD, O my soul;<br>And all that is within me, bless His holy name!<br>Bless the LORD, O my soul,<br>And forget not all His benefits:<br>Who forgives all your iniquities,<br>Who heals all your diseases,<br>Who redeems your life from destruction,<br>Who crowns you with lovingkindness and tender mercies,<br>Who satisfies your mouth with good things,<br>So that your youth is renewed like the eagle’s.<br>The LORD executes righteousness<br>And justice for all who are oppressed.</p><p><em>— Psalm 103:1–6</em></p><p><small>Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved.</small></p>",
+   "posted": "2026-12-05T08:58:00-06:00"
+  },
+  {
+   "id": "9091a993ec26a9c3",
+   "title": "🎬 The Babylon Bee · Lutheran Child Nails 95-Present Long Christmas Wish List to Door of Parents’ Bedroom",
+   "link": "https://babylonbee.com/news/lutheran-child-nails-95-present-long-christmas-wish-list-to-door-of-parents-bedroom/",
+   "image": "https://media.babylonbee.com/articles/6b131101d3dda6b131101d3ddb.jpg",
+   "audio": "",
+   "audio_type": "",
+   "kind": "story",
+   "source": "The Babylon Bee",
+   "person": "The Babylon Bee",
+   "category": "entertainment",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b131101d3dda6b131101d3ddb.jpg\" alt=\"\"></p><p>MILWAUKEE, WI — Calling for sweeping reforms to the family&#x27;s Christmas gift policy, local Lutheran child Caleb Mueller nailed a 95-present-long wish list to the door of his parents&#x27; bedroom.</p><p><a href=\"https://babylonbee.com/news/lutheran-child-nails-95-present-long-christmas-wish-list-to-door-of-parents-bedroom/\">Read the full story →</a></p>",
+   "posted": "2026-12-05T08:57:00-06:00"
+  },
   {
    "id": "vine-2026-12-05",
    "kind": "devotional",
@@ -2997,67 +3075,6 @@
    "lookback": 90,
    "html": "<p><iframe src=\"https://www.youtube.com/embed/kieXxeYFv_4\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/kieXxeYFv_4\"><img src=\"https://i4.ytimg.com/vi/kieXxeYFv_4/hqdefault.jpg\" alt=\"\"></a></p><p>Today is Cyber Monday, and everyone is shopping for the best deals. Some men in America are shopping too, but they’re buying sex with children. Every day, roughly 300,000 sex ads are posted online in the United States, and tens of thousands of them feature children. Buyers don’t see a daughter or a…</p>",
    "posted": "2026-11-30T07:35:00-06:00"
-  },
-  {
-   "id": "7bf507912d4123ed",
-   "title": "🌍 Mission Network News · Drone strikes complicate ministry in Sudan",
-   "link": "https://www.mnnonline.org/news/drone-strikes-complicate-ministry-in-sudan/",
-   "image": "https://www.mnnonline.org/wp-content/uploads/2026/11/Sudanese-women-gathered-among-canvas-tents-1-300x169.png",
-   "audio": "",
-   "audio_type": "",
-   "kind": "story",
-   "source": "Mission Network News",
-   "person": "Mission Network News",
-   "category": "missions",
-   "must_see_source": false,
-   "lookback": 14,
-   "html": "<p><img src=\"https://www.mnnonline.org/wp-content/uploads/2026/11/Sudanese-women-gathered-among-canvas-tents-1-300x169.png\" alt=\"\"></p><p>Sudan (MNN) — The United Nations says drone strikes in Sudan accounted for more than 80 percent of civilian deaths during the first half of 2026. Nearly two-thirds of the strikes were recorded in the Kordofan region as fighting shifted westward. According to the UN, warring parties increasingly…</p><p><a href=\"https://www.mnnonline.org/news/drone-strikes-complicate-ministry-in-sudan/\">Read the full story →</a></p>",
-   "posted": "2026-11-30T07:34:00-06:00"
-  },
-  {
-   "id": "4a772952c8b6d796",
-   "title": "🎬 The Babylon Bee · Jerk Pastor Preaches About Exact Sin You Struggle With",
-   "link": "https://babylonbee.com/news/jerk-pastor-preaches-about-exact-sin-you-struggle-with/",
-   "image": "https://media.babylonbee.com/articles/6afe077d834bc6afe077d834bd.jpg",
-   "audio": "",
-   "audio_type": "",
-   "kind": "story",
-   "source": "The Babylon Bee",
-   "person": "The Babylon Bee",
-   "category": "entertainment",
-   "must_see_source": false,
-   "lookback": 14,
-   "html": "<p><img src=\"https://media.babylonbee.com/articles/6afe077d834bc6afe077d834bd.jpg\" alt=\"\"></p><p>U.S. — A real jerk of a pastor began preaching about the exact sin you struggle with on Sunday, pricking your heart and ruining your entire day.</p><p><a href=\"https://babylonbee.com/news/jerk-pastor-preaches-about-exact-sin-you-struggle-with/\">Read the full story →</a></p>",
-   "posted": "2026-11-29T21:23:00-06:00"
-  },
-  {
-   "id": "mem-202611292123-10e29578bc118544",
-   "kind": "memory",
-   "category": "memory",
-   "person": "Memory",
-   "source": "Memory work",
-   "ref": "Isaiah 58:6–9a",
-   "title": "📖 Isaiah 58:6–9a",
-   "link": "https://sdarroh.github.io/good-feed/#mem-202611292123-10e29578bc118544",
-   "image": "https://sdarroh.github.io/good-feed/cards/memory-verse.png",
-   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/memory-verse.png\" alt=\"\"></p><p>“Is this not the fast that I have chosen:<br>To loose the bonds of wickedness,<br>To undo the heavy burdens,<br>To let the oppressed go free,<br>And that you break every yoke?<br>Is it not to share your bread with the hungry,<br>And that you bring to your house the poor who are cast out;<br>When you see the naked, that you cover him,<br>And not hide yourself from your own flesh?<br>Then your light shall break forth like the morning,<br>Your healing shall spring forth speedily,<br>And your righteousness shall go before you;<br>The glory of the LORD shall be your rear guard.<br>Then you shall call, and the LORD will answer;<br>You shall cry, and He will say, ‘Here I am.’</p><p><em>— Isaiah 58:6–9a</em></p><p><small>Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved.</small></p>",
-   "posted": "2026-11-29T21:22:00-06:00"
-  },
-  {
-   "id": "eea126e80f9a5999",
-   "title": "🎬 The Babylon Bee · Disappointment As 'GTA VI' Just Turns Out To Be Footage Of Normal Life In California",
-   "link": "https://babylonbee.com/news/disappointment-as-gta-vi-just-turns-out-to-be-footage-of-normal-life-in-california/",
-   "image": "https://media.babylonbee.com/articles/6afe028a3438d6afe028a3438e.jpg",
-   "audio": "",
-   "audio_type": "",
-   "kind": "story",
-   "source": "The Babylon Bee",
-   "person": "The Babylon Bee",
-   "category": "entertainment",
-   "must_see_source": false,
-   "lookback": 14,
-   "html": "<p><img src=\"https://media.babylonbee.com/articles/6afe028a3438d6afe028a3438e.jpg\" alt=\"\"></p><p>U.S. — Early reviews for one of the most eagerly anticipated games in years began to trickle in, with many gamers expressing disappointment as Grand Theft Auto VI just turned out to be footage of normal life in California.</p><p><a href=\"https://babylonbee.com/news/disappointment-as-gta-vi-just-turns-out-to-be-footage-of-normal-life-in-california/\">Read the full story →</a></p>",
-   "posted": "2026-11-29T21:21:00-06:00"
   }
  ],
  "vine_last": "2026-12-05",
