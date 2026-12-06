@@ -159,7 +159,6 @@
   }
  },
  "batches_done": [
-  "2026-12-01@9",
   "2026-12-01@12",
   "2026-12-01@15",
   "2026-12-01@18",
@@ -188,27 +187,10 @@
   "2026-12-05@15",
   "2026-12-05@18",
   "2026-12-05@21",
-  "2026-12-06@6"
+  "2026-12-06@6",
+  "2026-12-06@9"
  ],
  "pool": {
-  "bf9486780ce7feea": {
-   "id": "bf9486780ce7feea",
-   "title": "Colorado Rockies Set To Have Best Season Since 2007 Due To Lockout",
-   "link": "https://babylonbee.com/news/colorado-rockies-set-to-have-best-season-since-2007-due-to-lockout/",
-   "published": "Wed, 02 Dec 2026 13:08:49 -0500",
-   "summary": "<img src=\"https://media.babylonbee.com/articles/6b105e84977866b105e8497787.jpg\" width=\"400\" style=\"width: 100%; max-width: 400px;\"><p>DENVER — Though many across the Major League Baseball landscape and sports fandom were disappointed by the prospect of a delayed start to the 2027 season, an excited Colorado Rockies franchise was set to have its best season since 2007 due to the lockout.</p>",
-   "image": "https://media.babylonbee.com/articles/6b105e84977866b105e8497787.jpg",
-   "audio": "",
-   "audio_type": "",
-   "duration": "",
-   "kind": "story",
-   "source": "The Babylon Bee",
-   "person": "The Babylon Bee",
-   "category": "entertainment",
-   "must_see_source": false,
-   "lookback": 14,
-   "seen": "2026-12-02T14:20:00-06:00"
-  },
   "cecf3838970eb446": {
    "id": "cecf3838970eb446",
    "title": "Democrats Demand Americans Immediately Hand Over All Their AR-47s And AK-15s",
@@ -226,24 +208,6 @@
    "must_see_source": false,
    "lookback": 14,
    "seen": "2026-12-03T12:17:00-06:00"
-  },
-  "ec667a6297bb08b2": {
-   "id": "ec667a6297bb08b2",
-   "title": "Dad Plans To Avoid Christmas Eve Chaos By Shopping On Christmas Day",
-   "link": "https://babylonbee.com/news/dad-plans-to-avoid-christmas-eve-chaos-by-shopping-on-christmas-day/",
-   "published": "Sat, 05 Dec 2026 07:59:08 -0500",
-   "summary": "<img src=\"https://media.babylonbee.com/articles/6b0f277b553166b0f277b55317.jpg\" width=\"400\" style=\"width: 100%; max-width: 400px;\"><p>INDIANAPOLIS, IN — Determined to avoid the chaos of last-minute Christmas Eve shopping this year, local dad Brian Dawes cleverly decided to simply wait and do his shopping on Christmas Day.</p>",
-   "image": "https://media.babylonbee.com/articles/6b0f277b553166b0f277b55317.jpg",
-   "audio": "",
-   "audio_type": "",
-   "duration": "",
-   "kind": "story",
-   "source": "The Babylon Bee",
-   "person": "The Babylon Bee",
-   "category": "entertainment",
-   "must_see_source": false,
-   "lookback": 14,
-   "seen": "2026-12-05T09:00:00-06:00"
   }
  },
  "released_ids": {
@@ -745,10 +709,70 @@
   "f6db25db02248e1c": "2026-12-05",
   "698e43232d6758f6": "2026-12-05",
   "00d36632fd403b32": "2026-12-05",
-  "d01dec8920a7c9d9": "2026-12-06"
+  "d01dec8920a7c9d9": "2026-12-06",
+  "bf9486780ce7feea": "2026-12-06",
+  "ec667a6297bb08b2": "2026-12-06"
  },
  "warned": {},
  "feed": [
+  {
+   "id": "mem-202612060904-b37ec63c6058ad39",
+   "kind": "memory",
+   "category": "memory",
+   "person": "Memory",
+   "source": "Memory work",
+   "ref": "Psalm 1",
+   "title": "✏️ Fill in the blanks · Psalm 1",
+   "link": "https://sdarroh.github.io/good-feed/#mem-202612060904-b37ec63c6058ad39",
+   "image": "https://sdarroh.github.io/good-feed/cards/memory-blanks.png",
+   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/memory-blanks.png\" alt=\"\"></p><p>_______ is the _____<br>Who _____ not in the counsel of the _______,<br>Nor ______ in the path of sinners,<br>Nor sits in the _____ of the ________;<br>But his _______ is in the law of the _____,<br>And in His law he meditates _____ and night.<br>He shall be like a _____<br>Planted by the rivers of water,<br>That ______ _____ its fruit in its season,<br>Whose leaf also shall not ______;<br>And whatever he does shall _______.</p><p>The _______ are not so,<br>But are _____ the chaff which the _____ drives away.<br>Therefore the ungodly shall not _____ in the judgment,<br>Nor sinners in the congregation of the _________.<br>For the _____ knows the way of the _________,<br>But the _____ of the _______ shall ______.</p><p><em>— Psalm 1</em></p><p> </p><p> </p><p> </p><p> </p><p> </p><p> </p><hr><p><strong>↓ Check yourself</strong></p><p>Blessed is the man<br>Who walks not in the counsel of the ungodly,<br>Nor stands in the path of sinners,<br>Nor sits in the seat of the scornful;<br>But his delight is in the law of the LORD,<br>And in His law he meditates day and night.<br>He shall be like a tree<br>Planted by the rivers of water,<br>That brings forth its fruit in its season,<br>Whose leaf also shall not wither;<br>And whatever he does shall prosper.</p><p>The ungodly are not so,<br>But are like the chaff which the wind drives away.<br>Therefore the ungodly shall not stand in the judgment,<br>Nor sinners in the congregation of the righteous.<br>For the LORD knows the way of the righteous,<br>But the way of the ungodly shall perish.</p><p><em>— Psalm 1</em></p><p><small>Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved.</small></p>",
+   "posted": "2026-12-06T09:04:00-06:00"
+  },
+  {
+   "id": "bf9486780ce7feea",
+   "title": "🎬 The Babylon Bee · Colorado Rockies Set To Have Best Season Since 2007 Due To Lockout",
+   "link": "https://babylonbee.com/news/colorado-rockies-set-to-have-best-season-since-2007-due-to-lockout/",
+   "image": "https://media.babylonbee.com/articles/6b105e84977866b105e8497787.jpg",
+   "audio": "",
+   "audio_type": "",
+   "kind": "story",
+   "source": "The Babylon Bee",
+   "person": "The Babylon Bee",
+   "category": "entertainment",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b105e84977866b105e8497787.jpg\" alt=\"\"></p><p>DENVER — Though many across the Major League Baseball landscape and sports fandom were disappointed by the prospect of a delayed start to the 2027 season, an excited Colorado Rockies franchise was set to have its best season since 2007 due to the lockout.</p><p><a href=\"https://babylonbee.com/news/colorado-rockies-set-to-have-best-season-since-2007-due-to-lockout/\">Read the full story →</a></p>",
+   "posted": "2026-12-06T09:03:00-06:00"
+  },
+  {
+   "id": "mem-202612060904-893159bdd995899c",
+   "kind": "memory",
+   "category": "memory",
+   "person": "Memory",
+   "source": "Memory work",
+   "ref": "Psalm 103:1–6",
+   "title": "📖 Psalm 103:1–6",
+   "link": "https://sdarroh.github.io/good-feed/#mem-202612060904-893159bdd995899c",
+   "image": "https://sdarroh.github.io/good-feed/cards/memory-verse.png",
+   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/memory-verse.png\" alt=\"\"></p><p>Bless the LORD, O my soul;<br>And all that is within me, bless His holy name!<br>Bless the LORD, O my soul,<br>And forget not all His benefits:<br>Who forgives all your iniquities,<br>Who heals all your diseases,<br>Who redeems your life from destruction,<br>Who crowns you with lovingkindness and tender mercies,<br>Who satisfies your mouth with good things,<br>So that your youth is renewed like the eagle’s.<br>The LORD executes righteousness<br>And justice for all who are oppressed.</p><p><em>— Psalm 103:1–6</em></p><p><small>Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved.</small></p>",
+   "posted": "2026-12-06T09:02:00-06:00"
+  },
+  {
+   "id": "ec667a6297bb08b2",
+   "title": "🎬 The Babylon Bee · Dad Plans To Avoid Christmas Eve Chaos By Shopping On Christmas Day",
+   "link": "https://babylonbee.com/news/dad-plans-to-avoid-christmas-eve-chaos-by-shopping-on-christmas-day/",
+   "image": "https://media.babylonbee.com/articles/6b0f277b553166b0f277b55317.jpg",
+   "audio": "",
+   "audio_type": "",
+   "kind": "story",
+   "source": "The Babylon Bee",
+   "person": "The Babylon Bee",
+   "category": "entertainment",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b0f277b553166b0f277b55317.jpg\" alt=\"\"></p><p>INDIANAPOLIS, IN — Determined to avoid the chaos of last-minute Christmas Eve shopping this year, local dad Brian Dawes cleverly decided to simply wait and do his shopping on Christmas Day.</p><p><a href=\"https://babylonbee.com/news/dad-plans-to-avoid-christmas-eve-chaos-by-shopping-on-christmas-day/\">Read the full story →</a></p>",
+   "posted": "2026-12-06T09:01:00-06:00"
+  },
   {
    "id": "vine-2026-12-06",
    "kind": "devotional",
@@ -2923,74 +2947,10 @@
    "lookback": 14,
    "html": "<p><img src=\"https://media.babylonbee.com/articles/6b0dd9849e2e86b0dd9849e2e9.jpg\" alt=\"\"></p><p>BRYAN, TX — Local man Matt McKay&#x27;s self-esteem shot through the roof this morning after a black man called him &quot;brother&quot; in the course of their conversation.</p><p><a href=\"https://babylonbee.com/news/local-mans-self-esteem-off-the-charts-after-black-guy-calls-him-brother/\">Read the full story →</a></p>",
    "posted": "2026-11-30T15:02:00-06:00"
-  },
-  {
-   "id": "e4284a9fcf63d1a2",
-   "title": "🎬 The Babylon Bee · Newly Elected Democrats Eager To Settle In And Make Things Worse",
-   "link": "https://babylonbee.com/news/newly-elected-democrats-eager-to-settle-in-and-make-things-worse/",
-   "image": "https://media.babylonbee.com/articles/6b0dceee3e3b26b0dceee3e3b3.jpg",
-   "audio": "",
-   "audio_type": "",
-   "kind": "story",
-   "source": "The Babylon Bee",
-   "person": "The Babylon Bee",
-   "category": "entertainment",
-   "must_see_source": false,
-   "lookback": 14,
-   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b0dceee3e3b26b0dceee3e3b3.jpg\" alt=\"\"></p><p>WASHINGTON, D.C. — With new majorities in both legislative chambers firmly in hand, newly elected Democrats from across the nation said they are eager to settle in and begin making everything worse.</p><p><a href=\"https://babylonbee.com/news/newly-elected-democrats-eager-to-settle-in-and-make-things-worse/\">Read the full story →</a></p>",
-   "posted": "2026-11-30T15:01:00-06:00"
-  },
-  {
-   "id": "42ce15c07f029afd",
-   "title": "🎬 The Babylon Bee · Trump Announces Grinch Was Killed In Precision Air Strike By U.S. Forces",
-   "link": "https://babylonbee.com/news/trump-announces-grinch-was-killed-in-precision-air-strike-by-us-forces/",
-   "image": "https://media.babylonbee.com/articles/6b0dafdd0c2596b0dafdd0c25a.jpg",
-   "audio": "",
-   "audio_type": "",
-   "kind": "story",
-   "source": "The Babylon Bee",
-   "person": "The Babylon Bee",
-   "category": "entertainment",
-   "must_see_source": false,
-   "lookback": 14,
-   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b0dafdd0c2596b0dafdd0c25a.jpg\" alt=\"\"></p><p>WASHINGTON, D.C. — President Donald Trump announced this morning that American B-2 bombers had carried out precision strikes on Mount Crumpit, killing the notorious criminal known as the Grinch.</p><p><a href=\"https://babylonbee.com/news/trump-announces-grinch-was-killed-in-precision-air-strike-by-us-forces/\">Read the full story →</a></p>",
-   "posted": "2026-11-30T15:00:00-06:00"
-  },
-  {
-   "id": "29c15eb0919cc4c3",
-   "title": "☀️ Crosswalk · After 2 Brain Surgeries, Texas Teen Turns His Own Battle Into Hope for Others at Cancer Fundraiser",
-   "link": "https://www.crosswalk.com/headlines/topics/positive-stories/texas-teen-cancer-survivor-helps-other-kids.html",
-   "image": "https://media.swncdn.com/via/images/cms-admin/2026/11/30/100950/100950-godupdate-article-images---2026-11-30t095345_source_file.png",
-   "audio": "",
-   "audio_type": "",
-   "kind": "story",
-   "source": "Crosswalk",
-   "person": "Crosswalk",
-   "category": "news",
-   "must_see_source": false,
-   "lookback": 14,
-   "html": "<p><img src=\"https://media.swncdn.com/via/images/cms-admin/2026/11/30/100950/100950-godupdate-article-images---2026-11-30t095345_source_file.png\" alt=\"\"></p><p>Seventeen-year-old Avery Lilly endured two brain surgeries and months of cancer treatment after doctors discovered a brain tumor when he was in seventh grade. Now cancer-free, the Texas teen is serving as a patient ambassador at a golf fundraiser benefiting other children who are still fighting…</p><p><a href=\"https://www.crosswalk.com/headlines/topics/positive-stories/texas-teen-cancer-survivor-helps-other-kids.html\">Read the full story →</a></p>",
-   "posted": "2026-11-30T13:27:00-06:00"
-  },
-  {
-   "id": "810f526b3dab4b36",
-   "title": "🏛️ Faithwire · Josh Howerton Says Trump May Fear God, But He’s Not Saved",
-   "link": "https://www.faithwire.com/2026/11/30/josh-howerton-says-trump-may-fear-god-but-hes-not-saved/",
-   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f447.png",
-   "audio": "",
-   "audio_type": "",
-   "kind": "story",
-   "source": "Faithwire",
-   "person": "Faithwire",
-   "category": "politics",
-   "must_see_source": false,
-   "lookback": 14,
-   "html": "<p><img src=\"https://s.w.org/images/core/emoji/17.0.2/72x72/1f447.png\" alt=\"\"></p><p>For years, Christians have wondered about the faith of President Donald Trump — and whether he has accepted salvation. He shed some light on that question during a recent “60 Minutes” interview with CBS host Ross Douthat. Reflecting on Trump’s response, Texas megachurch Pastor Josh Howerton called…</p><p><a href=\"https://www.faithwire.com/2026/11/30/josh-howerton-says-trump-may-fear-god-but-hes-not-saved/\">Read the full story →</a></p>",
-   "posted": "2026-11-30T13:26:00-06:00"
   }
  ],
  "vine_last": "2026-12-06",
- "last_memory_ref": "Psalm 23",
+ "last_memory_ref": "Psalm 1",
  "votd_last": "2026-12-06",
  "spurgeon_last": "2026-12-01"
 }
