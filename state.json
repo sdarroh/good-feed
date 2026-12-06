@@ -159,7 +159,6 @@
   }
  },
  "batches_done": [
-  "2026-12-01@12",
   "2026-12-01@15",
   "2026-12-01@18",
   "2026-12-01@21",
@@ -188,7 +187,8 @@
   "2026-12-05@18",
   "2026-12-05@21",
   "2026-12-06@6",
-  "2026-12-06@9"
+  "2026-12-06@9",
+  "2026-12-06@12"
  ],
  "pool": {
   "cecf3838970eb446": {
@@ -711,10 +711,26 @@
   "00d36632fd403b32": "2026-12-05",
   "d01dec8920a7c9d9": "2026-12-06",
   "bf9486780ce7feea": "2026-12-06",
-  "ec667a6297bb08b2": "2026-12-06"
+  "ec667a6297bb08b2": "2026-12-06",
+  "dc9438b4a3eda787": "2026-12-06"
  },
  "warned": {},
  "feed": [
+  {
+   "id": "dc9438b4a3eda787",
+   "title": "🎥 Tim Tebow · This Is A Rescue Map",
+   "link": "https://www.youtube.com/shorts/tQ3gQtm_uNI",
+   "image": "https://i1.ytimg.com/vi/tQ3gQtm_uNI/hqdefault.jpg",
+   "video_id": "tQ3gQtm_uNI",
+   "kind": "video",
+   "source": "Tim Tebow",
+   "person": "Tim Tebow",
+   "category": "leaders",
+   "must_see_source": false,
+   "lookback": 90,
+   "html": "<p><iframe src=\"https://www.youtube.com/embed/tQ3gQtm_uNI\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/tQ3gQtm_uNI\"><img src=\"https://i1.ytimg.com/vi/tQ3gQtm_uNI/hqdefault.jpg\" alt=\"\"></a></p><p>This is a rescue map and a fight of good vs evil. Every red dot on this map is an IP address from a device downloading and sharing images of children being sexually abused. More than 330,000 of them in six months. Do you see the blue dots? Those are the ones under active investigation. The gap…</p>",
+   "posted": "2026-12-06T12:00:00-06:00"
+  },
   {
    "id": "mem-202612060904-b37ec63c6058ad39",
    "kind": "memory",
@@ -2931,22 +2947,6 @@
    "image": "https://sdarroh.github.io/good-feed/cards/memory-where.png",
    "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/memory-where.png\" alt=\"\"></p><p>“For this is like the waters of Noah to Me;<br>For as I have sworn<br>That the waters of Noah would no longer cover the earth,<br>So have I sworn<br>That I would not be angry with you, nor rebuke you.<br>For the mountains shall depart<br>And the hills be removed,<br>But My kindness shall not depart from you,<br>Nor shall My covenant of peace be removed,”<br>Says the LORD, who has mercy on you.</p><p>Name the reference before you scroll.</p><p> </p><p> </p><p> </p><p> </p><p> </p><p> </p><hr><p><strong>↓ Check yourself</strong></p><p><strong>Isaiah 54:9–10</strong></p><p><small>Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved.</small></p>",
    "posted": "2026-11-30T15:03:00-06:00"
-  },
-  {
-   "id": "adc1052cd8eabb28",
-   "title": "🎬 The Babylon Bee · Local Man's Self-Esteem Off The Charts After Black Guy Calls Him ‘Brother’",
-   "link": "https://babylonbee.com/news/local-mans-self-esteem-off-the-charts-after-black-guy-calls-him-brother/",
-   "image": "https://media.babylonbee.com/articles/6b0dd9849e2e86b0dd9849e2e9.jpg",
-   "audio": "",
-   "audio_type": "",
-   "kind": "story",
-   "source": "The Babylon Bee",
-   "person": "The Babylon Bee",
-   "category": "entertainment",
-   "must_see_source": false,
-   "lookback": 14,
-   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b0dd9849e2e86b0dd9849e2e9.jpg\" alt=\"\"></p><p>BRYAN, TX — Local man Matt McKay&#x27;s self-esteem shot through the roof this morning after a black man called him &quot;brother&quot; in the course of their conversation.</p><p><a href=\"https://babylonbee.com/news/local-mans-self-esteem-off-the-charts-after-black-guy-calls-him-brother/\">Read the full story →</a></p>",
-   "posted": "2026-11-30T15:02:00-06:00"
   }
  ],
  "vine_last": "2026-12-06",
