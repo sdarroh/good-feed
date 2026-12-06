@@ -159,7 +159,6 @@
   }
  },
  "batches_done": [
-  "2026-11-30@21",
   "2026-12-01@6",
   "2026-12-01@9",
   "2026-12-01@12",
@@ -188,7 +187,8 @@
   "2026-12-05@9",
   "2026-12-05@12",
   "2026-12-05@15",
-  "2026-12-05@18"
+  "2026-12-05@18",
+  "2026-12-05@21"
  ],
  "pool": {
   "bf9486780ce7feea": {
@@ -748,6 +748,32 @@
  },
  "warned": {},
  "feed": [
+  {
+   "id": "mem-202612052111-b37ec63c6058ad39",
+   "kind": "memory",
+   "category": "memory",
+   "person": "Memory",
+   "source": "Memory work",
+   "ref": "Psalm 1",
+   "title": "✏️ Fill in the blanks · Psalm 1",
+   "link": "https://sdarroh.github.io/good-feed/#mem-202612052111-b37ec63c6058ad39",
+   "image": "https://sdarroh.github.io/good-feed/cards/memory-blanks.png",
+   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/memory-blanks.png\" alt=\"\"></p><p>_______ is the man<br>Who walks not in the counsel of the _______,<br>Nor stands in the path of sinners,<br>Nor sits in the seat of the scornful;<br>But his delight is in the law of the LORD,<br>And in His law he meditates day and _____.<br>He shall be like a _____<br>_______ by the rivers of water,<br>That ______ _____ its fruit in its season,<br>Whose leaf also shall not ______;<br>And whatever he does shall prosper.</p><p>The ungodly are not so,<br>But are like the chaff which the _____ ______ away.<br>Therefore the ungodly shall not _____ in the ________,<br>Nor sinners in the congregation of the _________.<br>For the LORD _____ the way of the _________,<br>But the way of the _______ shall perish.</p><p><em>— Psalm 1</em></p><p> </p><p> </p><p> </p><p> </p><p> </p><p> </p><hr><p><strong>↓ Check yourself</strong></p><p>Blessed is the man<br>Who walks not in the counsel of the ungodly,<br>Nor stands in the path of sinners,<br>Nor sits in the seat of the scornful;<br>But his delight is in the law of the LORD,<br>And in His law he meditates day and night.<br>He shall be like a tree<br>Planted by the rivers of water,<br>That brings forth its fruit in its season,<br>Whose leaf also shall not wither;<br>And whatever he does shall prosper.</p><p>The ungodly are not so,<br>But are like the chaff which the wind drives away.<br>Therefore the ungodly shall not stand in the judgment,<br>Nor sinners in the congregation of the righteous.<br>For the LORD knows the way of the righteous,<br>But the way of the ungodly shall perish.</p><p><em>— Psalm 1</em></p><p><small>Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved.</small></p>",
+   "posted": "2026-12-05T21:11:00-06:00"
+  },
+  {
+   "id": "mem-202612052111-893159bdd995899c",
+   "kind": "memory",
+   "category": "memory",
+   "person": "Memory",
+   "source": "Memory work",
+   "ref": "Psalm 103:1–6",
+   "title": "📖 Psalm 103:1–6",
+   "link": "https://sdarroh.github.io/good-feed/#mem-202612052111-893159bdd995899c",
+   "image": "https://sdarroh.github.io/good-feed/cards/memory-verse.png",
+   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/memory-verse.png\" alt=\"\"></p><p>Bless the LORD, O my soul;<br>And all that is within me, bless His holy name!<br>Bless the LORD, O my soul,<br>And forget not all His benefits:<br>Who forgives all your iniquities,<br>Who heals all your diseases,<br>Who redeems your life from destruction,<br>Who crowns you with lovingkindness and tender mercies,<br>Who satisfies your mouth with good things,<br>So that your youth is renewed like the eagle’s.<br>The LORD executes righteousness<br>And justice for all who are oppressed.</p><p><em>— Psalm 103:1–6</em></p><p><small>Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved.</small></p>",
+   "posted": "2026-12-05T21:10:00-06:00"
+  },
   {
    "id": "b1afef67b5038aea",
    "title": "🎬 The Babylon Bee · Father Beginning To Suspect Rules Of Lightsaber Duel Rigged So Kid Will Never Lose",
@@ -2969,34 +2995,10 @@
    "lookback": 90,
    "html": "<p><iframe src=\"https://www.youtube.com/embed/k50ZrN3yzj0\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/k50ZrN3yzj0\"><img src=\"https://i4.ytimg.com/vi/k50ZrN3yzj0/hqdefault.jpg\" alt=\"\"></a></p><p>How to shift your focus in 2027. ____________ Subscribe to my YouTube channels: https://youtube.com/@vladhungrygen?si=nPd7k9k7U6qQp0bK https://youtube.com/@vladsguidedprayer?si=eVM_p6Ed4q6S6tdv https://youtube.com/@vladsavchukespanol?si=Vdpb-bJ4t4-5HgpW…</p>",
    "posted": "2026-11-30T09:27:00-06:00"
-  },
-  {
-   "id": "vine-2026-11-30",
-   "kind": "devotional",
-   "category": "devotional",
-   "person": "The True Vine",
-   "source": "The True Vine",
-   "title": "🌿 The True Vine · Day 30: Abiding Fruit",
-   "link": "https://media.sabda.org/alkitab-12/ccel/m/murray/true_vin/vine33.htm",
-   "image": "https://sdarroh.github.io/good-feed/cards/vine-30.png",
-   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/vine-30.png\" alt=\"\"></p>\n<blockquote><em>I Chose You, and Appointed You, That Ye Should Go and Bear Fruit, and That Your Fruit Should Abide</em>--John 15:16</blockquote>\n<p><br> There are some fruits that will not keep. One sort of pears or apples must be used at once; another sort can be kept over till next year. So there is in Christian work some fruit that does not last. There may be much that pleases and edified, and yet there is no permanent impression made on the power of the world or the state of the Church. On the other hand, there is work that leaves its mark for generations or for eternity. In it the power of God makes itself lastingly felt. It is the fruit of which Paul speaks when he describes the two styles of ministry: \"My preaching was not in persuasive words of wisdom, but in demonstrations of the Spirit and of power; that your faith should not stand in the wisdom of men, but in the power of God.\" The more of man with his wisdom and power, the less of stability; the more of God's Spirit, the more of a faith standing in God's power.<br> Fruit reveals the nature of the tree from which it comes. What is the secret of bearing fruit that abides? The answer is simple. It is as our life abides in Christ, as we abide in Him, that the fruit we bear will abide. The more we allow all that is of human will and effort to be cut down short and cleansed away by the divine Husbandman, the more intensely our being withdraws itself from the outward that God may work in us by His Spirit; that is, the more wholly we abide in Christ, the more will our fruit abide.<br> What a blessed thought! He chose you, and appointed you to bear fruit, and that your fruit should abide. He never meant one of His branches to bring forth fruit that should not abide. The deeper I enter into the purpose of this His electing grace, the surer my confidence will become that I can bring forth fruit to eternal life, for myself and others. The deeper I enter into this purpose of His electing love, the more I will realize what the link is between the purpose from eternity, and the fruit to eternity: the abiding in Him. The purpose is His, He will carry it out; the fruit is His, He will bring it forth; the abiding is His, He will maintain it.<br> Let everyone who professes to be a Christian worker, pause. Ask whether you are leaving your mark for eternity on those around you. It is not your preaching or teaching, your strength of will or power to influence, that will secure this.<em> All depends on having your life full of God and His power.</em> And that again depends upon your living the truly branchlike life of abiding--very close and unbroken fellowship with Christ. It is the branch, that abides in Him, that brings forth much fruit, fruit that will abide.<br> Blessed Lord, reveal to my soul, I pray Thee, that Thou hast chosen me to bear much fruit. Let this be my confidence, that Thy purpose can be realized--Thou didst choose me. Let this be my power to forsake everything and give myself to Thee. Thou wilt Thyself perfect what Thou hast begun. Draw me so to dwell in the love and the certainty of that eternal purpose, that the power of eternity may posses me, and the fruit I bear may abide.<br> <em>That ye may bear fruit.</em> O my heavenly Vine, it is beginning to dawn upon my soul that fruit, more fruit--much fruit--abiding fruit is the one thing Thou hast to give me, and the one thing as branch I have to give Thee! Here I am. Blessed Lord, work out Thy purpose in me; let me bear much fruit, abiding fruit, to thy glory.</p>\n<p><small>Andrew Murray, <em>The True Vine</em> (1898), day 30 of 31. Public domain. <a href=\"https://media.sabda.org/alkitab-12/ccel/m/murray/true_vin/vine33.htm\">Source</a></small></p>",
-   "posted": "2026-11-30T07:43:00-06:00"
-  },
-  {
-   "id": "spurgeon-2026-11-30",
-   "kind": "devotional",
-   "category": "devotional",
-   "person": "Spurgeon",
-   "source": "Spurgeon",
-   "title": "🌅 Morning and Evening · November 30: \"And Amaziah said to the man of God, But what shall we do for the hundred talents which I have given to the army of Israel? And the man of God answered, The Lord is able to give thee much more than this.\"",
-   "link": "https://www.blueletterbible.org/devotionals/me/view.cfm?Time=am&doy=334",
-   "image": "https://sdarroh.github.io/good-feed/cards/spurgeon.png",
-   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/spurgeon.png\" alt=\"\"></p><blockquote><p>&quot;And Amaziah said to the man of God, But what shall we do for the hundred talents which I have given to the army of Israel? And the man of God answered, The Lord is able to give thee much more than this.&quot;<br><em>— 2 Chronicles 25:9</em></p></blockquote><p>A very important question this seemed to be to the king of Judah, and possibly it is of even more weight with the tried and tempted O Christian. To lose money is at no times pleasant, and when principle involves it, the flesh is not always ready to make the sacrifice. &quot;Why lose that which may be so usefully employed? May not the truth itself be bought too dear? What shall we do without it? Remember the children, and our small income!&quot; All these things and a thousand more would tempt the Christian to put forth his hand to unrighteous gain, or stay himself from carrying out his conscientious convictions, when they involve serious loss. All men cannot view these matters in the light of faith; and even with the followers of Jesus, the doctrine of &quot;we must live&quot; has quite sufficient weight.</p><p>The Lord is able to give thee much more than this is a very satisfactory answer to the anxious question. Our Father holds the purse-strings, and what we lose for his sake he can repay a thousand-fold. It is ours to obey his will, and we may rest assured that he will provide for us. The Lord will be no man&#x27;s debtor at the last. Saints know that a grain of heart&#x27;s-ease is of more value than a ton of gold. He who wraps a threadbare coat about a good conscience has gained a spiritual wealth far more desirable than any he has lost. God&#x27;s smile and a dungeon are enough for a true heart; his frown and a palace would be hell to a gracious spirit. Let the worst come to the worst, let all the talents go, we have not lost our treasure, for that is above, where Christ sitteth at the right hand of God. Meanwhile, even now, the Lord maketh the meek to inherit the earth, and no good thing doth he withhold from them that walk uprightly.</p><p><small>C. H. Spurgeon, <em>Morning and Evening</em> (1865–68), morning reading. Public domain, text from CCEL.</small></p>",
-   "posted": "2026-11-30T07:42:00-06:00"
   }
  ],
  "vine_last": "2026-12-05",
- "last_memory_ref": "Psalm 23",
+ "last_memory_ref": "Psalm 103:1–6",
  "votd_last": "2026-12-05",
  "spurgeon_last": "2026-12-01"
 }
