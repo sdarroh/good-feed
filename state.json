@@ -159,7 +159,6 @@
   }
  },
  "batches_done": [
-  "2026-12-01@21",
   "2026-12-02@6",
   "2026-12-02@9",
   "2026-12-02@12",
@@ -188,28 +187,10 @@
   "2026-12-06@9",
   "2026-12-06@12",
   "2026-12-06@15",
-  "2026-12-06@18"
+  "2026-12-06@18",
+  "2026-12-06@21"
  ],
- "pool": {
-  "cecf3838970eb446": {
-   "id": "cecf3838970eb446",
-   "title": "Democrats Demand Americans Immediately Hand Over All Their AR-47s And AK-15s",
-   "link": "https://babylonbee.com/news/democrats-demand-americans-immediately-hand-over-all-their-ar-47s-and-ak-15s/",
-   "published": "Thu, 03 Dec 2026 12:27:26 -0500",
-   "summary": "<img src=\"https://media.babylonbee.com/articles/6b11a512909cd6b11a512909ce.jpg\" width=\"400\" style=\"width: 100%; max-width: 400px;\"><p>U.S. — Vowing to enact stiff new gun control legislation, Democratic leaders demanded that Republicans go ahead and start handing over all their AR-47s and AK-15s.</p>",
-   "image": "https://media.babylonbee.com/articles/6b11a512909cd6b11a512909ce.jpg",
-   "audio": "",
-   "audio_type": "",
-   "duration": "",
-   "kind": "story",
-   "source": "The Babylon Bee",
-   "person": "The Babylon Bee",
-   "category": "entertainment",
-   "must_see_source": false,
-   "lookback": 14,
-   "seen": "2026-12-03T12:17:00-06:00"
-  }
- },
+ "pool": {},
  "released_ids": {
   "f56ba10a4f2c5064": "2026-11-16",
   "8110d09784ba1028": "2026-11-16",
@@ -712,10 +693,53 @@
   "d01dec8920a7c9d9": "2026-12-06",
   "bf9486780ce7feea": "2026-12-06",
   "ec667a6297bb08b2": "2026-12-06",
-  "dc9438b4a3eda787": "2026-12-06"
+  "dc9438b4a3eda787": "2026-12-06",
+  "cecf3838970eb446": "2026-12-06"
  },
  "warned": {},
  "feed": [
+  {
+   "id": "cecf3838970eb446",
+   "title": "🎬 The Babylon Bee · Democrats Demand Americans Immediately Hand Over All Their AR-47s And AK-15s",
+   "link": "https://babylonbee.com/news/democrats-demand-americans-immediately-hand-over-all-their-ar-47s-and-ak-15s/",
+   "image": "https://media.babylonbee.com/articles/6b11a512909cd6b11a512909ce.jpg",
+   "audio": "",
+   "audio_type": "",
+   "kind": "story",
+   "source": "The Babylon Bee",
+   "person": "The Babylon Bee",
+   "category": "entertainment",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b11a512909cd6b11a512909ce.jpg\" alt=\"\"></p><p>U.S. — Vowing to enact stiff new gun control legislation, Democratic leaders demanded that Republicans go ahead and start handing over all their AR-47s and AK-15s.</p><p><a href=\"https://babylonbee.com/news/democrats-demand-americans-immediately-hand-over-all-their-ar-47s-and-ak-15s/\">Read the full story →</a></p>",
+   "posted": "2026-12-06T21:21:00-06:00"
+  },
+  {
+   "id": "mem-202612062121-b34147a982042b06",
+   "kind": "memory",
+   "category": "memory",
+   "person": "Memory",
+   "source": "Memory work",
+   "ref": "Psalm 1",
+   "title": "📖 Psalm 1",
+   "link": "https://sdarroh.github.io/good-feed/#mem-202612062121-b34147a982042b06",
+   "image": "https://sdarroh.github.io/good-feed/cards/memory-verse.png",
+   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/memory-verse.png\" alt=\"\"></p><p>Blessed is the man<br>Who walks not in the counsel of the ungodly,<br>Nor stands in the path of sinners,<br>Nor sits in the seat of the scornful;<br>But his delight is in the law of the LORD,<br>And in His law he meditates day and night.<br>He shall be like a tree<br>Planted by the rivers of water,<br>That brings forth its fruit in its season,<br>Whose leaf also shall not wither;<br>And whatever he does shall prosper.</p><p>The ungodly are not so,<br>But are like the chaff which the wind drives away.<br>Therefore the ungodly shall not stand in the judgment,<br>Nor sinners in the congregation of the righteous.<br>For the LORD knows the way of the righteous,<br>But the way of the ungodly shall perish.</p><p><em>— Psalm 1</em></p><p><small>Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved.</small></p>",
+   "posted": "2026-12-06T21:20:00-06:00"
+  },
+  {
+   "id": "mem-202612062121-78e2a29cb675e16e",
+   "kind": "memory",
+   "category": "memory",
+   "person": "Memory",
+   "source": "Memory work",
+   "ref": "Isaiah 55:8–11",
+   "title": "✏️ Fill in the blanks · Isaiah 55:8–11",
+   "link": "https://sdarroh.github.io/good-feed/#mem-202612062121-78e2a29cb675e16e",
+   "image": "https://sdarroh.github.io/good-feed/cards/memory-blanks.png",
+   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/memory-blanks.png\" alt=\"\"></p><p>“For My ________ are not your thoughts,<br>Nor are your ways My ways,” says the LORD.<br>“For as the heavens are higher than the earth,<br>So are My _____ higher than your ways,<br>And My ________ than your ________.</p><p>“For as the _____ comes down, and the snow from heaven,<br>And do not return there,<br>But water the _____,<br>And make it bring _____ and bud,<br>That it may give seed to the sower<br>And _____ to the eater,<br>So shall My _____ be that goes forth from My mouth;<br>It shall not return to Me void,<br>But it shall accomplish what I please,<br>And it shall _______ in the thing for which I sent it.</p><p><em>— Isaiah 55:8–11</em></p><p> </p><p> </p><p> </p><p> </p><p> </p><p> </p><hr><p><strong>↓ Check yourself</strong></p><p>“For My thoughts are not your thoughts,<br>Nor are your ways My ways,” says the LORD.<br>“For as the heavens are higher than the earth,<br>So are My ways higher than your ways,<br>And My thoughts than your thoughts.</p><p>“For as the rain comes down, and the snow from heaven,<br>And do not return there,<br>But water the earth,<br>And make it bring forth and bud,<br>That it may give seed to the sower<br>And bread to the eater,<br>So shall My word be that goes forth from My mouth;<br>It shall not return to Me void,<br>But it shall accomplish what I please,<br>And it shall prosper in the thing for which I sent it.</p><p><em>— Isaiah 55:8–11</em></p><p><small>Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved.</small></p>",
+   "posted": "2026-12-06T21:19:00-06:00"
+  },
   {
    "id": "dc9438b4a3eda787",
    "title": "🎥 Tim Tebow · This Is A Rescue Map",
@@ -2905,52 +2929,10 @@
    "lookback": 14,
    "html": "<p><img src=\"https://media.babylonbee.com/articles/6b0de2b47c6556b0de2b47c656.jpg\" alt=\"\"></p><p>HELL — The underworld officially kicked off the Christmas season today with a 24-hour loop of &quot;Santa Baby&quot; playing throughout every chamber of eternal torment.</p><p><a href=\"https://babylonbee.com/news/hell-kicks-off-christmas-season-with-24-hour-loop-of-santa-baby/\">Read the full story →</a></p>",
    "posted": "2026-11-30T15:06:00-06:00"
-  },
-  {
-   "id": "mem-202611301506-8562ec8042ad6325",
-   "kind": "memory",
-   "category": "memory",
-   "person": "Memory",
-   "source": "Memory work",
-   "ref": "Isaiah 55:8–11",
-   "title": "❓ Where is this from?",
-   "link": "https://sdarroh.github.io/good-feed/#mem-202611301506-8562ec8042ad6325",
-   "image": "https://sdarroh.github.io/good-feed/cards/memory-where.png",
-   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/memory-where.png\" alt=\"\"></p><p>“For My thoughts are not your thoughts,<br>Nor are your ways My ways,” says the LORD.<br>“For as the heavens are higher than the earth,<br>So are My ways higher than your ways,<br>And My thoughts than your thoughts.</p><p>“For as the rain comes down, and the snow from heaven,<br>And do not return there,<br>But water the earth,<br>And make it bring forth and bud,<br>That it may give seed to the sower<br>And bread to the eater,<br>So shall My word be that goes forth from My mouth;<br>It shall not return to Me void,<br>But it shall accomplish what I please,<br>And it shall prosper in the thing for which I sent it.</p><p>Name the reference before you scroll.</p><p> </p><p> </p><p> </p><p> </p><p> </p><p> </p><hr><p><strong>↓ Check yourself</strong></p><p><strong>Isaiah 55:8–11</strong></p><p><small>Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved.</small></p>",
-   "posted": "2026-11-30T15:05:00-06:00"
-  },
-  {
-   "id": "ab62a2ac693e1337",
-   "title": "🎬 The Babylon Bee · Man Desperately Trying To Figure Out If Wife's Sigh Was Aggravated Sigh Or Just Regular Sigh She Always Sighs Just To Sigh",
-   "link": "https://babylonbee.com/news/man-desperately-trying-to-figure-out-if-wifes-sigh-was-aggravated-sigh-or-just-regular-sigh-she-always-sighs-just-to-sigh/",
-   "image": "https://media.babylonbee.com/articles/6b0dc46657fdd6b0dc46657fde.jpg",
-   "audio": "",
-   "audio_type": "",
-   "kind": "story",
-   "source": "The Babylon Bee",
-   "person": "The Babylon Bee",
-   "category": "entertainment",
-   "must_see_source": false,
-   "lookback": 14,
-   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b0dc46657fdd6b0dc46657fde.jpg\" alt=\"\"></p><p>PHOENIX, AZ — Local man Mike Christensen reportedly entered a state of high alert yesterday evening after his wife emitted a random sigh from the living room couch, leaving him trying to determine whether it was an aggravated sigh or just the regular sigh she always sighs just to sigh.</p><p><a href=\"https://babylonbee.com/news/man-desperately-trying-to-figure-out-if-wifes-sigh-was-aggravated-sigh-or-just-regular-sigh-she-always-sighs-just-to-sigh/\">Read the full story →</a></p>",
-   "posted": "2026-11-30T15:04:00-06:00"
-  },
-  {
-   "id": "mem-202611301506-4dc15d9ef0a30be6",
-   "kind": "memory",
-   "category": "memory",
-   "person": "Memory",
-   "source": "Memory work",
-   "ref": "Isaiah 54:9–10",
-   "title": "❓ Where is this from?",
-   "link": "https://sdarroh.github.io/good-feed/#mem-202611301506-4dc15d9ef0a30be6",
-   "image": "https://sdarroh.github.io/good-feed/cards/memory-where.png",
-   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/memory-where.png\" alt=\"\"></p><p>“For this is like the waters of Noah to Me;<br>For as I have sworn<br>That the waters of Noah would no longer cover the earth,<br>So have I sworn<br>That I would not be angry with you, nor rebuke you.<br>For the mountains shall depart<br>And the hills be removed,<br>But My kindness shall not depart from you,<br>Nor shall My covenant of peace be removed,”<br>Says the LORD, who has mercy on you.</p><p>Name the reference before you scroll.</p><p> </p><p> </p><p> </p><p> </p><p> </p><p> </p><hr><p><strong>↓ Check yourself</strong></p><p><strong>Isaiah 54:9–10</strong></p><p><small>Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved.</small></p>",
-   "posted": "2026-11-30T15:03:00-06:00"
   }
  ],
  "vine_last": "2026-12-06",
- "last_memory_ref": "Isaiah 54:9–10",
+ "last_memory_ref": "Psalm 1",
  "votd_last": "2026-12-06",
  "spurgeon_last": "2026-12-01"
 }
