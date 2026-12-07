@@ -23,27 +23,27 @@
   "web:https://www.klove.com/faith/news/god-stories": {
    "mode": "page",
    "url": "https://www.klove.com/faith/news/god-stories",
-   "at": "2026-11-30T19:27:46.774546+00:00"
+   "at": "2026-12-07T19:48:52.620067+00:00"
   },
   "web:https://www.godtube.com/blog/god-stories/": {
    "mode": "feed",
    "url": "https://www.godtube.com/blog/god-stories/rss.xml",
-   "at": "2026-11-30T19:27:47.253089+00:00"
+   "at": "2026-12-07T19:48:53.743440+00:00"
   },
   "web:https://www.crosswalk.com/headlines/topics/positive-stories/": {
    "mode": "feed",
    "url": "https://www.crosswalk.com/headlines/topics/positive-stories/rss.xml",
-   "at": "2026-11-30T19:27:47.684818+00:00"
+   "at": "2026-12-07T19:48:54.364251+00:00"
   },
   "web:https://relevantmagazine.com/tag/hopeful-news/feed/": {
    "mode": "feed",
    "url": "https://relevantmagazine.com/tag/hopeful-news/feed/",
-   "at": "2026-11-30T19:27:48.494734+00:00"
+   "at": "2026-12-07T19:48:55.212718+00:00"
   },
   "web:https://godreports.com/feed/": {
    "mode": "feed",
    "url": "https://godreports.com/feed/",
-   "at": "2026-11-30T19:27:53.004234+00:00"
+   "at": "2026-12-07T19:49:04.575773+00:00"
   },
   "web:https://www.joelnews.org": {
    "mode": "page",
@@ -53,17 +53,17 @@
   "web:https://www.imb.org/stories/": {
    "mode": "feed",
    "url": "https://www.imb.org/stories/feed/",
-   "at": "2026-11-30T19:27:57.760047+00:00"
+   "at": "2026-12-07T19:49:08.293114+00:00"
   },
   "web:https://www.persecution.com/stories/": {
    "mode": "feed",
    "url": "https://www.persecution.com/stories/feed/",
-   "at": "2026-11-30T19:27:59.263613+00:00"
+   "at": "2026-12-07T19:49:09.628332+00:00"
   },
   "web:https://www.mnnonline.org/news/": {
    "mode": "feed",
    "url": "https://www.mnnonline.org/news/feed/",
-   "at": "2026-11-30T19:28:00.223375+00:00"
+   "at": "2026-12-07T19:49:10.538365+00:00"
   },
   "web:https://faithdrivenentrepreneur.org/blog": {
    "mode": "page",
@@ -73,12 +73,12 @@
   "web:https://www.faithwire.com/feed/": {
    "mode": "feed",
    "url": "https://www.faithwire.com/feed/",
-   "at": "2026-11-30T19:28:05.380634+00:00"
+   "at": "2026-12-07T19:49:16.072816+00:00"
   },
   "web:https://babylonbee.com/feed": {
    "mode": "feed",
    "url": "https://babylonbee.com/feed",
-   "at": "2026-11-30T19:28:05.949905+00:00"
+   "at": "2026-12-07T19:49:17.129937+00:00"
   },
   "yt:UCQeu3sLd-TmsgZFnerbMniQ": {
    "id": "UCQeu3sLd-TmsgZFnerbMniQ",
@@ -113,7 +113,7 @@
   "web:https://faithdrivenentrepreneur.org/feed/": {
    "mode": "feed",
    "url": "https://faithdrivenentrepreneur.org/feed/",
-   "at": "2026-11-30T19:28:04.531491+00:00"
+   "at": "2026-12-07T19:49:14.818129+00:00"
   },
   "web:https://www.freeburmarangers.org/": {
    "mode": "feed",
@@ -159,7 +159,6 @@
   }
  },
  "batches_done": [
-  "2026-12-02@12",
   "2026-12-02@15",
   "2026-12-02@18",
   "2026-12-02@21",
@@ -188,7 +187,8 @@
   "2026-12-06@18",
   "2026-12-06@21",
   "2026-12-07@6",
-  "2026-12-07@9"
+  "2026-12-07@9",
+  "2026-12-07@12"
  ],
  "pool": {},
  "released_ids": {
@@ -701,10 +701,111 @@
   "c7593605e75281e9": "2026-12-07",
   "d1d440ed622ef366": "2026-12-07",
   "698818cd6af36cca": "2026-12-07",
-  "fc7877f82b25392b": "2026-12-07"
+  "fc7877f82b25392b": "2026-12-07",
+  "98ed5b15c986c58d": "2026-12-07",
+  "ce30281ccbe78fde": "2026-12-07",
+  "d23c311a5e867316": "2026-12-07",
+  "e5e82ca33e94ee51": "2026-12-07",
+  "97c17b7e8327326c": "2026-12-07",
+  "caf5e80186d2a9c1": "2026-12-07"
  },
  "warned": {},
  "feed": [
+  {
+   "id": "98ed5b15c986c58d",
+   "title": "🏛️ Faithwire · Kelsey Grammer Defies Hollywood by Defending Christianity, America",
+   "link": "https://www.faithwire.com/2026/12/07/kelsey-grammer-defies-hollywood-by-defending-christianity-america/",
+   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f447.png",
+   "audio": "",
+   "audio_type": "",
+   "kind": "story",
+   "source": "Faithwire",
+   "person": "Faithwire",
+   "category": "politics",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://s.w.org/images/core/emoji/17.0.2/72x72/1f447.png\" alt=\"\"></p><p>Actor Kelsey Grammer is on a mission to support America and honor his Christian faith. Grammer, who wrote the introduction for the new book, “ The America Opus ,” said the project allows him to honor his love for the nation and the Founding Fathers. “I do feel directly connected to the Founding…</p><p><a href=\"https://www.faithwire.com/2026/12/07/kelsey-grammer-defies-hollywood-by-defending-christianity-america/\">Read the full story →</a></p>",
+   "posted": "2026-12-07T13:48:00-06:00"
+  },
+  {
+   "id": "ce30281ccbe78fde",
+   "title": "🎬 The Babylon Bee · 'That’s Okay, We’ll Just Stay In The Stable,' Say Mary And Joseph After Being Informed There’s Room At The Motel 6",
+   "link": "https://babylonbee.com/news/thats-okay-well-just-stay-in-the-stable-say-mary-and-joseph-after-being-informed-theres-room-at-the-motel-6/",
+   "image": "https://media.babylonbee.com/articles/6b16ed348fecc6b16ed348fecd.jpg",
+   "audio": "",
+   "audio_type": "",
+   "kind": "story",
+   "source": "The Babylon Bee",
+   "person": "The Babylon Bee",
+   "category": "entertainment",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b16ed348fecc6b16ed348fecd.jpg\" alt=\"\"></p><p>BETHLEHEM — After learning that there actually was one room still available in Bethlehem at the local Motel 6, Mary and Joseph politely declined the offer and went to stay in a nearby stable.</p><p><a href=\"https://babylonbee.com/news/thats-okay-well-just-stay-in-the-stable-say-mary-and-joseph-after-being-informed-theres-room-at-the-motel-6/\">Read the full story →</a></p>",
+   "posted": "2026-12-07T13:47:00-06:00"
+  },
+  {
+   "id": "d23c311a5e867316",
+   "title": "🏛️ Faithwire · Former Promise Keepers CEO Shane Winnings Confesses Pornography Struggle",
+   "link": "https://www.faithwire.com/2026/12/07/former-promise-keepers-ceo-shane-winnings-confesses-pornography-struggle/",
+   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f447.png",
+   "audio": "",
+   "audio_type": "",
+   "kind": "story",
+   "source": "Faithwire",
+   "person": "Faithwire",
+   "category": "politics",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://s.w.org/images/core/emoji/17.0.2/72x72/1f447.png\" alt=\"\"></p><p>Shane Winnings, a U.S. Army veteran and former law enforcement officer, announced Sunday he has stepped down from his role at the prominent men’s ministry Promise Keepers. The 35-year-old also left his post as a Turning Point USA contributor after confessing to marital unfaithfulness and a secret…</p><p><a href=\"https://www.faithwire.com/2026/12/07/former-promise-keepers-ceo-shane-winnings-confesses-pornography-struggle/\">Read the full story →</a></p>",
+   "posted": "2026-12-07T13:46:00-06:00"
+  },
+  {
+   "id": "e5e82ca33e94ee51",
+   "title": "🎬 The Babylon Bee · Trump Replaces All 4 Faces On Mount Rushmore With Face Of John Wayne",
+   "link": "https://babylonbee.com/news/trump-replaces-all-4-faces-on-mount-rushmore-with-face-of-john-wayne/",
+   "image": "https://media.babylonbee.com/articles/6b16e7b58161e6b16e7b58161f.jpg",
+   "audio": "",
+   "audio_type": "",
+   "kind": "story",
+   "source": "The Babylon Bee",
+   "person": "The Babylon Bee",
+   "category": "entertainment",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b16e7b58161e6b16e7b58161f.jpg\" alt=\"\"></p><p>U.S. — President Donald Trump announced over the weekend that all four faces on Mount Rushmore would be replaced with the face of legendary American actor John Wayne.</p><p><a href=\"https://babylonbee.com/news/trump-replaces-all-4-faces-on-mount-rushmore-with-face-of-john-wayne/\">Read the full story →</a></p>",
+   "posted": "2026-12-07T13:45:00-06:00"
+  },
+  {
+   "id": "97c17b7e8327326c",
+   "title": "🎥 Ashley & Carlie Terradez · ✈️ Well… Antarctica will have to wait a little longer! 😂🐧",
+   "link": "https://www.youtube.com/shorts/-1Iau_9JCug",
+   "image": "https://i2.ytimg.com/vi/-1Iau_9JCug/hqdefault.jpg",
+   "video_id": "-1Iau_9JCug",
+   "kind": "video",
+   "source": "Ashley & Carlie Terradez",
+   "person": "Terradez",
+   "category": "leaders",
+   "must_see_source": false,
+   "lookback": 90,
+   "html": "<p><iframe src=\"https://www.youtube.com/embed/-1Iau_9JCug\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/-1Iau_9JCug\"><img src=\"https://i2.ytimg.com/vi/-1Iau_9JCug/hqdefault.jpg\" alt=\"\"></a></p><p>Just as we were approaching Antarctica, the weather conditions changed, making it unsafe to land. So, after a four-hour round trip, we&#x27;re right back where we started in Puerto Williams, Chile! The plane is refueling, and we&#x27;re hoping to give it another go in a few hours! If we make it, Antarctica…</p>",
+   "posted": "2026-12-07T13:44:00-06:00"
+  },
+  {
+   "id": "caf5e80186d2a9c1",
+   "title": "🎬 The Babylon Bee · Bitcoin Investor Kicking Himself For Not Instead Putting His Money In Beanie Babies",
+   "link": "https://babylonbee.com/news/bitcoin-investor-kicking-himself-for-not-instead-putting-his-money-in-beanie-babies/",
+   "image": "https://media.babylonbee.com/articles/6b16fc955ea376b16fc955ea38.jpg",
+   "audio": "",
+   "audio_type": "",
+   "kind": "story",
+   "source": "The Babylon Bee",
+   "person": "The Babylon Bee",
+   "category": "entertainment",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b16fc955ea376b16fc955ea38.jpg\" alt=\"\"></p><p>AUSTIN, TX — Following a brutal week that saw Bitcoin plunge toward $41,000, local crypto enthusiast Taylor Brewer spent Monday morning staring at his investments and deeply regretting his decision not to invest his life savings in Beanie Babies instead.</p><p><a href=\"https://babylonbee.com/news/bitcoin-investor-kicking-himself-for-not-instead-putting-his-money-in-beanie-babies/\">Read the full story →</a></p>",
+   "posted": "2026-12-07T13:43:00-06:00"
+  },
   {
    "id": "fc7877f82b25392b",
    "title": "☀️ Crosswalk · Veteran Feeds Hundreds of Service Members and Military Families Across New York City for Free",
@@ -2841,99 +2942,6 @@
    "lookback": 14,
    "html": "<p><img src=\"https://www.mnnonline.org/wp-content/uploads/2017/06/mni-mission-india-childrens-bible-club-kids-girls-boys-300x192.jpg\" alt=\"\"></p><p>India (MNN) — Experts say learning a new lifestyle behavior takes roughly two months on average. So how much change can a 10-Day Bible Club actually make? Mission India’s Raina Miller says, for a girl named Savani, “It changed everything.” Before the Bible club, 15-year-old Savani faced a grim…</p><p><a href=\"https://www.mnnonline.org/news/the-ten-days-that-changed-savanis-life-forever/\">Read the full story →</a></p>",
    "posted": "2026-12-01T07:22:00-06:00"
-  },
-  {
-   "id": "70287802b3500bc7",
-   "title": "🎥 Tim Tebow · Children Are Being Bought Like Furniture",
-   "link": "https://www.youtube.com/shorts/c8ePGISWCoY",
-   "image": "https://i4.ytimg.com/vi/c8ePGISWCoY/hqdefault.jpg",
-   "video_id": "c8ePGISWCoY",
-   "kind": "video",
-   "source": "Tim Tebow",
-   "person": "Tim Tebow",
-   "category": "leaders",
-   "must_see_source": false,
-   "lookback": 90,
-   "html": "<p><iframe src=\"https://www.youtube.com/embed/c8ePGISWCoY\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/c8ePGISWCoY\"><img src=\"https://i4.ytimg.com/vi/c8ePGISWCoY/hqdefault.jpg\" alt=\"\"></a></p><p>Will you help us expose these buyers and protect the vulnerable to stop more of this evil before it starts? Every day, thousands of sex ads are posted online that feature children. Sex buyers browse the internet for boys and girls like they are shopping for furniture. This is a demand and a…</p>",
-   "posted": "2026-12-01T07:21:00-06:00"
-  },
-  {
-   "id": "eba8d99c41725133",
-   "title": "🌍 Mission Network News · Taiwan’s Church prepares for possible challenges ahead",
-   "link": "https://www.mnnonline.org/news/taiwans-church-prepares-for-possible-challenges-ahead/",
-   "image": "https://www.mnnonline.org/wp-content/uploads/2024/02/angela-lo-jslpN4eJvbU-unsplash-300x225.jpg",
-   "audio": "",
-   "audio_type": "",
-   "kind": "story",
-   "source": "Mission Network News",
-   "person": "Mission Network News",
-   "category": "missions",
-   "must_see_source": false,
-   "lookback": 14,
-   "html": "<p><img src=\"https://www.mnnonline.org/wp-content/uploads/2024/02/angela-lo-jslpN4eJvbU-unsplash-300x225.jpg\" alt=\"\"></p><p>Taiwan (MNN) — Elections in Taiwan in late November doubled the number of cities and counties led by the Democratic Progressive Party. Supporters of Taiwan’s independence are celebrating the election results. But authorities in China insist that Taiwan will one day be “reunified” with China. “It’s…</p><p><a href=\"https://www.mnnonline.org/news/taiwans-church-prepares-for-possible-challenges-ahead/\">Read the full story →</a></p>",
-   "posted": "2026-12-01T07:20:00-06:00"
-  },
-  {
-   "id": "e729f921b3db3183",
-   "title": "🎥 Vlad Savchuk · How to be bold.",
-   "link": "https://www.youtube.com/shorts/QGPqZQY_MfU",
-   "image": "https://i2.ytimg.com/vi/QGPqZQY_MfU/hqdefault.jpg",
-   "video_id": "QGPqZQY_MfU",
-   "kind": "video",
-   "source": "Vlad Savchuk",
-   "person": "Vlad Savchuk",
-   "category": "leaders",
-   "must_see_source": false,
-   "lookback": 90,
-   "html": "<p><iframe src=\"https://www.youtube.com/embed/QGPqZQY_MfU\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/QGPqZQY_MfU\"><img src=\"https://i2.ytimg.com/vi/QGPqZQY_MfU/hqdefault.jpg\" alt=\"\"></a></p><p>How to be bold. ____________ Subscribe to my YouTube channels: https://youtube.com/@vladhungrygen?si=nPd7k9k7U6qQp0bK https://youtube.com/@vladsguidedprayer?si=eVM_p6Ed4q6S6tdv https://youtube.com/@vladsavchukespanol?si=Vdpb-bJ4t4-5HgpW https://youtube.com/@VladSavchukInRussian?si=7H3ZTH1NeUUEnxR1…</p>",
-   "posted": "2026-12-01T07:19:00-06:00"
-  },
-  {
-   "id": "84f5f8a0404957da",
-   "title": "🌍 Mission Network News · Afghan Christians face deadly risks if deported from the U.S.",
-   "link": "https://www.mnnonline.org/news/afghan-christians-face-deadly-risks-if-deported-from-the-u-s/",
-   "image": "https://www.mnnonline.org/wp-content/uploads/2022/05/Operation_Allies_Refuge_210819-F-DT970-0156-300x200.jpg",
-   "audio": "",
-   "audio_type": "",
-   "kind": "story",
-   "source": "Mission Network News",
-   "person": "Mission Network News",
-   "category": "missions",
-   "must_see_source": false,
-   "lookback": 14,
-   "html": "<p><img src=\"https://www.mnnonline.org/wp-content/uploads/2022/05/Operation_Allies_Refuge_210819-F-DT970-0156-300x200.jpg\" alt=\"\"></p><p>Afghanistan (MNN) — U.S. Democrats are trying to bypass committee bottlenecks and force a vote in the House of Representatives to protect Afghan evacuees. The Afghanistan TPS Act of 2026 would restore Temporary Protected Status for eligible Afghans until 2029, offering temporary relief from…</p><p><a href=\"https://www.mnnonline.org/news/afghan-christians-face-deadly-risks-if-deported-from-the-u-s/\">Read the full story →</a></p>",
-   "posted": "2026-12-01T07:18:00-06:00"
-  },
-  {
-   "id": "280f49bad2045de1",
-   "title": "☀️ K-LOVE · 'The Music Bible' From One Chapter To A Global Vision: Micah Fiechter And Michael Blanton Bring Scripture To Life Through Music (+Podcast)",
-   "link": "https://www.klove.com/news/god-stories/the-music-bible-from-one-chapter-to-a-global-vision-micah-fiechter-and-michael-blanton-bring-scripture-to-life-through-music-andpodcast-59487",
-   "image": "https://cdn.klove.inc/news/128009/128009.webp",
-   "scraped": true,
-   "kind": "story",
-   "source": "K-LOVE",
-   "person": "K-LOVE",
-   "category": "news",
-   "must_see_source": false,
-   "lookback": 14,
-   "html": "<p><img src=\"https://cdn.klove.inc/news/128009/128009.webp\" alt=\"\"></p><p>Positive Encouraging K-LOVE</p><p><a href=\"https://www.klove.com/news/god-stories/the-music-bible-from-one-chapter-to-a-global-vision-micah-fiechter-and-michael-blanton-bring-scripture-to-life-through-music-andpodcast-59487\">Read the full story →</a></p>",
-   "posted": "2026-12-01T07:17:00-06:00"
-  },
-  {
-   "id": "44994d9a7c5fabc4",
-   "title": "💼 Faith Driven Entrepreneur · Episode 402 – The NFL Pro Bowler Who Built a Retail Empire | Justin Forsett",
-   "link": "https://faithdrivenentrepreneur.org/episode-402-the-nfl-pro-bowler-who-built-a-retail-empire-justin-forsett/",
-   "image": "https://faithdrivenentrepreneur.org/wp-content/uploads/2025/03/podcast-assets_Youtube.png",
-   "audio": "",
-   "audio_type": "",
-   "kind": "story",
-   "source": "Faith Driven Entrepreneur",
-   "person": "Faith Driven Entrepreneur",
-   "category": "business",
-   "must_see_source": false,
-   "lookback": 14,
-   "html": "<p><img src=\"https://faithdrivenentrepreneur.org/wp-content/uploads/2025/03/podcast-assets_Youtube.png\" alt=\"\"></p><p>Podcast episode Episode 402 – The NFL Pro Bowler Who Built a Retail Empire | Justin Forsett Host Justin Forman sits down with Justin Forsett, former NFL running back and founder of Hustle Clean, to talk about bringing an athlete’s grit into business without letting the business become your…</p><p><a href=\"https://faithdrivenentrepreneur.org/episode-402-the-nfl-pro-bowler-who-built-a-retail-empire-justin-forsett/\">Read the full story →</a></p>",
-   "posted": "2026-12-01T07:16:00-06:00"
   }
  ],
  "vine_last": "2026-12-07",
