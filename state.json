@@ -159,7 +159,6 @@
   }
  },
  "batches_done": [
-  "2026-12-03@9",
   "2026-12-03@12",
   "2026-12-03@15",
   "2026-12-03@18",
@@ -188,7 +187,8 @@
   "2026-12-07@15",
   "2026-12-07@18",
   "2026-12-07@21",
-  "2026-12-08@6"
+  "2026-12-08@6",
+  "2026-12-08@9"
  ],
  "pool": {},
  "released_ids": {
@@ -720,10 +720,55 @@
   "57650abecca7b16e": "2026-12-08",
   "df4eedcd859b0fc9": "2026-12-08",
   "96aa0719a267de26": "2026-12-08",
-  "96e2c112c30a7536": "2026-12-08"
+  "96e2c112c30a7536": "2026-12-08",
+  "71943726b5f5e73d": "2026-12-08",
+  "c2be2cbc8fceb165": "2026-12-08"
  },
  "warned": {},
  "feed": [
+  {
+   "id": "mem-202612080924-522f6598b4178072",
+   "kind": "memory",
+   "category": "memory",
+   "person": "Memory",
+   "source": "Memory work",
+   "ref": "2 Corinthians 9:6–15",
+   "title": "🗣️ Recite · 2 Corinthians 9:6–15",
+   "link": "https://sdarroh.github.io/good-feed/#mem-202612080924-522f6598b4178072",
+   "image": "https://sdarroh.github.io/good-feed/cards/memory-recite.png",
+   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/memory-recite.png\" alt=\"\"></p><h2>2 Corinthians 9:6–15</h2><p>Say it from memory, then scroll down to check.</p><p> </p><p> </p><p> </p><p> </p><p> </p><p> </p><hr><p><strong>↓ Check yourself</strong></p><p>But this I say: He who sows sparingly will also reap sparingly, and he who sows bountifully will also reap bountifully. So let each one give as he purposes in his heart, not grudgingly or of necessity; for God loves a cheerful giver. And God is able to make all grace abound toward you, that you, always having all sufficiency in all things, may have an abundance for every good work. As it is written:<br>“He has dispersed abroad,<br>He has given to the poor;<br>His righteousness endures forever.”<br>Now may He who supplies seed to the sower, and bread for food, supply and multiply the seed you have sown and increase the fruits of your righteousness, while you are enriched in everything for all liberality, which causes thanksgiving through us to God. For the administration of this service not only supplies the needs of the saints, but also is abounding through many thanksgivings to God, while, through the proof of this ministry, they glorify God for the obedience of your confession to the gospel of Christ, and for your liberal sharing with them and all men, and by their prayer for you, who long for you because of the exceeding grace of God in you. Thanks be to God for His indescribable gift!</p><p><em>— 2 Corinthians 9:6–15</em></p><p><small>Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved.</small></p>",
+   "posted": "2026-12-08T09:24:00-06:00"
+  },
+  {
+   "id": "71943726b5f5e73d",
+   "title": "🎥 Vlad Savchuk · The danger of distraction.",
+   "link": "https://www.youtube.com/shorts/SU4x4jJCkx0",
+   "image": "https://i4.ytimg.com/vi/SU4x4jJCkx0/hqdefault.jpg",
+   "video_id": "SU4x4jJCkx0",
+   "kind": "video",
+   "source": "Vlad Savchuk",
+   "person": "Vlad Savchuk",
+   "category": "leaders",
+   "must_see_source": false,
+   "lookback": 90,
+   "html": "<p><iframe src=\"https://www.youtube.com/embed/SU4x4jJCkx0\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/SU4x4jJCkx0\"><img src=\"https://i4.ytimg.com/vi/SU4x4jJCkx0/hqdefault.jpg\" alt=\"\"></a></p><p>The danger of distraction. ____________ Subscribe to my YouTube channels: https://youtube.com/@vladhungrygen?si=nPd7k9k7U6qQp0bK https://youtube.com/@vladsguidedprayer?si=eVM_p6Ed4q6S6tdv https://youtube.com/@vladsavchukespanol?si=Vdpb-bJ4t4-5HgpW…</p>",
+   "posted": "2026-12-08T09:23:00-06:00"
+  },
+  {
+   "id": "c2be2cbc8fceb165",
+   "title": "🎥 Tim Tebow · Ally's Story",
+   "link": "https://www.youtube.com/shorts/glsnZXVcEDU",
+   "image": "https://i4.ytimg.com/vi/glsnZXVcEDU/hqdefault.jpg",
+   "video_id": "glsnZXVcEDU",
+   "kind": "video",
+   "source": "Tim Tebow",
+   "person": "Tim Tebow",
+   "category": "leaders",
+   "must_see_source": false,
+   "lookback": 90,
+   "html": "<p><iframe src=\"https://www.youtube.com/embed/glsnZXVcEDU\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/glsnZXVcEDU\"><img src=\"https://i4.ytimg.com/vi/glsnZXVcEDU/hqdefault.jpg\" alt=\"\"></a></p><p>Ally was only two years old when he started abusing her... For years, it was filmed and shared online. She tried to tell people. No one believed her. Then one day, police knocked on the door and arrested her abuser, a family member. Ally remembers that moment this way: &quot;When the police arrived, I…</p>",
+   "posted": "2026-12-08T09:22:00-06:00"
+  },
   {
    "id": "vine-2026-12-08",
    "kind": "devotional",
@@ -2910,53 +2955,10 @@
    "image": "https://sdarroh.github.io/good-feed/cards/memory-verse.png",
    "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/memory-verse.png\" alt=\"\"></p><p>“For My thoughts are not your thoughts,<br>Nor are your ways My ways,” says the LORD.<br>“For as the heavens are higher than the earth,<br>So are My ways higher than your ways,<br>And My thoughts than your thoughts.</p><p>“For as the rain comes down, and the snow from heaven,<br>And do not return there,<br>But water the earth,<br>And make it bring forth and bud,<br>That it may give seed to the sower<br>And bread to the eater,<br>So shall My word be that goes forth from My mouth;<br>It shall not return to Me void,<br>But it shall accomplish what I please,<br>And it shall prosper in the thing for which I sent it.</p><p><em>— Isaiah 55:8–11</em></p><p><small>Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved.</small></p>",
    "posted": "2026-12-01T23:25:00-06:00"
-  },
-  {
-   "id": "mem-202612012037-96c70f7c0b43ada2",
-   "kind": "memory",
-   "category": "memory",
-   "person": "Memory",
-   "source": "Memory work",
-   "ref": "Isaiah 55:8–11",
-   "title": "📖 Isaiah 55:8–11",
-   "link": "https://sdarroh.github.io/good-feed/#mem-202612012037-96c70f7c0b43ada2",
-   "image": "https://sdarroh.github.io/good-feed/cards/memory-verse.png",
-   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/memory-verse.png\" alt=\"\"></p><p>“For My thoughts are not your thoughts,<br>Nor are your ways My ways,” says the LORD.<br>“For as the heavens are higher than the earth,<br>So are My ways higher than your ways,<br>And My thoughts than your thoughts.</p><p>“For as the rain comes down, and the snow from heaven,<br>And do not return there,<br>But water the earth,<br>And make it bring forth and bud,<br>That it may give seed to the sower<br>And bread to the eater,<br>So shall My word be that goes forth from My mouth;<br>It shall not return to Me void,<br>But it shall accomplish what I please,<br>And it shall prosper in the thing for which I sent it.</p><p><em>— Isaiah 55:8–11</em></p><p><small>Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved.</small></p>",
-   "posted": "2026-12-01T20:37:00-06:00"
-  },
-  {
-   "id": "90066808d604dd27",
-   "title": "🎥 Andrew Wommack · The Law Was Never Meant to Save You",
-   "link": "https://www.youtube.com/shorts/gpCCYVgvBdw",
-   "image": "https://i4.ytimg.com/vi/gpCCYVgvBdw/hqdefault.jpg",
-   "video_id": "gpCCYVgvBdw",
-   "kind": "video",
-   "source": "Andrew Wommack",
-   "person": "Andrew Wommack",
-   "category": "leaders",
-   "must_see_source": false,
-   "lookback": 90,
-   "html": "<p><iframe src=\"https://www.youtube.com/embed/gpCCYVgvBdw\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/gpCCYVgvBdw\"><img src=\"https://i4.ytimg.com/vi/gpCCYVgvBdw/hqdefault.jpg\" alt=\"\"></a></p><p>The purpose of the Law was never to provide a way to earn your place in heaven by following it. Rather, it was to show you that you could never measure up by your own efforts. As a believer, if you’re living under shame and condemnation because of your sin, you’re missing the point. When you were…</p>",
-   "posted": "2026-12-01T20:36:00-06:00"
-  },
-  {
-   "id": "c0e929263c5284be",
-   "title": "🎥 Andrew Wommack · Stop Imagining Defeat—Trust God’s Word #shorts",
-   "link": "https://www.youtube.com/shorts/TnOdtLSOdqI",
-   "image": "https://i1.ytimg.com/vi/TnOdtLSOdqI/hqdefault.jpg",
-   "video_id": "TnOdtLSOdqI",
-   "kind": "video",
-   "source": "Andrew Wommack",
-   "person": "Andrew Wommack",
-   "category": "leaders",
-   "must_see_source": false,
-   "lookback": 90,
-   "html": "<p><iframe src=\"https://www.youtube.com/embed/TnOdtLSOdqI\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/TnOdtLSOdqI\"><img src=\"https://i1.ytimg.com/vi/TnOdtLSOdqI/hqdefault.jpg\" alt=\"\"></a></p><p>Dwelling on defeat and putting negative reports above God’s Word can weaken a believer’s confidence in victory, Andrew Wommack teaches. Watch the full video here: 👉 https://l.awmi.net/Stay-Full-of-God26-07 #FaithTeaching #ChristianFaith #GodsWord #VictoryInFaith</p>",
-   "posted": "2026-12-01T20:35:00-06:00"
   }
  ],
  "vine_last": "2026-12-08",
- "last_memory_ref": "Ephesians 3:14–21",
+ "last_memory_ref": "2 Corinthians 9:6–15",
  "votd_last": "2026-12-08",
  "spurgeon_last": "2026-12-01"
 }
