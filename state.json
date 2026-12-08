@@ -159,7 +159,6 @@
   }
  },
  "batches_done": [
-  "2026-12-02@18",
   "2026-12-02@21",
   "2026-12-03@6",
   "2026-12-03@9",
@@ -188,9 +187,29 @@
   "2026-12-07@6",
   "2026-12-07@9",
   "2026-12-07@12",
-  "2026-12-07@15"
+  "2026-12-07@15",
+  "2026-12-07@18"
  ],
- "pool": {},
+ "pool": {
+  "e2345ae9450ebba5": {
+   "id": "e2345ae9450ebba5",
+   "title": "Think A Firing Squad Was Bad? Here Are 8 Other Execution Methods That Are WAY Worse",
+   "link": "https://babylonbee.com/news/think-a-firing-squad-was-bad-here-are-8-other-execution-methods-that-are-way-worse/",
+   "published": "Mon, 07 Dec 2026 16:49:07 -0500",
+   "summary": "<img src=\"https://media.babylonbee.com/articles/6b1721278a64e6b1721278a64f.jpg\" width=\"400\" style=\"width: 100%; max-width: 400px;\"><p>After the execution of Fort Hood shooter Nidal Hasan, pundits on both the left and the right have called the firing squad &#34;the worst possible form of execution,&#34; but they couldn't be more wrong. There are far worse ways to be sent off to meet the Lord!</p>",
+   "image": "https://media.babylonbee.com/articles/6b1721278a64e6b1721278a64f.jpg",
+   "audio": "",
+   "audio_type": "",
+   "duration": "",
+   "kind": "story",
+   "source": "The Babylon Bee",
+   "person": "The Babylon Bee",
+   "category": "entertainment",
+   "must_see_source": false,
+   "lookback": 14,
+   "seen": "2026-12-07T19:41:00-06:00"
+  }
+ },
  "released_ids": {
   "f56ba10a4f2c5064": "2026-11-16",
   "8110d09784ba1028": "2026-11-16",
@@ -709,10 +728,44 @@
   "97c17b7e8327326c": "2026-12-07",
   "caf5e80186d2a9c1": "2026-12-07",
   "8c7f7c75fe001b77": "2026-12-07",
-  "cc3a1d3957b4c6d6": "2026-12-07"
+  "cc3a1d3957b4c6d6": "2026-12-07",
+  "24a063da4c2e78f2": "2026-12-07",
+  "73b7f84a5dfc39d0": "2026-12-07"
  },
  "warned": {},
  "feed": [
+  {
+   "id": "24a063da4c2e78f2",
+   "title": "🎬 The Babylon Bee · AOC Calls For Daniel Penny’s Arrest For Failing To Stop Subway Attackers",
+   "link": "https://babylonbee.com/news/aoc-calls-for-daniel-pennys-arrest-for-failing-to-stop-subway-attackers/",
+   "image": "https://media.babylonbee.com/articles/6b172ad83a5996b172ad83a59a.jpg",
+   "audio": "",
+   "audio_type": "",
+   "kind": "story",
+   "source": "The Babylon Bee",
+   "person": "The Babylon Bee",
+   "category": "entertainment",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b172ad83a5996b172ad83a59a.jpg\" alt=\"\"></p><p>NEW YORK, NY — In response to Brooklyn&#x27;s recent deadly subway attack, Rep. Alexandria Ocasio-Cortez called for the immediate arrest of Marine veteran Daniel Penny for failing to stop the attackers.</p><p><a href=\"https://babylonbee.com/news/aoc-calls-for-daniel-pennys-arrest-for-failing-to-stop-subway-attackers/\">Read the full story →</a></p>",
+   "posted": "2026-12-07T19:41:00-06:00"
+  },
+  {
+   "id": "73b7f84a5dfc39d0",
+   "title": "🎬 The Babylon Bee · Church Attendance Up 837% After Human Greeters Replaced By Golden Retrievers",
+   "link": "https://babylonbee.com/news/church-attendance-up-837-after-human-greeters-replaced-by-golden-retrievers/",
+   "image": "https://media.babylonbee.com/articles/6b172d5c66ffe6b172d5c66fff.jpg",
+   "audio": "",
+   "audio_type": "",
+   "kind": "story",
+   "source": "The Babylon Bee",
+   "person": "The Babylon Bee",
+   "category": "entertainment",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b172d5c66ffe6b172d5c66fff.jpg\" alt=\"\"></p><p>MOBILE, AL — Grace Community Church reported a massive spike in attendance after replacing all of their human greeters with golden retrievers.</p><p><a href=\"https://babylonbee.com/news/church-attendance-up-837-after-human-greeters-replaced-by-golden-retrievers/\">Read the full story →</a></p>",
+   "posted": "2026-12-07T19:40:00-06:00"
+  },
   {
    "id": "8c7f7c75fe001b77",
    "title": "🎥 Ashley & Carlie Terradez · ❄️ Making the most of our unexpected stop in Puerto Williams, Chile! 🇨🇱",
@@ -2920,38 +2973,10 @@
    "lookback": 14,
    "html": "<p><img src=\"https://cdn.klove.inc/news/128009/128009.webp\" alt=\"\"></p><p>Positive Encouraging K-LOVE</p><p><a href=\"https://www.klove.com/news/god-stories/making-gods-word-sing-the-music-bible-andpodcast-59487\">Read the full story →</a></p>",
    "posted": "2026-12-01T12:36:00-06:00"
-  },
-  {
-   "id": "5a3b78d169a09ff6",
-   "title": "☀️ Crosswalk · After Fire Damages Her Home, Neighbors Rally Around the Woman Known for Spreading Holiday Joy",
-   "link": "https://www.crosswalk.com/headlines/topics/positive-stories/neighbors-rally-around-woman-after-house-fire.html",
-   "image": "https://media.swncdn.com/via/images/cms-admin/2026/12/01/101536/101536-godupdate-article-images---2026-12-01t081302_source_file.png",
-   "audio": "",
-   "audio_type": "",
-   "kind": "story",
-   "source": "Crosswalk",
-   "person": "Crosswalk",
-   "category": "news",
-   "must_see_source": false,
-   "lookback": 14,
-   "html": "<p><img src=\"https://media.swncdn.com/via/images/cms-admin/2026/12/01/101536/101536-godupdate-article-images---2026-12-01t081302_source_file.png\" alt=\"\"></p><p>After a fire damaged Jennifer Houghton’s Dallas home and destroyed much of the holiday collection she had spent years sharing with neighbors, her daughter organized a surprise. Friends and community members arrived with pumpkins, transforming her empty porch into a reminder that joy and love can…</p><p><a href=\"https://www.crosswalk.com/headlines/topics/positive-stories/neighbors-rally-around-woman-after-house-fire.html\">Read the full story →</a></p>",
-   "posted": "2026-12-01T10:05:00-06:00"
-  },
-  {
-   "id": "vine-2026-12-01",
-   "kind": "devotional",
-   "category": "devotional",
-   "person": "The True Vine",
-   "source": "The True Vine",
-   "title": "🌿 The True Vine · Day 1: The Vine",
-   "link": "https://media.sabda.org/alkitab-12/ccel/m/murray/true_vin/vine04.htm",
-   "image": "https://sdarroh.github.io/good-feed/cards/vine-01.png",
-   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/vine-01.png\" alt=\"\"></p>\n<blockquote><em>I am the True Vine</em>--John 15:1</blockquote>\n<p><br> All earthly things are the shadows of heavenly realities--the expression, in created, visible forms, of the invisible glory of God. The Life and the Truth are in Heaven; on earth we have figures and shadows of the heavenly truths. When Jesus says: \"I am the true Vine,\" He tells us that all the vines of earth are pictures and emblems of Himself. He is the divine reality, of which they are the created expression. They all point to Him, and preach Him, and reveal Him. If you would know Jesus, study the vine.<br> How many eyes have gazed on and admired a great vine with its beautiful fruit. Come and gaze on the heavenly Vine till your eye turns from all else to admire Him. How many, in a sunny clime, sit and rest under the shadow of a vine. Come and be still under the shadow of the true Vine, and rest under it from the heat of the day. What countless numbers rejoice in the fruit of the vine! Come, and take, and eat of the heavenly fruit of the true Vine, and let your soul say: \"I sat under His shadow with great delight, and His fruit was sweet to my taste.\"<br> <em>I am the true Vine.</em>--This is a heavenly mystery. The earthly vine can teach you much about this Vine of Heaven. Many interesting and beautiful points of comparison suggest themselves, and help us to get conceptions of what Christ meant. But such thoughts do not teach us to know what the heavenly Vine really is, in its cooling shade, and its life-giving fruit. The experience of this is part of the hidden mystery, which none but Jesus Himself, by His Holy Spirit, can unfold and impart.<br> <em>I am the true Vine.</em>--The vine is the living Lord, who Himself speaks, and gives, and works all that He has for us. If you would know the meaning and power of that word, do not think to find it by thought or study; these may help to show you what you must get from Him to awaken desire and hope and prayer, but they cannot show you the Vine. Jesus alone can reveal Himself. He gives His Holy Spirit to open the eyes to gaze upon Himself, to open the heart to receive Himself. He must Himself speak the word to you and me.<br> <em>I am the true Vine.</em>--And what am I to do, if I want the mystery, in all its heavenly beauty and blessing, opened up to me? With what you already know of the parable, bow down and be still, worship and wait, until the divine Word enters your heart, and you feel His holy presence with you, and in you. The overshadowing of His holy love will give you the perfect calm and rest of knowing that the Vine will do all.<br> <em>I am the true Vine.</em>--He who speaks is God, in His infinite power able to enter into us. He is man, one with us. He is the crucified One, who won a perfect righteousness and a divine life for us through His death. He is the glorified One, who from the throne gives His Spirit to make His presence real and true. He speaks--oh, listen, not to His words only, but to Himself, as He whispers secretly day by day: \"I am the true Vine! All that the Vine can ever be to its branch, \"<em>I will be to you.\"</em><br> Holy Lord Jesus, the heavenly Vine of God's own planting, I beseech Thee, reveal Thyself to my soul. Let the Holy Spirit, not only in thought, but in experience, give me to know all that Thou, the Son of God, art to me as the true Vine.</p>\n<p><small>Andrew Murray, <em>The True Vine</em> (1898), day 1 of 31. Public domain. <a href=\"https://media.sabda.org/alkitab-12/ccel/m/murray/true_vin/vine04.htm\">Source</a></small></p>",
-   "posted": "2026-12-01T07:25:00-06:00"
   }
  ],
  "vine_last": "2026-12-07",
- "last_memory_ref": "Isaiah 58:6–9a",
+ "last_memory_ref": "Isaiah 55:8–11",
  "votd_last": "2026-12-07",
  "spurgeon_last": "2026-12-01"
 }
