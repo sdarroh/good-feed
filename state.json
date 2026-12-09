@@ -159,7 +159,6 @@
   }
  },
  "batches_done": [
-  "2026-12-03@21",
   "2026-12-04@6",
   "2026-12-04@9",
   "2026-12-04@12",
@@ -188,28 +187,10 @@
   "2026-12-08@9",
   "2026-12-08@12",
   "2026-12-08@15",
-  "2026-12-08@18"
+  "2026-12-08@18",
+  "2026-12-08@21"
  ],
- "pool": {
-  "67f809f66aad4260": {
-   "id": "67f809f66aad4260",
-   "title": "Man Angry He Won't Have His Favorite Baseball Team To Get Angry At Next Year",
-   "link": "https://babylonbee.com/news/man-angry-he-wont-have-his-favorite-baseball-team-to-get-angry-at-next-year/",
-   "published": "Tue, 08 Dec 2026 16:32:05 -0500",
-   "summary": "<img src=\"https://media.babylonbee.com/articles/6b18768a86e986b18768a86e99.jpg\" width=\"400\" style=\"width: 100%; max-width: 400px;\"><p>NAPERVILLE, IL — With the start date of next year's Major League Baseball season officially in question, local man Lee Partridge was reportedly angry to learn that he won't have his favorite baseball team to get angry at next year.</p>",
-   "image": "https://media.babylonbee.com/articles/6b18768a86e986b18768a86e99.jpg",
-   "audio": "",
-   "audio_type": "",
-   "duration": "",
-   "kind": "story",
-   "source": "The Babylon Bee",
-   "person": "The Babylon Bee",
-   "category": "entertainment",
-   "must_see_source": false,
-   "lookback": 14,
-   "seen": "2026-12-08T19:43:00-06:00"
-  }
- },
+ "pool": {},
  "released_ids": {
   "f56ba10a4f2c5064": "2026-11-16",
   "8110d09784ba1028": "2026-11-16",
@@ -750,10 +731,69 @@
   "13cadcbea3646964": "2026-12-08",
   "682c3550b2460a2a": "2026-12-08",
   "5dbf1442df9c09a0": "2026-12-08",
-  "64504b19bfd1c9c3": "2026-12-08"
+  "64504b19bfd1c9c3": "2026-12-08",
+  "67f809f66aad4260": "2026-12-08",
+  "2b7d6be9c9ce5424": "2026-12-08"
  },
  "warned": {},
  "feed": [
+  {
+   "id": "67f809f66aad4260",
+   "title": "🎬 The Babylon Bee · Man Angry He Won't Have His Favorite Baseball Team To Get Angry At Next Year",
+   "link": "https://babylonbee.com/news/man-angry-he-wont-have-his-favorite-baseball-team-to-get-angry-at-next-year/",
+   "image": "https://media.babylonbee.com/articles/6b18768a86e986b18768a86e99.jpg",
+   "audio": "",
+   "audio_type": "",
+   "kind": "story",
+   "source": "The Babylon Bee",
+   "person": "The Babylon Bee",
+   "category": "entertainment",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b18768a86e986b18768a86e99.jpg\" alt=\"\"></p><p>NAPERVILLE, IL — With the start date of next year&#x27;s Major League Baseball season officially in question, local man Lee Partridge was reportedly angry to learn that he won&#x27;t have his favorite baseball team to get angry at next year.</p><p><a href=\"https://babylonbee.com/news/man-angry-he-wont-have-his-favorite-baseball-team-to-get-angry-at-next-year/\">Read the full story →</a></p>",
+   "posted": "2026-12-08T21:41:00-06:00"
+  },
+  {
+   "id": "mem-202612082141-4f6b6f7b474dcb2f",
+   "kind": "memory",
+   "category": "memory",
+   "person": "Memory",
+   "source": "Memory work",
+   "ref": "2 Corinthians 9:6–15",
+   "title": "📖 2 Corinthians 9:6–15",
+   "link": "https://sdarroh.github.io/good-feed/#mem-202612082141-4f6b6f7b474dcb2f",
+   "image": "https://sdarroh.github.io/good-feed/cards/memory-verse.png",
+   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/memory-verse.png\" alt=\"\"></p><p>But this I say: He who sows sparingly will also reap sparingly, and he who sows bountifully will also reap bountifully. So let each one give as he purposes in his heart, not grudgingly or of necessity; for God loves a cheerful giver. And God is able to make all grace abound toward you, that you, always having all sufficiency in all things, may have an abundance for every good work. As it is written:<br>“He has dispersed abroad,<br>He has given to the poor;<br>His righteousness endures forever.”<br>Now may He who supplies seed to the sower, and bread for food, supply and multiply the seed you have sown and increase the fruits of your righteousness, while you are enriched in everything for all liberality, which causes thanksgiving through us to God. For the administration of this service not only supplies the needs of the saints, but also is abounding through many thanksgivings to God, while, through the proof of this ministry, they glorify God for the obedience of your confession to the gospel of Christ, and for your liberal sharing with them and all men, and by their prayer for you, who long for you because of the exceeding grace of God in you. Thanks be to God for His indescribable gift!</p><p><em>— 2 Corinthians 9:6–15</em></p><p><small>Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved.</small></p>",
+   "posted": "2026-12-08T21:40:00-06:00"
+  },
+  {
+   "id": "2b7d6be9c9ce5424",
+   "title": "🎥 Andrew Wommack · Whose Approval Matters Most?",
+   "link": "https://www.youtube.com/shorts/T5AOeWDRyt4",
+   "image": "https://i1.ytimg.com/vi/T5AOeWDRyt4/hqdefault.jpg",
+   "video_id": "T5AOeWDRyt4",
+   "kind": "video",
+   "source": "Andrew Wommack",
+   "person": "Andrew Wommack",
+   "category": "leaders",
+   "must_see_source": false,
+   "lookback": 90,
+   "html": "<p><iframe src=\"https://www.youtube.com/embed/T5AOeWDRyt4\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/T5AOeWDRyt4\"><img src=\"https://i1.ytimg.com/vi/T5AOeWDRyt4/hqdefault.jpg\" alt=\"\"></a></p><p>Are you allowing others’ opinions to carry more weight than God’s Word? When fear of what people think takes priority, it can diminish the impact of what God has done in your life. Hear more from Andrew on today’s #GospelTruth! Watch here: https://l.awmi.net/Stay-Full-of-God26-02 𝗬𝗼𝘂 𝗰𝗮𝗻 𝗯𝗲𝗰𝗼𝗺𝗲 𝗮…</p>",
+   "posted": "2026-12-08T21:39:00-06:00"
+  },
+  {
+   "id": "mem-202612082141-a33ca75ba05c6da6",
+   "kind": "memory",
+   "category": "memory",
+   "person": "Memory",
+   "source": "Memory work",
+   "ref": "Isaiah 58:6–9a",
+   "title": "🗣️ Recite · Isaiah 58:6–9a",
+   "link": "https://sdarroh.github.io/good-feed/#mem-202612082141-a33ca75ba05c6da6",
+   "image": "https://sdarroh.github.io/good-feed/cards/memory-recite.png",
+   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/memory-recite.png\" alt=\"\"></p><h2>Isaiah 58:6–9a</h2><p>Say it from memory, then scroll down to check.</p><p> </p><p> </p><p> </p><p> </p><p> </p><p> </p><hr><p><strong>↓ Check yourself</strong></p><p>“Is this not the fast that I have chosen:<br>To loose the bonds of wickedness,<br>To undo the heavy burdens,<br>To let the oppressed go free,<br>And that you break every yoke?<br>Is it not to share your bread with the hungry,<br>And that you bring to your house the poor who are cast out;<br>When you see the naked, that you cover him,<br>And not hide yourself from your own flesh?<br>Then your light shall break forth like the morning,<br>Your healing shall spring forth speedily,<br>And your righteousness shall go before you;<br>The glory of the LORD shall be your rear guard.<br>Then you shall call, and the LORD will answer;<br>You shall cry, and He will say, ‘Here I am.’</p><p><em>— Isaiah 58:6–9a</em></p><p><small>Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved.</small></p>",
+   "posted": "2026-12-08T21:38:00-06:00"
+  },
   {
    "id": "5dbf1442df9c09a0",
    "title": "🎬 The Babylon Bee · Top 11 Christmas Gifts For Dads In 2026",
@@ -2930,64 +2970,6 @@
    "lookback": 14,
    "html": "<p><img src=\"https://media.babylonbee.com/articles/6b10421169e2d6b10421169e2e.jpg\" alt=\"\"></p><p>U.S. — One downtrodden local boy may have finally received the counsel he desperately needed this week, as Lucy van Pelt recommended MAID for Charlie Brown&#x27;s holiday depression.</p><p><a href=\"https://babylonbee.com/news/lucy-recommends-maid-for-charlie-browns-holiday-depression/\">Read the full story →</a></p>",
    "posted": "2026-12-02T14:12:00-06:00"
-  },
-  {
-   "id": "df68c72b34d69538",
-   "title": "🎥 Vlad Savchuk · Why dark seasons are necessary for your life.",
-   "link": "https://www.youtube.com/shorts/7UkTLjJqreA",
-   "image": "https://i4.ytimg.com/vi/7UkTLjJqreA/hqdefault.jpg",
-   "video_id": "7UkTLjJqreA",
-   "kind": "video",
-   "source": "Vlad Savchuk",
-   "person": "Vlad Savchuk",
-   "category": "leaders",
-   "must_see_source": false,
-   "lookback": 90,
-   "html": "<p><iframe src=\"https://www.youtube.com/embed/7UkTLjJqreA\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/7UkTLjJqreA\"><img src=\"https://i4.ytimg.com/vi/7UkTLjJqreA/hqdefault.jpg\" alt=\"\"></a></p><p>Why dark seasons are necessary for your life. ____________ Subscribe to my YouTube channels: https://youtube.com/@vladhungrygen?si=nPd7k9k7U6qQp0bK https://youtube.com/@vladsguidedprayer?si=eVM_p6Ed4q6S6tdv https://youtube.com/@vladsavchukespanol?si=Vdpb-bJ4t4-5HgpW…</p>",
-   "posted": "2026-12-02T11:18:00-06:00"
-  },
-  {
-   "id": "c727ddbe6fa0e1fb",
-   "title": "☀️ Crosswalk · Father of 5 Nearly Lost Everything in an Explosion, Then a Secret Santa Gave His Family New Hope",
-   "link": "https://www.crosswalk.com/headlines/topics/positive-stories/secret-santa-helps-father-of-5-after-explosion.html",
-   "image": "https://media.swncdn.com/via/images/cms-admin/2026/12/02/102099/102099-godupdate-article-images---2026-12-02t082822_source_file.png",
-   "audio": "",
-   "audio_type": "",
-   "kind": "story",
-   "source": "Crosswalk",
-   "person": "Crosswalk",
-   "category": "news",
-   "must_see_source": false,
-   "lookback": 14,
-   "html": "<p><img src=\"https://media.swncdn.com/via/images/cms-admin/2026/12/02/102099/102099-godupdate-article-images---2026-12-02t082822_source_file.png\" alt=\"\"></p><p>After a tire explosion left Dean Haight with a traumatic brain injury, the Idaho father of five spent eight months away from home recovering. An anonymous Secret Santa surprised his family by offering to remodel their bathroom, giving Dean greater independence and making everyday life a little…</p><p><a href=\"https://www.crosswalk.com/headlines/topics/positive-stories/secret-santa-helps-father-of-5-after-explosion.html\">Read the full story →</a></p>",
-   "posted": "2026-12-02T11:17:00-06:00"
-  },
-  {
-   "id": "79eaf0a963501ccd",
-   "title": "🎥 Tim Tebow · Viewer Discretion Is Advised",
-   "link": "https://www.youtube.com/shorts/RT_LuE_YH9Y",
-   "image": "https://i3.ytimg.com/vi/RT_LuE_YH9Y/hqdefault.jpg",
-   "video_id": "RT_LuE_YH9Y",
-   "kind": "video",
-   "source": "Tim Tebow",
-   "person": "Tim Tebow",
-   "category": "leaders",
-   "must_see_source": false,
-   "lookback": 90,
-   "html": "<p><iframe src=\"https://www.youtube.com/embed/RT_LuE_YH9Y\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/RT_LuE_YH9Y\"><img src=\"https://i3.ytimg.com/vi/RT_LuE_YH9Y/hqdefault.jpg\" alt=\"\"></a></p><p>⚠️ This video contains real Financially Motivated Sextortion (FMS) threats that predators use to control a child&#x27;s next move. This may be difficult to watch, but it shows the danger many boys face today. FMS is a scam where a predator poses as a peer online, builds trust in minutes, then blackmails…</p>",
-   "posted": "2026-12-02T11:16:00-06:00"
-  },
-  {
-   "id": "vine-2026-12-02",
-   "kind": "devotional",
-   "category": "devotional",
-   "person": "The True Vine",
-   "source": "The True Vine",
-   "title": "🌿 The True Vine · Day 2: The Husbandman",
-   "link": "https://media.sabda.org/alkitab-12/ccel/m/murray/true_vin/vine05.htm",
-   "image": "https://sdarroh.github.io/good-feed/cards/vine-02.png",
-   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/vine-02.png\" alt=\"\"></p>\n<p><em>And My Father is the Husbandman</em>--John 15:1 <br> <br> A vine must have a husbandman to plant and watch over it, to receive and rejoice in its fruit. Jesus says: \"My Father is the husbandman.\" He was \"the vine of God's planting.\" All He was and did, He owed to the Father; in all He only sought the Father's will and glory. He had become man to show us what a creature ought to be to its Creator. He took our place, and the spirit of His life before the Father was ever what He seeks to make ours: \"Of him, and through him, and to him are all things.\" He became the true Vine, that we might be true branches. Both in regard to Christ and ourselves the words teach us the two lessons of absolute dependence and perfect confidence.<br> <em>My Father is the Husbandman.</em>--Christ ever lived in the spirit of what He once said: \"The Son can do nothing of himself.\" As dependent as a vine is on a husbandman for the place where it is to grow, for its fencing in and watering and pruning. Christ felt Himself entirely dependent on the Father every day for the wisdom and the strength to do the Father's will. As He said in the previous chapter (14:10): \"The words that I say unto you, I speak not from Myself; but the Father abiding in Me doeth his works.\" This absolute dependence had as its blessed counterpart the most blessed confidence that He had nothing to fear: the Father could not disappoint Him. With such a Husbandman as His Father, He could enter death and the grave. He could trust God to raise Him up. All that Christ is and has, He has, not in Himself, but from the Father.<br> <em>My Father is the Husbandman.</em>--That is as blessedly true for us as for Christ. Christ is about to teach His disciples about their being branches. Before He ever uses the word, or speaks at all of abiding in Him or bearing fruit, He turns their eyes heavenward to the Father watching over them, and working all in them. At the very root of all Christian life lies the thought that God is to do all, that our work is to give and leave ourselves in His hands, in the confession of utter helplessness and dependence, in the assured confidence that He gives all we need. The great lack of the Christian life is that, even where we trust Christ, we leave God out of the count. Christ came to bring us to God. Christ lived the life of a man exactly as we have to live it. Christ the Vine points to God the Husbandman. As He trusted God, let us trust God, that everything we ought to be and have, as those who belong to the Vine, will be given us from above.<br> Isaiah said: \"A vineyard of red wine; I the Lord do keep it, I will water it every moment; lest any hurt it, I will keep it night and day.\" Ere we begin to think of fruit or branches, let us have our heart filled with the faith: as glorious as the Vine, is the Husbandman. As high and holy as is our calling, so mighty and loving is the God who will work it all. As surely as the Husbandman made the Vine what it was to be, will He make each branch what it is to be. Our Father is our Husbandman, the Surety for our growth and fruit.<br> Blessed Father, we are Thy husbandry. Oh, that Thou mayest have honor of the work of Thy hands! O my Father, I desire to open my heart to the joy of this wondrous truth: My Father is the Husbandman. Teach me to know and trust Thee, and to see that the same deep interest with which Thou caredst for and delightedst in the Vine, extends to every branch, to me too.</p>\n<p><small>Andrew Murray, <em>The True Vine</em> (1898), day 2 of 31. Public domain. <a href=\"https://media.sabda.org/alkitab-12/ccel/m/murray/true_vin/vine05.htm\">Source</a></small></p>",
-   "posted": "2026-12-02T08:36:00-06:00"
   }
  ],
  "vine_last": "2026-12-08",
