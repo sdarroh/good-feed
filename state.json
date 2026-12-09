@@ -159,7 +159,6 @@
   }
  },
  "batches_done": [
-  "2026-12-03@18",
   "2026-12-03@21",
   "2026-12-04@6",
   "2026-12-04@9",
@@ -188,16 +187,17 @@
   "2026-12-08@6",
   "2026-12-08@9",
   "2026-12-08@12",
-  "2026-12-08@15"
+  "2026-12-08@15",
+  "2026-12-08@18"
  ],
  "pool": {
-  "64504b19bfd1c9c3": {
-   "id": "64504b19bfd1c9c3",
-   "title": "To Honor Native Americans, California Assembly To Open Each Session With Game Of Craps",
-   "link": "https://babylonbee.com/news/to-honor-native-americans-california-assembly-to-open-each-session-with-game-of-craps/",
-   "published": "Tue, 08 Dec 2026 15:34:38 -0500",
-   "summary": "<img src=\"https://media.babylonbee.com/articles/6b18692ac41ce6b18692ac41cf.jpg\" width=\"400\" style=\"width: 100%; max-width: 400px;\"><p>SACRAMENTO, CA — Beginning January 4, the California State Assembly will officially open all legislative sessions by honoring Native Americans with a game of craps.</p>",
-   "image": "https://media.babylonbee.com/articles/6b18692ac41ce6b18692ac41cf.jpg",
+  "67f809f66aad4260": {
+   "id": "67f809f66aad4260",
+   "title": "Man Angry He Won't Have His Favorite Baseball Team To Get Angry At Next Year",
+   "link": "https://babylonbee.com/news/man-angry-he-wont-have-his-favorite-baseball-team-to-get-angry-at-next-year/",
+   "published": "Tue, 08 Dec 2026 16:32:05 -0500",
+   "summary": "<img src=\"https://media.babylonbee.com/articles/6b18768a86e986b18768a86e99.jpg\" width=\"400\" style=\"width: 100%; max-width: 400px;\"><p>NAPERVILLE, IL — With the start date of next year's Major League Baseball season officially in question, local man Lee Partridge was reportedly angry to learn that he won't have his favorite baseball team to get angry at next year.</p>",
+   "image": "https://media.babylonbee.com/articles/6b18768a86e986b18768a86e99.jpg",
    "audio": "",
    "audio_type": "",
    "duration": "",
@@ -207,25 +207,7 @@
    "category": "entertainment",
    "must_see_source": false,
    "lookback": 14,
-   "seen": "2026-12-08T15:11:00-06:00"
-  },
-  "5dbf1442df9c09a0": {
-   "id": "5dbf1442df9c09a0",
-   "title": "Top 11 Christmas Gifts For Dads In 2026",
-   "link": "https://babylonbee.com/news/top-11-christmas-gifts-for-dads-in-2026/",
-   "published": "Tue, 08 Dec 2026 14:47:52 -0500",
-   "summary": "<img src=\"https://media.babylonbee.com/articles/6b185dca60e986b185dca60e99.jpg\" width=\"400\" style=\"width: 100%; max-width: 400px;\"><p>Everyone always complains that Dad is the hardest person to shop for at Christmas time, but not this year!</p>",
-   "image": "https://media.babylonbee.com/articles/6b185dca60e986b185dca60e99.jpg",
-   "audio": "",
-   "audio_type": "",
-   "duration": "",
-   "kind": "story",
-   "source": "The Babylon Bee",
-   "person": "The Babylon Bee",
-   "category": "entertainment",
-   "must_see_source": false,
-   "lookback": 14,
-   "seen": "2026-12-08T15:11:00-06:00"
+   "seen": "2026-12-08T19:43:00-06:00"
   }
  },
  "released_ids": {
@@ -766,10 +748,44 @@
   "5344ccd1a060923e": "2026-12-08",
   "eede384fac0471ce": "2026-12-08",
   "13cadcbea3646964": "2026-12-08",
-  "682c3550b2460a2a": "2026-12-08"
+  "682c3550b2460a2a": "2026-12-08",
+  "5dbf1442df9c09a0": "2026-12-08",
+  "64504b19bfd1c9c3": "2026-12-08"
  },
  "warned": {},
  "feed": [
+  {
+   "id": "5dbf1442df9c09a0",
+   "title": "🎬 The Babylon Bee · Top 11 Christmas Gifts For Dads In 2026",
+   "link": "https://babylonbee.com/news/top-11-christmas-gifts-for-dads-in-2026/",
+   "image": "https://media.babylonbee.com/articles/6b185dca60e986b185dca60e99.jpg",
+   "audio": "",
+   "audio_type": "",
+   "kind": "story",
+   "source": "The Babylon Bee",
+   "person": "The Babylon Bee",
+   "category": "entertainment",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b185dca60e986b185dca60e99.jpg\" alt=\"\"></p><p>Everyone always complains that Dad is the hardest person to shop for at Christmas time, but not this year!</p><p><a href=\"https://babylonbee.com/news/top-11-christmas-gifts-for-dads-in-2026/\">Read the full story →</a></p>",
+   "posted": "2026-12-08T19:43:00-06:00"
+  },
+  {
+   "id": "64504b19bfd1c9c3",
+   "title": "🎬 The Babylon Bee · To Honor Native Americans, California Assembly To Open Each Session With Game Of Craps",
+   "link": "https://babylonbee.com/news/to-honor-native-americans-california-assembly-to-open-each-session-with-game-of-craps/",
+   "image": "https://media.babylonbee.com/articles/6b18692ac41ce6b18692ac41cf.jpg",
+   "audio": "",
+   "audio_type": "",
+   "kind": "story",
+   "source": "The Babylon Bee",
+   "person": "The Babylon Bee",
+   "category": "entertainment",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b18692ac41ce6b18692ac41cf.jpg\" alt=\"\"></p><p>SACRAMENTO, CA — Beginning January 4, the California State Assembly will officially open all legislative sessions by honoring Native Americans with a game of craps.</p><p><a href=\"https://babylonbee.com/news/to-honor-native-americans-california-assembly-to-open-each-session-with-game-of-craps/\">Read the full story →</a></p>",
+   "posted": "2026-12-08T19:42:00-06:00"
+  },
   {
    "id": "13cadcbea3646964",
    "title": "🎬 The Babylon Bee · Netflix Warns Show Contains Scenes Of Traditional Family Values",
@@ -2972,38 +2988,10 @@
    "image": "https://sdarroh.github.io/good-feed/cards/vine-02.png",
    "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/vine-02.png\" alt=\"\"></p>\n<p><em>And My Father is the Husbandman</em>--John 15:1 <br> <br> A vine must have a husbandman to plant and watch over it, to receive and rejoice in its fruit. Jesus says: \"My Father is the husbandman.\" He was \"the vine of God's planting.\" All He was and did, He owed to the Father; in all He only sought the Father's will and glory. He had become man to show us what a creature ought to be to its Creator. He took our place, and the spirit of His life before the Father was ever what He seeks to make ours: \"Of him, and through him, and to him are all things.\" He became the true Vine, that we might be true branches. Both in regard to Christ and ourselves the words teach us the two lessons of absolute dependence and perfect confidence.<br> <em>My Father is the Husbandman.</em>--Christ ever lived in the spirit of what He once said: \"The Son can do nothing of himself.\" As dependent as a vine is on a husbandman for the place where it is to grow, for its fencing in and watering and pruning. Christ felt Himself entirely dependent on the Father every day for the wisdom and the strength to do the Father's will. As He said in the previous chapter (14:10): \"The words that I say unto you, I speak not from Myself; but the Father abiding in Me doeth his works.\" This absolute dependence had as its blessed counterpart the most blessed confidence that He had nothing to fear: the Father could not disappoint Him. With such a Husbandman as His Father, He could enter death and the grave. He could trust God to raise Him up. All that Christ is and has, He has, not in Himself, but from the Father.<br> <em>My Father is the Husbandman.</em>--That is as blessedly true for us as for Christ. Christ is about to teach His disciples about their being branches. Before He ever uses the word, or speaks at all of abiding in Him or bearing fruit, He turns their eyes heavenward to the Father watching over them, and working all in them. At the very root of all Christian life lies the thought that God is to do all, that our work is to give and leave ourselves in His hands, in the confession of utter helplessness and dependence, in the assured confidence that He gives all we need. The great lack of the Christian life is that, even where we trust Christ, we leave God out of the count. Christ came to bring us to God. Christ lived the life of a man exactly as we have to live it. Christ the Vine points to God the Husbandman. As He trusted God, let us trust God, that everything we ought to be and have, as those who belong to the Vine, will be given us from above.<br> Isaiah said: \"A vineyard of red wine; I the Lord do keep it, I will water it every moment; lest any hurt it, I will keep it night and day.\" Ere we begin to think of fruit or branches, let us have our heart filled with the faith: as glorious as the Vine, is the Husbandman. As high and holy as is our calling, so mighty and loving is the God who will work it all. As surely as the Husbandman made the Vine what it was to be, will He make each branch what it is to be. Our Father is our Husbandman, the Surety for our growth and fruit.<br> Blessed Father, we are Thy husbandry. Oh, that Thou mayest have honor of the work of Thy hands! O my Father, I desire to open my heart to the joy of this wondrous truth: My Father is the Husbandman. Teach me to know and trust Thee, and to see that the same deep interest with which Thou caredst for and delightedst in the Vine, extends to every branch, to me too.</p>\n<p><small>Andrew Murray, <em>The True Vine</em> (1898), day 2 of 31. Public domain. <a href=\"https://media.sabda.org/alkitab-12/ccel/m/murray/true_vin/vine05.htm\">Source</a></small></p>",
    "posted": "2026-12-02T08:36:00-06:00"
-  },
-  {
-   "id": "votd-2026-12-02",
-   "kind": "devotional",
-   "category": "devotional",
-   "person": "Verse of the Day",
-   "source": "Verse of the Day",
-   "title": "☀️ Verse of the Day · Hebrews 1:1-2",
-   "link": "https://www.biblegateway.com/passage/?search=Hebrews%201%3A1-2&amp;version=NKJV",
-   "image": "https://sdarroh.github.io/good-feed/cards/votd.png",
-   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/votd.png\" alt=\"\"></p><blockquote><p>[God’s Supreme Revelation] God, who at various times and in various ways spoke in time past to the fathers by the prophets, has in these last days spoken to us by His Son, whom He has appointed heir of all things, through whom also He made the worlds;</p></blockquote><p><em>— Hebrews 1:1-2 (NKJV)</em></p><p><small>Verse of the Day from <a href=\"https://www.biblegateway.com\">BibleGateway.com</a>.</small></p>",
-   "posted": "2026-12-02T08:35:00-06:00"
-  },
-  {
-   "id": "5a8c6d3858f00ce7",
-   "title": "☀️ Crosswalk · Best Friends for 80 Years, Two 109-Year-Old Women Share the Lessons That Kept Them Going",
-   "link": "https://www.crosswalk.com/headlines/topics/positive-stories/109-year-old-best-friends-share-secrets-to-long-life.html",
-   "image": "https://media.swncdn.com/via/images/cms-admin/2026/12/02/102076/102076-godupdate-article-images---2026-12-02t074938_source_file.png",
-   "audio": "",
-   "audio_type": "",
-   "kind": "story",
-   "source": "Crosswalk",
-   "person": "Crosswalk",
-   "category": "news",
-   "must_see_source": false,
-   "lookback": 14,
-   "html": "<p><img src=\"https://media.swncdn.com/via/images/cms-admin/2026/12/02/102076/102076-godupdate-article-images---2026-12-02t074938_source_file.png\" alt=\"\"></p><p>Velma Long and Dorothy Boggess first met while working for the War Department during World War II. Now both 109 years old, the women share the lessons they’ve learned through more than eight decades of friendship, including the importance of kindness, laughter, and having someone beside you through…</p><p><a href=\"https://www.crosswalk.com/headlines/topics/positive-stories/109-year-old-best-friends-share-secrets-to-long-life.html\">Read the full story →</a></p>",
-   "posted": "2026-12-02T08:34:00-06:00"
   }
  ],
  "vine_last": "2026-12-08",
- "last_memory_ref": "Deuteronomy 28:2–8",
+ "last_memory_ref": "2 Corinthians 9:6–15",
  "votd_last": "2026-12-08",
  "spurgeon_last": "2026-12-01"
 }
