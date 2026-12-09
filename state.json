@@ -159,7 +159,6 @@
   }
  },
  "batches_done": [
-  "2026-12-04@9",
   "2026-12-04@12",
   "2026-12-04@15",
   "2026-12-04@18",
@@ -188,7 +187,8 @@
   "2026-12-08@15",
   "2026-12-08@18",
   "2026-12-08@21",
-  "2026-12-09@6"
+  "2026-12-09@6",
+  "2026-12-09@9"
  ],
  "pool": {},
  "released_ids": {
@@ -737,10 +737,40 @@
   "b1284d0d138ecb60": "2026-12-09",
   "260afcf63d5d5c9d": "2026-12-09",
   "6a24c48627d53dcd": "2026-12-09",
-  "4f53950744467f7b": "2026-12-09"
+  "4f53950744467f7b": "2026-12-09",
+  "1c09fcf967252def": "2026-12-09"
  },
  "warned": {},
  "feed": [
+  {
+   "id": "mem-202612091001-2ad79e8def53aabf",
+   "kind": "memory",
+   "category": "memory",
+   "person": "Memory",
+   "source": "Memory work",
+   "ref": "Psalm 91",
+   "title": "📖 Psalm 91",
+   "link": "https://sdarroh.github.io/good-feed/#mem-202612091001-2ad79e8def53aabf",
+   "image": "https://sdarroh.github.io/good-feed/cards/memory-verse.png",
+   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/memory-verse.png\" alt=\"\"></p><p>He who dwells in the secret place of the Most High<br>Shall abide under the shadow of the Almighty.<br>I will say of the LORD, “He is my refuge and my fortress;<br>My God, in Him I will trust.”</p><p>Surely He shall deliver you from the snare of the fowler<br>And from the perilous pestilence.<br>He shall cover you with His feathers,<br>And under His wings you shall take refuge;<br>His truth shall be your shield and buckler.<br>You shall not be afraid of the terror by night,<br>Nor of the arrow that flies by day,<br>Nor of the pestilence that walks in darkness,<br>Nor of the destruction that lays waste at noonday.<br>A thousand may fall at your side,<br>And ten thousand at your right hand;<br>But it shall not come near you.<br>Only with your eyes shall you look,<br>And see the reward of the wicked.</p><p>Because you have made the LORD, who is my refuge,<br>Even the Most High, your dwelling place,<br>No evil shall befall you,<br>Nor shall any plague come near your dwelling;<br>For He shall give His angels charge over you,<br>To keep you in all your ways.<br>In their hands they shall bear you up,<br>Lest you dash your foot against a stone.<br>You shall tread upon the lion and the cobra,<br>The young lion and the serpent you shall trample underfoot.</p><p>“Because he has set his love upon Me, therefore I will deliver him;<br>I will set him on high, because he has known My name.<br>He shall call upon Me, and I will answer him;<br>I will be with him in trouble;<br>I will deliver him and honor him.<br>With long life I will satisfy him,<br>And show him My salvation.”</p><p><em>— Psalm 91</em></p><p><small>Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved.</small></p>",
+   "posted": "2026-12-09T10:01:00-06:00"
+  },
+  {
+   "id": "1c09fcf967252def",
+   "title": "☀️ Crosswalk · Family Facing 3-Year-Old’s Medical Crisis Gets 6 Months of Mortgage Payments From Secret Santa",
+   "link": "https://www.crosswalk.com/headlines/topics/positive-stories/secret-santa-pays-family-mortgage-son-cancer-battle.html",
+   "image": "https://media.swncdn.com/via/images/cms-admin/2026/12/09/105897/105897-godupdate-article-images---2026-12-09t085620_source_file.png",
+   "audio": "",
+   "audio_type": "",
+   "kind": "story",
+   "source": "Crosswalk",
+   "person": "Crosswalk",
+   "category": "news",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://media.swncdn.com/via/images/cms-admin/2026/12/09/105897/105897-godupdate-article-images---2026-12-09t085620_source_file.png\" alt=\"\"></p><p>While navigating their 3-year-old son’s cancer diagnosis and frequent trips to the hospital, an Idaho family received an unexpected Christmas blessing. An anonymous Secret Santa surprised them with $2,000 in gas cards and more than $8,000 in mortgage payments, easing their financial burdens during…</p><p><a href=\"https://www.crosswalk.com/headlines/topics/positive-stories/secret-santa-pays-family-mortgage-son-cancer-battle.html\">Read the full story →</a></p>",
+   "posted": "2026-12-09T10:00:00-06:00"
+  },
   {
    "id": "vine-2026-12-09",
    "kind": "devotional",
@@ -2940,41 +2970,10 @@
    "lookback": 14,
    "html": "<p><img src=\"https://s.w.org/images/core/emoji/17.0.2/72x72/1f447.png\" alt=\"\"></p><p>Actor Chris Pratt is on a mission to positively impact young people — and create projects that heal divides. Pratt told CBN News that he took on his new role in “Way of the Warrior Kid,” which recently began streaming on Apple TV, to help “uplift mentorship” and inspire kids and young people to…</p><p><a href=\"https://www.faithwire.com/2026/12/02/chris-pratts-mission-to-meet-the-cultural-moment-hopes-for-his-biggest-legacy/\">Read the full story →</a></p>",
    "posted": "2026-12-02T17:02:00-06:00"
-  },
-  {
-   "id": "bc858ff73d3a630d",
-   "title": "🎬 The Babylon Bee · Trump Orders All Flags To Half-Staff After He Dies In 'GTA6'",
-   "link": "https://babylonbee.com/news/trump-orders-all-flags-to-half-staff-after-he-dies-in-gta6/",
-   "image": "https://media.babylonbee.com/articles/6b1046859b70f6b1046859b710.jpg",
-   "audio": "",
-   "audio_type": "",
-   "kind": "story",
-   "source": "The Babylon Bee",
-   "person": "The Babylon Bee",
-   "category": "entertainment",
-   "must_see_source": false,
-   "lookback": 14,
-   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b1046859b70f6b1046859b710.jpg\" alt=\"\"></p><p>WASHINGTON, D.C. — President Trump ordered the nation&#x27;s flags lowered to half-staff for a week after he died in Grand Theft Auto VI when his character was hit by a car and beaten by cops at Vice Beach.</p><p><a href=\"https://babylonbee.com/news/trump-orders-all-flags-to-half-staff-after-he-dies-in-gta6/\">Read the full story →</a></p>",
-   "posted": "2026-12-02T14:20:00-06:00"
-  },
-  {
-   "id": "563e5175b163f9a7",
-   "title": "🎥 Andrew Wommack · How to Stay Full of God’s Joy, Peace, and Victory #shorts",
-   "link": "https://www.youtube.com/shorts/llYtSw83MhQ",
-   "image": "https://i1.ytimg.com/vi/llYtSw83MhQ/hqdefault.jpg",
-   "video_id": "llYtSw83MhQ",
-   "kind": "video",
-   "source": "Andrew Wommack",
-   "person": "Andrew Wommack",
-   "category": "leaders",
-   "must_see_source": false,
-   "lookback": 90,
-   "html": "<p><iframe src=\"https://www.youtube.com/embed/llYtSw83MhQ\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/llYtSw83MhQ\"><img src=\"https://i1.ytimg.com/vi/llYtSw83MhQ/hqdefault.jpg\" alt=\"\"></a></p><p>God wants believers to live full of His joy, peace, and victory. Discover what can diminish the experience of these gifts. Watch the full video here: 👉 https://l.awmi.net/Stay-Full-of-God26-07 #ChristianFaith #BibleTeaching #GodsJoy #SpiritualGrowth</p>",
-   "posted": "2026-12-02T14:19:00-06:00"
   }
  ],
  "vine_last": "2026-12-09",
- "last_memory_ref": "Isaiah 58:6–9a",
+ "last_memory_ref": "Psalm 91",
  "votd_last": "2026-12-09",
  "spurgeon_last": "2026-12-01"
 }
