@@ -159,7 +159,6 @@
   }
  },
  "batches_done": [
-  "2026-12-05@12",
   "2026-12-05@15",
   "2026-12-05@18",
   "2026-12-05@21",
@@ -188,7 +187,8 @@
   "2026-12-09@18",
   "2026-12-09@21",
   "2026-12-10@6",
-  "2026-12-10@9"
+  "2026-12-10@9",
+  "2026-12-10@12"
  ],
  "pool": {},
  "released_ids": {
@@ -762,10 +762,44 @@
   "921daf8d89d2072f": "2026-12-10",
   "406f43dbed78eaad": "2026-12-10",
   "2adb4d391c573fe2": "2026-12-10",
-  "21d3bc7d5c596f69": "2026-12-10"
+  "21d3bc7d5c596f69": "2026-12-10",
+  "741f2db66d47f55c": "2026-12-10",
+  "2d3ac0daf88c11d3": "2026-12-10"
  },
  "warned": {},
  "feed": [
+  {
+   "id": "741f2db66d47f55c",
+   "title": "☀️ Crosswalk · 20-Year-Old Paralyzed in Car Accident Crosses New York City Marathon Finish Line",
+   "link": "https://www.crosswalk.com/headlines/topics/positive-stories/paralyzed-car-accident-survivor-finishes-nyc-marathon.html",
+   "image": "https://media.swncdn.com/via/images/cms-admin/2026/12/10/106498/106498-screenshot-2026-12-10-at-9_source_file.png",
+   "audio": "",
+   "audio_type": "",
+   "kind": "story",
+   "source": "Crosswalk",
+   "person": "Crosswalk",
+   "category": "news",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://media.swncdn.com/via/images/cms-admin/2026/12/10/106498/106498-screenshot-2026-12-10-at-9_source_file.png\" alt=\"\"></p><p>After a devastating car accident left 20-year-old Eugenia Paris paralyzed from the waist down, she refused to give up her passion for marathons. Through determination, rehabilitation, and a renewed appreciation for life, the University of Miami student returned to racing and crossed the New York…</p><p><a href=\"https://www.crosswalk.com/headlines/topics/positive-stories/paralyzed-car-accident-survivor-finishes-nyc-marathon.html\">Read the full story →</a></p>",
+   "posted": "2026-12-10T12:44:00-06:00"
+  },
+  {
+   "id": "2d3ac0daf88c11d3",
+   "title": "🎬 The Babylon Bee · New York Stock Exchange Observes Moment Of Silence In Honor Of Nancy Pelosi’s Retirement",
+   "link": "https://babylonbee.com/news/new-york-stock-exchange-observes-moment-of-silence-in-honor-of-nancy-pelosis-retirement/",
+   "image": "https://media.babylonbee.com/articles/6b1ae95ae8aa06b1ae95ae8aa1.jpg",
+   "audio": "",
+   "audio_type": "",
+   "kind": "story",
+   "source": "The Babylon Bee",
+   "person": "The Babylon Bee",
+   "category": "entertainment",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b1ae95ae8aa06b1ae95ae8aa1.jpg\" alt=\"\"></p><p>NEW YORK, NY — The New York Stock Exchange observed a moment of silence this morning to honor the retirement of one of the best stock traders in history, Congresswoman Nancy Pelosi.</p><p><a href=\"https://babylonbee.com/news/new-york-stock-exchange-observes-moment-of-silence-in-honor-of-nancy-pelosis-retirement/\">Read the full story →</a></p>",
+   "posted": "2026-12-10T12:43:00-06:00"
+  },
   {
    "id": "921daf8d89d2072f",
    "title": "🎥 Vlad Savchuk · Lord I give you my heart ✝️ Full worship session coming out tonight!",
@@ -2961,38 +2995,6 @@
    "image": "https://sdarroh.github.io/good-feed/cards/memory-recite.png",
    "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/memory-recite.png\" alt=\"\"></p><h2>Isaiah 55:8–11</h2><p>Say it from memory, then scroll down to check.</p><p> </p><p> </p><p> </p><p> </p><p> </p><p> </p><hr><p><strong>↓ Check yourself</strong></p><p>“For My thoughts are not your thoughts,<br>Nor are your ways My ways,” says the LORD.<br>“For as the heavens are higher than the earth,<br>So are My ways higher than your ways,<br>And My thoughts than your thoughts.</p><p>“For as the rain comes down, and the snow from heaven,<br>And do not return there,<br>But water the earth,<br>And make it bring forth and bud,<br>That it may give seed to the sower<br>And bread to the eater,<br>So shall My word be that goes forth from My mouth;<br>It shall not return to Me void,<br>But it shall accomplish what I please,<br>And it shall prosper in the thing for which I sent it.</p><p><em>— Isaiah 55:8–11</em></p><p><small>Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved.</small></p>",
    "posted": "2026-12-03T19:26:00-06:00"
-  },
-  {
-   "id": "57532ebe9efe36ae",
-   "title": "🎬 The Babylon Bee · Dad Gets Choked Up Watching Teenage Son Honk At Idiot Driver For The First Time",
-   "link": "https://babylonbee.com/news/dad-gets-choked-up-watching-teenage-son-honk-at-idiot-driver-for-the-first-time/",
-   "image": "https://media.babylonbee.com/articles/6b11d7f1b43ee6b11d7f1b43ef.jpg",
-   "audio": "",
-   "audio_type": "",
-   "kind": "story",
-   "source": "The Babylon Bee",
-   "person": "The Babylon Bee",
-   "category": "entertainment",
-   "must_see_source": false,
-   "lookback": 14,
-   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b11d7f1b43ee6b11d7f1b43ef.jpg\" alt=\"\"></p><p>REDDING, CA — A local father was nearly overwhelmed with emotion on Thursday, getting choked up while watching his teenage son honk at an idiot driver for the very first time.</p><p><a href=\"https://babylonbee.com/news/dad-gets-choked-up-watching-teenage-son-honk-at-idiot-driver-for-the-first-time/\">Read the full story →</a></p>",
-   "posted": "2026-12-03T16:58:00-06:00"
-  },
-  {
-   "id": "69c72cd739cf2e00",
-   "title": "🌍 Mission Network News · Sudan peace talks falter, but Gospel access expands",
-   "link": "https://www.mnnonline.org/news/sudan-peace-talks-falter-but-gospel-access-expands/",
-   "image": "https://www.mnnonline.org/wp-content/uploads/2021/03/WMP_quote-about-Scripture-booklets-300x300.jpg",
-   "audio": "",
-   "audio_type": "",
-   "kind": "story",
-   "source": "Mission Network News",
-   "person": "Mission Network News",
-   "category": "missions",
-   "must_see_source": false,
-   "lookback": 14,
-   "html": "<p><img src=\"https://www.mnnonline.org/wp-content/uploads/2021/03/WMP_quote-about-Scripture-booklets-300x300.jpg\" alt=\"\"></p><p>Sudan (MNN) — The United Arab Emirates is withdrawing from peace talks aimed at ending Sudan’s war. The UAE says mediators led by the United States cannot agree on priorities. Formed last year by the U.S., Saudi Arabia, Egypt, and the UAE, the “Quad” sought a ceasefire between the Sudanese army and…</p><p><a href=\"https://www.mnnonline.org/news/sudan-peace-talks-falter-but-gospel-access-expands/\">Read the full story →</a></p>",
-   "posted": "2026-12-03T16:57:00-06:00"
   }
  ],
  "vine_last": "2026-12-10",
