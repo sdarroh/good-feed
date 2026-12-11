@@ -14,13 +14,13 @@
     "business": 7,
     "politics": 7,
     "entertainment": 7,
-    "memory": 5,
+    "memory": 1,
     "devotional": 2
   },
   "default_category_cap": 7,
   "podcast_cap": 3,
 
-  "memory_cards_per_day": 5,
+  "memory_cards_per_day": 1,
   "memory_styles": {"verse": 1, "blanks": 1, "recite": 1},
   "scripture_notice": "Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved.",
 

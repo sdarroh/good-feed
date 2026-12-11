@@ -1167,7 +1167,7 @@ def main():
     # spread the day's memory cards evenly: by this batch, about k/n of them should be out
     hours = sorted(cfg["batch_hours"])
     k = len([h for h in hours if h <= now.hour]) or 1
-    due_by_now = round(cfg["memory_cards_per_day"] * k / len(hours))
+    due_by_now = math.ceil(cfg["memory_cards_per_day"] * k / len(hours))  # front-loaded: 1/day lands in the 6 AM batch
     out_today = sum(1 for e in state.get("feed", []) if e.get("kind") == "memory" and e["posted"][:10] == today)
     n_mem = max(0, min(2, due_by_now - out_today))
     for _ in range(n_mem if passages else 0):
