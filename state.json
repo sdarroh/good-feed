@@ -159,7 +159,6 @@
   }
  },
  "batches_done": [
-  "2026-12-08@12",
   "2026-12-08@15",
   "2026-12-08@18",
   "2026-12-08@21",
@@ -188,7 +187,8 @@
   "2026-12-12@18",
   "2026-12-12@21",
   "2026-12-13@6",
-  "2026-12-13@9"
+  "2026-12-13@9",
+  "2026-12-13@12"
  ],
  "pool": {},
  "released_ids": {
@@ -805,10 +805,43 @@
   "e7cf053e1ed4b658": "2026-12-12",
   "76b533c0826e8bae": "2026-12-12",
   "115bd96b935569a5": "2026-12-13",
-  "0f8282f7a9e51354": "2026-12-13"
+  "0f8282f7a9e51354": "2026-12-13",
+  "6b7b637dcb9cea6b": "2026-12-13",
+  "bc72d94126debcbb": "2026-12-13"
  },
  "warned": {},
  "feed": [
+  {
+   "id": "6b7b637dcb9cea6b",
+   "title": "🎬 The Babylon Bee · HE'S BACK: Saint Nicholas Drops By Lakewood Church To Punch Out Joel Osteen",
+   "link": "https://babylonbee.com/news/hes-back-saint-nicholas-drops-by-lakewood-church-to-punch-out-joel-osteen/",
+   "image": "https://media.babylonbee.com/articles/6b1c56556c1636b1c56556c164.jpg",
+   "audio": "",
+   "audio_type": "",
+   "kind": "story",
+   "source": "The Babylon Bee",
+   "person": "The Babylon Bee",
+   "category": "entertainment",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b1c56556c1636b1c56556c164.jpg\" alt=\"\"></p><p>HOUSTON, TX — In a surprise Christmas appearance, Saint Nicholas dropped by Lakewood Church Sunday to punch out yet another heretic.</p><p><a href=\"https://babylonbee.com/news/hes-back-saint-nicholas-drops-by-lakewood-church-to-punch-out-joel-osteen/\">Read the full story →</a></p>",
+   "posted": "2026-12-13T12:15:00-06:00"
+  },
+  {
+   "id": "bc72d94126debcbb",
+   "title": "🎥 Ashley & Carlie Terradez · ✈️ A little travel trivia from Chile! 🇨🇱😂",
+   "link": "https://www.youtube.com/shorts/2Wd2YbG3CEw",
+   "image": "https://i3.ytimg.com/vi/2Wd2YbG3CEw/hqdefault.jpg",
+   "video_id": "2Wd2YbG3CEw",
+   "kind": "video",
+   "source": "Ashley & Carlie Terradez",
+   "person": "Terradez",
+   "category": "leaders",
+   "must_see_source": false,
+   "lookback": 90,
+   "html": "<p><iframe src=\"https://www.youtube.com/embed/2Wd2YbG3CEw\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/2Wd2YbG3CEw\"><img src=\"https://i3.ytimg.com/vi/2Wd2YbG3CEw/hqdefault.jpg\" alt=\"\"></a></p><p>We&#x27;ve made it from Puerto Williams to Punta Arenas, where our plane is stopping to refuel. But here&#x27;s something interesting… the flight attendants actually come around and ask everyone to UNFASTEN their seatbelts while they&#x27;re refueling the plane! We&#x27;re guessing it&#x27;s a safety precaution in case…</p>",
+   "posted": "2026-12-13T12:14:00-06:00"
+  },
   {
    "id": "115bd96b935569a5",
    "title": "🎥 Tim Tebow · Will You Join The Fight Against This Evil?",
@@ -3025,39 +3058,6 @@
    "image": "https://sdarroh.github.io/good-feed/cards/memory-blanks.png",
    "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/memory-blanks.png\" alt=\"\"></p><p>Trust in the _____ with all your heart,<br>And _____ not on your own understanding;<br>In all your ways ___________ Him,<br>And He shall ______ your paths.</p><p><em>— Proverbs 3:5–6</em></p><p> </p><p> </p><p> </p><p> </p><p> </p><p> </p><hr><p><strong>↓ Check yourself</strong></p><p>Trust in the LORD with all your heart,<br>And lean not on your own understanding;<br>In all your ways acknowledge Him,<br>And He shall direct your paths.</p><p><em>— Proverbs 3:5–6</em></p><p><small>Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved.</small></p>",
    "posted": "2026-12-07T07:37:00-06:00"
-  },
-  {
-   "id": "698818cd6af36cca",
-   "title": "🎧 28 min · Andrew Wommack · The Battle for Truth: Episode 1",
-   "link": "https://www.spreaker.com/episode/the-battle-for-truth-episode-1--76404935",
-   "image": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/2ad1c6f640bd03d507b4b263340c324f.jpg",
-   "audio": "https://api.spreaker.com/download/episode/76404935/spreaker_9bf68118_c4f0_49a6_90ef_a1def8d2a2b7.mp3",
-   "audio_type": "audio/mpeg",
-   "kind": "listen",
-   "show": "The Gospel Truth",
-   "source": "Andrew Wommack",
-   "person": "Andrew Wommack",
-   "category": "leaders",
-   "must_see_source": false,
-   "lookback": 14,
-   "html": "<p><img src=\"https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/2ad1c6f640bd03d507b4b263340c324f.jpg\" alt=\"\"></p><p><em>The Gospel Truth · 28 min</em></p><p><strong>▶ 90-second preview</strong> (from 9:58)</p><p><audio controls preload=\"none\" src=\"https://sdarroh.github.io/good-feed/clips/20261207-5a8a3e7c5787f9d5.mp3\"></audio></p><p>A battle is raging all around you, and the stakes are higher than you may realize. Every day, you’re confronted with lies and deception designed to undermine your faith and steal your peace. In this teaching from The Battle for Truth, discover why God’s Word is the ultimate standard of truth, how the enemy uses deception to influence your thinking, and how embracing God’s promises can transform your life. The truth you know can set you free!</p><p><a href=\"https://api.spreaker.com/download/episode/76404935/spreaker_9bf68118_c4f0_49a6_90ef_a1def8d2a2b7.mp3\">▶ Play the full episode (28 min)</a></p>",
-   "posted": "2026-12-07T07:36:00-06:00"
-  },
-  {
-   "id": "cecf3838970eb446",
-   "title": "🎬 The Babylon Bee · Democrats Demand Americans Immediately Hand Over All Their AR-47s And AK-15s",
-   "link": "https://babylonbee.com/news/democrats-demand-americans-immediately-hand-over-all-their-ar-47s-and-ak-15s/",
-   "image": "https://media.babylonbee.com/articles/6b11a512909cd6b11a512909ce.jpg",
-   "audio": "",
-   "audio_type": "",
-   "kind": "story",
-   "source": "The Babylon Bee",
-   "person": "The Babylon Bee",
-   "category": "entertainment",
-   "must_see_source": false,
-   "lookback": 14,
-   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b11a512909cd6b11a512909ce.jpg\" alt=\"\"></p><p>U.S. — Vowing to enact stiff new gun control legislation, Democratic leaders demanded that Republicans go ahead and start handing over all their AR-47s and AK-15s.</p><p><a href=\"https://babylonbee.com/news/democrats-demand-americans-immediately-hand-over-all-their-ar-47s-and-ak-15s/\">Read the full story →</a></p>",
-   "posted": "2026-12-06T21:21:00-06:00"
   }
  ],
  "vine_last": "2026-12-13",
