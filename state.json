@@ -159,7 +159,6 @@
   }
  },
  "batches_done": [
-  "2026-12-08@15",
   "2026-12-08@18",
   "2026-12-08@21",
   "2026-12-09@6",
@@ -188,7 +187,8 @@
   "2026-12-12@21",
   "2026-12-13@6",
   "2026-12-13@9",
-  "2026-12-13@12"
+  "2026-12-13@12",
+  "2026-12-13@15"
  ],
  "pool": {},
  "released_ids": {
@@ -807,10 +807,26 @@
   "115bd96b935569a5": "2026-12-13",
   "0f8282f7a9e51354": "2026-12-13",
   "6b7b637dcb9cea6b": "2026-12-13",
-  "bc72d94126debcbb": "2026-12-13"
+  "bc72d94126debcbb": "2026-12-13",
+  "4d200fb541f6e35e": "2026-12-13"
  },
  "warned": {},
  "feed": [
+  {
+   "id": "4d200fb541f6e35e",
+   "title": "🎥 Ashley & Carlie Terradez · Ashley and Carlie personally invite YOU to join them in the Holy Land in 2027! 🇮🇱",
+   "link": "https://www.youtube.com/shorts/j_Zrm9YTHwE",
+   "image": "https://i3.ytimg.com/vi/j_Zrm9YTHwE/hqdefault.jpg",
+   "video_id": "j_Zrm9YTHwE",
+   "kind": "video",
+   "source": "Ashley & Carlie Terradez",
+   "person": "Terradez",
+   "category": "leaders",
+   "must_see_source": false,
+   "lookback": 90,
+   "html": "<p><iframe src=\"https://www.youtube.com/embed/j_Zrm9YTHwE\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/j_Zrm9YTHwE\"><img src=\"https://i3.ytimg.com/vi/j_Zrm9YTHwE/hqdefault.jpg\" alt=\"\"></a></p><p>Have you ever dreamed of walking where Jesus walked, sailing on the Sea of Galilee, exploring the Old City of Jerusalem, and standing in the very places where Jesus performed miracles? After experiencing the Holy Land for themselves, Ashley and Carlie couldn&#x27;t wait to go back—and this time, they…</p>",
+   "posted": "2026-12-13T15:21:00-06:00"
+  },
   {
    "id": "6b7b637dcb9cea6b",
    "title": "🎬 The Babylon Bee · HE'S BACK: Saint Nicholas Drops By Lakewood Church To Punch Out Joel Osteen",
@@ -3045,19 +3061,6 @@
    "lookback": 60,
    "html": "<p><img src=\"https://static.wixstatic.com/media/b5a899_6e6169e3b6034492a4d659c6ef23dc00~mv2.jpg/v1/fit/w_1000,h_1000,al_c,q_80/file.png\" alt=\"\"></p><p>Dave Eubank baptizing Diyar in the Tigris River. As the sun began to set in northeast Syria, we stepped into the swirling waters of the Tigris River. It ran dark and cold there between three borders - Turkey to the north, Kurdistan, Iraq to the east and south, and Syria to the west. Diyar, one of…</p><p><a href=\"https://www.freeburmarangers.org/post/a-baptism-between-three-borders-update-by-dave-eubank-from-syria\">Read the full story →</a></p>",
    "posted": "2026-12-07T07:38:00-06:00"
-  },
-  {
-   "id": "mem-202612070744-5256454607718e03",
-   "kind": "memory",
-   "category": "memory",
-   "person": "Memory",
-   "source": "Memory work",
-   "ref": "Proverbs 3:5–6",
-   "title": "✏️ Fill in the blanks · Proverbs 3:5–6",
-   "link": "https://sdarroh.github.io/good-feed/#mem-202612070744-5256454607718e03",
-   "image": "https://sdarroh.github.io/good-feed/cards/memory-blanks.png",
-   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/memory-blanks.png\" alt=\"\"></p><p>Trust in the _____ with all your heart,<br>And _____ not on your own understanding;<br>In all your ways ___________ Him,<br>And He shall ______ your paths.</p><p><em>— Proverbs 3:5–6</em></p><p> </p><p> </p><p> </p><p> </p><p> </p><p> </p><hr><p><strong>↓ Check yourself</strong></p><p>Trust in the LORD with all your heart,<br>And lean not on your own understanding;<br>In all your ways acknowledge Him,<br>And He shall direct your paths.</p><p><em>— Proverbs 3:5–6</em></p><p><small>Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved.</small></p>",
-   "posted": "2026-12-07T07:37:00-06:00"
   }
  ],
  "vine_last": "2026-12-13",
