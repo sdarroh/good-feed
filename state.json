@@ -159,7 +159,6 @@
   }
  },
  "batches_done": [
-  "2026-12-07@21",
   "2026-12-08@6",
   "2026-12-08@9",
   "2026-12-08@12",
@@ -188,7 +187,8 @@
   "2026-12-12@9",
   "2026-12-12@12",
   "2026-12-12@15",
-  "2026-12-12@18"
+  "2026-12-12@18",
+  "2026-12-12@21"
  ],
  "pool": {},
  "released_ids": {
@@ -802,10 +802,26 @@
   "2c5845f6248731f2": "2026-12-12",
   "3e36474f960a61be": "2026-12-12",
   "1d68f5da881a5432": "2026-12-12",
-  "e7cf053e1ed4b658": "2026-12-12"
+  "e7cf053e1ed4b658": "2026-12-12",
+  "76b533c0826e8bae": "2026-12-12"
  },
  "warned": {},
  "feed": [
+  {
+   "id": "76b533c0826e8bae",
+   "title": "🎥 Ashley & Carlie Terradez · Back on dry land! 🇦🇶🚢",
+   "link": "https://www.youtube.com/shorts/1_qp-yIeRZo",
+   "image": "https://i2.ytimg.com/vi/1_qp-yIeRZo/hqdefault.jpg",
+   "video_id": "1_qp-yIeRZo",
+   "kind": "video",
+   "source": "Ashley & Carlie Terradez",
+   "person": "Terradez",
+   "category": "leaders",
+   "must_see_source": false,
+   "lookback": 90,
+   "html": "<p><iframe src=\"https://www.youtube.com/embed/1_qp-yIeRZo\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/1_qp-yIeRZo\"><img src=\"https://i2.ytimg.com/vi/1_qp-yIeRZo/hqdefault.jpg\" alt=\"\"></a></p><p>After an incredible adventure in Antarctica and braving the waves of the Drake Passage, we have made it back to Puerto Williams, Chile! It&#x27;s a little warmer, the ground has finally stopped moving, and it&#x27;s still daylight at 9:30 at night! From breathtaking landscapes and incredible wildlife to some…</p>",
+   "posted": "2026-12-12T22:00:00-06:00"
+  },
   {
    "id": "2c5845f6248731f2",
    "title": "🎥 Tim Tebow · Woods Family Testimony",
@@ -3043,19 +3059,6 @@
    "lookback": 14,
    "html": "<p><img src=\"https://media.babylonbee.com/articles/6b105e84977866b105e8497787.jpg\" alt=\"\"></p><p>DENVER — Though many across the Major League Baseball landscape and sports fandom were disappointed by the prospect of a delayed start to the 2027 season, an excited Colorado Rockies franchise was set to have its best season since 2007 due to the lockout.</p><p><a href=\"https://babylonbee.com/news/colorado-rockies-set-to-have-best-season-since-2007-due-to-lockout/\">Read the full story →</a></p>",
    "posted": "2026-12-06T09:03:00-06:00"
-  },
-  {
-   "id": "mem-202612060904-893159bdd995899c",
-   "kind": "memory",
-   "category": "memory",
-   "person": "Memory",
-   "source": "Memory work",
-   "ref": "Psalm 103:1–6",
-   "title": "📖 Psalm 103:1–6",
-   "link": "https://sdarroh.github.io/good-feed/#mem-202612060904-893159bdd995899c",
-   "image": "https://sdarroh.github.io/good-feed/cards/memory-verse.png",
-   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/memory-verse.png\" alt=\"\"></p><p>Bless the LORD, O my soul;<br>And all that is within me, bless His holy name!<br>Bless the LORD, O my soul,<br>And forget not all His benefits:<br>Who forgives all your iniquities,<br>Who heals all your diseases,<br>Who redeems your life from destruction,<br>Who crowns you with lovingkindness and tender mercies,<br>Who satisfies your mouth with good things,<br>So that your youth is renewed like the eagle’s.<br>The LORD executes righteousness<br>And justice for all who are oppressed.</p><p><em>— Psalm 103:1–6</em></p><p><small>Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved.</small></p>",
-   "posted": "2026-12-06T09:02:00-06:00"
   }
  ],
  "vine_last": "2026-12-12",
