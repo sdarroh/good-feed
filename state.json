@@ -159,7 +159,6 @@
   }
  },
  "batches_done": [
-  "2026-12-08@6",
   "2026-12-08@9",
   "2026-12-08@12",
   "2026-12-08@15",
@@ -188,7 +187,8 @@
   "2026-12-12@12",
   "2026-12-12@15",
   "2026-12-12@18",
-  "2026-12-12@21"
+  "2026-12-12@21",
+  "2026-12-13@6"
  ],
  "pool": {},
  "released_ids": {
@@ -807,6 +807,30 @@
  },
  "warned": {},
  "feed": [
+  {
+   "id": "vine-2026-12-13",
+   "kind": "devotional",
+   "category": "devotional",
+   "person": "The True Vine",
+   "source": "The True Vine",
+   "title": "🌿 The True Vine · Day 13: You Can Do Nothing",
+   "link": "https://media.sabda.org/alkitab-12/ccel/m/murray/true_vin/vine16.htm",
+   "image": "https://sdarroh.github.io/good-feed/cards/vine-13.png",
+   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/vine-13.png\" alt=\"\"></p>\n<p><em>Apart From Me Ye Can Do Nothing</em>--John 15:5 <br> <br> In everything the life of the branch is to be the exact counterpart of that of the Vine. Of Himself Jesus had said: \"The Son can do nothing of himself.\" As the outcome of that entire dependence, He could add: \"All that the Father doeth, doeth the Son also likewise.\" As Son He did not receive His life from the Father once for all, but moment by moment. His life was a continual waiting on the Father for all He was to do. And so Christ says of His disciples: \"Ye can do nothing apart from me.\" He means it literally. To everyone who wants to live the true disciple life, to bring forth fruit and glorify God, the message comes: You can do nothing. What had been said: \"He that abideth in me, and I in him, the same beareth much fruit,\" is here enforced by the simplest and strongest of arguments: \"Abiding in Me is indispensable, for, you know it, of yourselves you can do nothing to maintain or act out the heavenly life.\"<br> A deep conviction of the truth of this word lies at the very root of a strong spiritual life. As little as I created myself, as little as I could raise a man from the dead, can I give myself the divine life. As little as I can give it myself, can I maintain or increase it: every motion is the work of God through Christ and His Spirit. It is as a man believes this, that he will take up that position of entire and continual dependence which is the very essence of the life of faith. With the spiritual eye he sees Christ every moment supplying grace for every breathing and every deepening of the spiritual life. His whole heart says Amen to the word: You can do nothing. And just because he does so, he can also say: \"I can do all things in Christ who strengtheneth me.\" The sense of helplessness, and the abiding to which it compels, leads to true fruitfulness and diligence in good works.<br> <em>Apart from me ye can do nothing.</em>--What a plea and what a call every moment to abide in Christ! We have only to go back to the vine to see how true it is. Look again at that little branch, utterly helpless and fruitless except as it receives sap from the vine, and learn that the full conviction of not being able to do anything apart from Christ is just what you need to teach you to abide in your heavenly Vine. It is this that is the great meaning of the pruning Christ spoke of--all that is self must be brought low, that our confidence may be in Christ alone. \"Abide in me\"--much fruit! \"Apart from me\"--nothing! Ought there to be any doubt as to what we shall choose?<br> The one lesson of the parable is--as surely, as naturally as the branch abides in the vine, <em>You can abide in Christ.</em> For this He is the true Vine; for this God is the Husbandman; for this you are a branch. Shall we not cry to God to deliver us forever from the \"apart from me,\" and to make the \"abide in me\" an unceasing reality? Let your heart go out to what Christ is, and can do, to His divine power and His tender love to each of His branches, and you will say evermore confidently: \"Lord! I am abiding; I will bear much fruit. My impotence is my strength. So be it. Apart from Thee, nothing. In Thee, much fruit.\"<br> <em>Apart from Me--you nothing.</em> Lord, I gladly accept the arrangement: I nothing--Thou all. My nothingness is my highest blessing, because Thou art the Vine, that givest and workest all. So be it, Lord! I, nothing, ever waiting on Thy fullness. Lord, reveal to me the glory of this blessed life.</p>\n<p><small>Andrew Murray, <em>The True Vine</em> (1898), day 13 of 31. Public domain. <a href=\"https://media.sabda.org/alkitab-12/ccel/m/murray/true_vin/vine16.htm\">Source</a></small></p>",
+   "posted": "2026-12-13T06:20:00-06:00"
+  },
+  {
+   "id": "votd-2026-12-13",
+   "kind": "devotional",
+   "category": "devotional",
+   "person": "Verse of the Day",
+   "source": "Verse of the Day",
+   "title": "☀️ Verse of the Day · Matthew 2:4-6",
+   "link": "https://www.biblegateway.com/passage/?search=Matthew%202%3A4-6&amp;version=NKJV",
+   "image": "https://sdarroh.github.io/good-feed/cards/votd.png",
+   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/votd.png\" alt=\"\"></p><blockquote><p>And when he had gathered all the chief priests and scribes of the people together, he inquired of them where the Christ was to be born. So they said to him, “In Bethlehem of Judea, for thus it is written by the prophet: ‘But you, Bethlehem, in the land of Judah, Are not the least among the rulers of Judah; For out of you shall come a Ruler Who will shepherd My people Israel.’</p></blockquote><p><em>— Matthew 2:4-6 (NKJV)</em></p><p><small>Verse of the Day from <a href=\"https://www.biblegateway.com\">BibleGateway.com</a>.</small></p>",
+   "posted": "2026-12-13T06:19:00-06:00"
+  },
   {
    "id": "76b533c0826e8bae",
    "title": "🎥 Ashley & Carlie Terradez · Back on dry land! 🇦🇶🚢",
@@ -3030,39 +3054,10 @@
    "lookback": 90,
    "html": "<p><iframe src=\"https://www.youtube.com/embed/tQ3gQtm_uNI\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/tQ3gQtm_uNI\"><img src=\"https://i1.ytimg.com/vi/tQ3gQtm_uNI/hqdefault.jpg\" alt=\"\"></a></p><p>This is a rescue map and a fight of good vs evil. Every red dot on this map is an IP address from a device downloading and sharing images of children being sexually abused. More than 330,000 of them in six months. Do you see the blue dots? Those are the ones under active investigation. The gap…</p>",
    "posted": "2026-12-06T12:00:00-06:00"
-  },
-  {
-   "id": "mem-202612060904-b37ec63c6058ad39",
-   "kind": "memory",
-   "category": "memory",
-   "person": "Memory",
-   "source": "Memory work",
-   "ref": "Psalm 1",
-   "title": "✏️ Fill in the blanks · Psalm 1",
-   "link": "https://sdarroh.github.io/good-feed/#mem-202612060904-b37ec63c6058ad39",
-   "image": "https://sdarroh.github.io/good-feed/cards/memory-blanks.png",
-   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/memory-blanks.png\" alt=\"\"></p><p>_______ is the _____<br>Who _____ not in the counsel of the _______,<br>Nor ______ in the path of sinners,<br>Nor sits in the _____ of the ________;<br>But his _______ is in the law of the _____,<br>And in His law he meditates _____ and night.<br>He shall be like a _____<br>Planted by the rivers of water,<br>That ______ _____ its fruit in its season,<br>Whose leaf also shall not ______;<br>And whatever he does shall _______.</p><p>The _______ are not so,<br>But are _____ the chaff which the _____ drives away.<br>Therefore the ungodly shall not _____ in the judgment,<br>Nor sinners in the congregation of the _________.<br>For the _____ knows the way of the _________,<br>But the _____ of the _______ shall ______.</p><p><em>— Psalm 1</em></p><p> </p><p> </p><p> </p><p> </p><p> </p><p> </p><hr><p><strong>↓ Check yourself</strong></p><p>Blessed is the man<br>Who walks not in the counsel of the ungodly,<br>Nor stands in the path of sinners,<br>Nor sits in the seat of the scornful;<br>But his delight is in the law of the LORD,<br>And in His law he meditates day and night.<br>He shall be like a tree<br>Planted by the rivers of water,<br>That brings forth its fruit in its season,<br>Whose leaf also shall not wither;<br>And whatever he does shall prosper.</p><p>The ungodly are not so,<br>But are like the chaff which the wind drives away.<br>Therefore the ungodly shall not stand in the judgment,<br>Nor sinners in the congregation of the righteous.<br>For the LORD knows the way of the righteous,<br>But the way of the ungodly shall perish.</p><p><em>— Psalm 1</em></p><p><small>Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved.</small></p>",
-   "posted": "2026-12-06T09:04:00-06:00"
-  },
-  {
-   "id": "bf9486780ce7feea",
-   "title": "🎬 The Babylon Bee · Colorado Rockies Set To Have Best Season Since 2007 Due To Lockout",
-   "link": "https://babylonbee.com/news/colorado-rockies-set-to-have-best-season-since-2007-due-to-lockout/",
-   "image": "https://media.babylonbee.com/articles/6b105e84977866b105e8497787.jpg",
-   "audio": "",
-   "audio_type": "",
-   "kind": "story",
-   "source": "The Babylon Bee",
-   "person": "The Babylon Bee",
-   "category": "entertainment",
-   "must_see_source": false,
-   "lookback": 14,
-   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b105e84977866b105e8497787.jpg\" alt=\"\"></p><p>DENVER — Though many across the Major League Baseball landscape and sports fandom were disappointed by the prospect of a delayed start to the 2027 season, an excited Colorado Rockies franchise was set to have its best season since 2007 due to the lockout.</p><p><a href=\"https://babylonbee.com/news/colorado-rockies-set-to-have-best-season-since-2007-due-to-lockout/\">Read the full story →</a></p>",
-   "posted": "2026-12-06T09:03:00-06:00"
   }
  ],
- "vine_last": "2026-12-12",
- "last_memory_ref": "Isaiah 54:9–10",
- "votd_last": "2026-12-12",
+ "vine_last": "2026-12-13",
+ "last_memory_ref": "Psalm 23",
+ "votd_last": "2026-12-13",
  "spurgeon_last": "2026-12-01"
 }
