@@ -23,27 +23,27 @@
   "web:https://www.klove.com/faith/news/god-stories": {
    "mode": "page",
    "url": "https://www.klove.com/faith/news/god-stories",
-   "at": "2026-12-07T19:48:52.620067+00:00"
+   "at": "2026-12-14T22:33:32.505272+00:00"
   },
   "web:https://www.godtube.com/blog/god-stories/": {
    "mode": "feed",
    "url": "https://www.godtube.com/blog/god-stories/rss.xml",
-   "at": "2026-12-07T19:48:53.743440+00:00"
+   "at": "2026-12-14T22:33:33.025119+00:00"
   },
   "web:https://www.crosswalk.com/headlines/topics/positive-stories/": {
    "mode": "feed",
    "url": "https://www.crosswalk.com/headlines/topics/positive-stories/rss.xml",
-   "at": "2026-12-07T19:48:54.364251+00:00"
+   "at": "2026-12-14T22:33:33.378307+00:00"
   },
   "web:https://relevantmagazine.com/tag/hopeful-news/feed/": {
    "mode": "feed",
    "url": "https://relevantmagazine.com/tag/hopeful-news/feed/",
-   "at": "2026-12-07T19:48:55.212718+00:00"
+   "at": "2026-12-14T22:33:34.162440+00:00"
   },
   "web:https://godreports.com/feed/": {
    "mode": "feed",
    "url": "https://godreports.com/feed/",
-   "at": "2026-12-07T19:49:04.575773+00:00"
+   "at": "2026-12-14T22:33:37.384581+00:00"
   },
   "web:https://www.joelnews.org": {
    "mode": "page",
@@ -53,17 +53,17 @@
   "web:https://www.imb.org/stories/": {
    "mode": "feed",
    "url": "https://www.imb.org/stories/feed/",
-   "at": "2026-12-07T19:49:08.293114+00:00"
+   "at": "2026-12-14T22:33:41.107528+00:00"
   },
   "web:https://www.persecution.com/stories/": {
    "mode": "feed",
    "url": "https://www.persecution.com/stories/feed/",
-   "at": "2026-12-07T19:49:09.628332+00:00"
+   "at": "2026-12-14T22:33:46.282699+00:00"
   },
   "web:https://www.mnnonline.org/news/": {
    "mode": "feed",
    "url": "https://www.mnnonline.org/news/feed/",
-   "at": "2026-12-07T19:49:10.538365+00:00"
+   "at": "2026-12-14T22:33:47.359662+00:00"
   },
   "web:https://faithdrivenentrepreneur.org/blog": {
    "mode": "page",
@@ -73,12 +73,12 @@
   "web:https://www.faithwire.com/feed/": {
    "mode": "feed",
    "url": "https://www.faithwire.com/feed/",
-   "at": "2026-12-07T19:49:16.072816+00:00"
+   "at": "2026-12-14T22:33:51.299527+00:00"
   },
   "web:https://babylonbee.com/feed": {
    "mode": "feed",
    "url": "https://babylonbee.com/feed",
-   "at": "2026-12-07T19:49:17.129937+00:00"
+   "at": "2026-12-14T22:33:51.745390+00:00"
   },
   "yt:UCQeu3sLd-TmsgZFnerbMniQ": {
    "id": "UCQeu3sLd-TmsgZFnerbMniQ",
@@ -113,7 +113,7 @@
   "web:https://faithdrivenentrepreneur.org/feed/": {
    "mode": "feed",
    "url": "https://faithdrivenentrepreneur.org/feed/",
-   "at": "2026-12-07T19:49:14.818129+00:00"
+   "at": "2026-12-14T22:33:50.793670+00:00"
   },
   "web:https://www.freeburmarangers.org/": {
    "mode": "feed",
@@ -159,7 +159,6 @@
   }
  },
  "batches_done": [
-  "2026-12-09@15",
   "2026-12-09@18",
   "2026-12-09@21",
   "2026-12-10@6",
@@ -188,7 +187,8 @@
   "2026-12-13@21",
   "2026-12-14@6",
   "2026-12-14@9",
-  "2026-12-14@12"
+  "2026-12-14@12",
+  "2026-12-14@15"
  ],
  "pool": {},
  "released_ids": {
@@ -822,10 +822,95 @@
   "09c8d20cb5f48741": "2026-12-14",
   "4a3a6149d90c7ff0": "2026-12-14",
   "d7f75e600c5b1a62": "2026-12-14",
-  "f6976e464211a7c1": "2026-12-14"
+  "f6976e464211a7c1": "2026-12-14",
+  "e1a7e2a2e21e2ed6": "2026-12-14",
+  "e3aac3b288bde050": "2026-12-14",
+  "4a5ea719296773af": "2026-12-14",
+  "b3dcd87806bd7ff8": "2026-12-14",
+  "1db052330e9dba97": "2026-12-14"
  },
  "warned": {},
  "feed": [
+  {
+   "id": "e1a7e2a2e21e2ed6",
+   "title": "🎬 The Babylon Bee · G20 Summit Kicks Off With Heated Debate To Determine If ‘Die Hard’ Is A Christmas Movie",
+   "link": "https://babylonbee.com/news/g20-summit-kicks-off-with-heated-debate-to-determine-if-die-hard-is-a-christmas-movie/",
+   "image": "https://media.babylonbee.com/articles/6b205edc77c1a6b205edc77c1b.jpg",
+   "audio": "",
+   "audio_type": "",
+   "kind": "story",
+   "source": "The Babylon Bee",
+   "person": "The Babylon Bee",
+   "category": "entertainment",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b205edc77c1a6b205edc77c1b.jpg\" alt=\"\"></p><p>DORAL, FL — The red carpet was rolled out in grand fashion on Monday, as prominent leaders from nations around the globe gathered at the Trump National Doral Miami Resort for the G20 Summit, which reportedly kicked off with a heated debate to determine if Die Hard is a Christmas movie.</p><p><a href=\"https://babylonbee.com/news/g20-summit-kicks-off-with-heated-debate-to-determine-if-die-hard-is-a-christmas-movie/\">Read the full story →</a></p>",
+   "posted": "2026-12-14T16:33:00-06:00"
+  },
+  {
+   "id": "e3aac3b288bde050",
+   "title": "🎬 The Babylon Bee · Top 9 Initiatives Of L.A.'s New All-Female Mayor’s Office",
+   "link": "https://babylonbee.com/news/top-9-initiatives-of-las-new-all-female-mayors-office/",
+   "image": "https://media.babylonbee.com/articles/6b2036ae779576b2036ae77958.jpg",
+   "audio": "",
+   "audio_type": "",
+   "kind": "story",
+   "source": "The Babylon Bee",
+   "person": "The Babylon Bee",
+   "category": "entertainment",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b2036ae779576b2036ae77958.jpg\" alt=\"\"></p><p>Incoming Los Angeles mayor and self-avowed communist Nithya Raman revealed that she will have an all-female leadership team running the mayor&#x27;s office, and The Babylon Bee couldn&#x27;t be more excited. You go, girls.</p><p><a href=\"https://babylonbee.com/news/top-9-initiatives-of-las-new-all-female-mayors-office/\">Read the full story →</a></p>",
+   "posted": "2026-12-14T16:32:00-06:00"
+  },
+  {
+   "id": "4a5ea719296773af",
+   "title": "🎬 The Babylon Bee · James Talarico: America Would Have Arrested Holy Family If You Just Pretend The Bible Says Something Completely Different Than What It Really Says",
+   "link": "https://babylonbee.com/news/james-talarico-america-would-have-arrested-holy-family-if-you-just-pretend-the-bible-says-something-completely-different-than-what-it-really-says/",
+   "image": "https://media.babylonbee.com/articles/6b2035bca5b206b2035bca5b21.jpg",
+   "audio": "",
+   "audio_type": "",
+   "kind": "story",
+   "source": "The Babylon Bee",
+   "person": "The Babylon Bee",
+   "category": "entertainment",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b2035bca5b206b2035bca5b21.jpg\" alt=\"\"></p><p>SUGAR LAND, TX — Speaking at Fort Bend Church this past weekend, Senator-elect James Talarico explained that the evil fascist regime of America would have arrested the Holy Family on their journey to Bethlehem, so long as you pretend that the Bible says something completely different than what it…</p><p><a href=\"https://babylonbee.com/news/james-talarico-america-would-have-arrested-holy-family-if-you-just-pretend-the-bible-says-something-completely-different-than-what-it-really-says/\">Read the full story →</a></p>",
+   "posted": "2026-12-14T16:31:00-06:00"
+  },
+  {
+   "id": "b3dcd87806bd7ff8",
+   "title": "🎬 The Babylon Bee · Authorities Confirm Grinch Stole Kwanzaa Last Year But No One Noticed",
+   "link": "https://babylonbee.com/news/authorities-confirm-grinch-stole-kwanzaa-last-year-but-no-one-noticed/",
+   "image": "https://media.babylonbee.com/articles/6b202faabd2016b202faabd202.jpg",
+   "audio": "",
+   "audio_type": "",
+   "kind": "story",
+   "source": "The Babylon Bee",
+   "person": "The Babylon Bee",
+   "category": "entertainment",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b202faabd2016b202faabd202.jpg\" alt=\"\"></p><p>WASHINGTON, D.C. — The FBI held an official press conference on Monday morning to confirm that the Grinch had stolen Kwanzaa last year, but no one noticed.</p><p><a href=\"https://babylonbee.com/news/authorities-confirm-grinch-stole-kwanzaa-last-year-but-no-one-noticed/\">Read the full story →</a></p>",
+   "posted": "2026-12-14T16:30:00-06:00"
+  },
+  {
+   "id": "1db052330e9dba97",
+   "title": "🎬 The Babylon Bee · Joe Biden Says He'll Be Eager To Visit New Presidential Library And Learn All About This Joe Biden Fella",
+   "link": "https://babylonbee.com/news/joe-biden-says-hell-be-eager-to-visit-new-presidential-library-and-learn-all-about-this-joe-biden-fella/",
+   "image": "https://media.babylonbee.com/articles/6b2034a6566716b2034a656672.jpg",
+   "audio": "",
+   "audio_type": "",
+   "kind": "story",
+   "source": "The Babylon Bee",
+   "person": "The Babylon Bee",
+   "category": "entertainment",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b2034a6566716b2034a656672.jpg\" alt=\"\"></p><p>WILMINGTON, DE — Former President Joe Biden announced this week that he was eager to visit the city&#x27;s upcoming presidential library when it opened so he could learn all about this Joe Biden fella.</p><p><a href=\"https://babylonbee.com/news/joe-biden-says-hell-be-eager-to-visit-new-presidential-library-and-learn-all-about-this-joe-biden-fella/\">Read the full story →</a></p>",
+   "posted": "2026-12-14T16:29:00-06:00"
+  },
   {
    "id": "5a230357a32997fe",
    "title": "☀️ Crosswalk · Heartbroken Veteran Finds Hope Again After Meeting a Shelter Dog Who Reminds Him of His Best Friend",
@@ -2999,84 +3084,6 @@
    "image": "https://sdarroh.github.io/good-feed/cards/memory-blanks.png",
    "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/memory-blanks.png\" alt=\"\"></p><p>Bless the LORD, O my soul;<br>And all that is within me, bless His holy name!<br>_____ the LORD, O my soul,<br>And ______ not all His benefits:<br>Who ________ all your iniquities,<br>Who heals all your ________,<br>Who redeems your life from destruction,<br>Who ______ you with lovingkindness and tender mercies,<br>Who _________ your _____ with _____ ______,<br>So that your _____ is _______ like the eagle’s.<br>The LORD executes _____________<br>And justice for all who are oppressed.</p><p><em>— Psalm 103:1–6</em></p><p> </p><p> </p><p> </p><p> </p><p> </p><p> </p><hr><p><strong>↓ Check yourself</strong></p><p>Bless the LORD, O my soul;<br>And all that is within me, bless His holy name!<br>Bless the LORD, O my soul,<br>And forget not all His benefits:<br>Who forgives all your iniquities,<br>Who heals all your diseases,<br>Who redeems your life from destruction,<br>Who crowns you with lovingkindness and tender mercies,<br>Who satisfies your mouth with good things,<br>So that your youth is renewed like the eagle’s.<br>The LORD executes righteousness<br>And justice for all who are oppressed.</p><p><em>— Psalm 103:1–6</em></p><p><small>Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved.</small></p>",
    "posted": "2026-12-07T21:19:00-06:00"
-  },
-  {
-   "id": "d23dd32766122606",
-   "title": "🎥 Andrew Wommack · Your Circumstances Don’t Have to Control Your Emotions",
-   "link": "https://www.youtube.com/shorts/eE-Y2OKSh40",
-   "image": "https://i2.ytimg.com/vi/eE-Y2OKSh40/hqdefault.jpg",
-   "video_id": "eE-Y2OKSh40",
-   "kind": "video",
-   "source": "Andrew Wommack",
-   "person": "Andrew Wommack",
-   "category": "leaders",
-   "must_see_source": false,
-   "lookback": 90,
-   "html": "<p><iframe src=\"https://www.youtube.com/embed/eE-Y2OKSh40\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/eE-Y2OKSh40\"><img src=\"https://i2.ytimg.com/vi/eE-Y2OKSh40/hqdefault.jpg\" alt=\"\"></a></p><p>Life may bring disappointments, challenges, and opposition, but your circumstances don’t have to determine your joy and peace. You can choose how to respond, regardless of what happens around you, and remain confident in God’s love. Don’t miss today’s #GospelTruth. Watch here…</p>",
-   "posted": "2026-12-07T21:18:00-06:00"
-  },
-  {
-   "id": "e2345ae9450ebba5",
-   "title": "🎬 The Babylon Bee · Think A Firing Squad Was Bad? Here Are 8 Other Execution Methods That Are WAY Worse",
-   "link": "https://babylonbee.com/news/think-a-firing-squad-was-bad-here-are-8-other-execution-methods-that-are-way-worse/",
-   "image": "https://media.babylonbee.com/articles/6b1721278a64e6b1721278a64f.jpg",
-   "audio": "",
-   "audio_type": "",
-   "kind": "story",
-   "source": "The Babylon Bee",
-   "person": "The Babylon Bee",
-   "category": "entertainment",
-   "must_see_source": false,
-   "lookback": 14,
-   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b1721278a64e6b1721278a64f.jpg\" alt=\"\"></p><p>After the execution of Fort Hood shooter Nidal Hasan, pundits on both the left and the right have called the firing squad &quot;the worst possible form of execution,&quot; but they couldn&#x27;t be more wrong. There are far worse ways to be sent off to meet the Lord!</p><p><a href=\"https://babylonbee.com/news/think-a-firing-squad-was-bad-here-are-8-other-execution-methods-that-are-way-worse/\">Read the full story →</a></p>",
-   "posted": "2026-12-07T21:17:00-06:00"
-  },
-  {
-   "id": "24a063da4c2e78f2",
-   "title": "🎬 The Babylon Bee · AOC Calls For Daniel Penny’s Arrest For Failing To Stop Subway Attackers",
-   "link": "https://babylonbee.com/news/aoc-calls-for-daniel-pennys-arrest-for-failing-to-stop-subway-attackers/",
-   "image": "https://media.babylonbee.com/articles/6b172ad83a5996b172ad83a59a.jpg",
-   "audio": "",
-   "audio_type": "",
-   "kind": "story",
-   "source": "The Babylon Bee",
-   "person": "The Babylon Bee",
-   "category": "entertainment",
-   "must_see_source": false,
-   "lookback": 14,
-   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b172ad83a5996b172ad83a59a.jpg\" alt=\"\"></p><p>NEW YORK, NY — In response to Brooklyn&#x27;s recent deadly subway attack, Rep. Alexandria Ocasio-Cortez called for the immediate arrest of Marine veteran Daniel Penny for failing to stop the attackers.</p><p><a href=\"https://babylonbee.com/news/aoc-calls-for-daniel-pennys-arrest-for-failing-to-stop-subway-attackers/\">Read the full story →</a></p>",
-   "posted": "2026-12-07T19:41:00-06:00"
-  },
-  {
-   "id": "73b7f84a5dfc39d0",
-   "title": "🎬 The Babylon Bee · Church Attendance Up 837% After Human Greeters Replaced By Golden Retrievers",
-   "link": "https://babylonbee.com/news/church-attendance-up-837-after-human-greeters-replaced-by-golden-retrievers/",
-   "image": "https://media.babylonbee.com/articles/6b172d5c66ffe6b172d5c66fff.jpg",
-   "audio": "",
-   "audio_type": "",
-   "kind": "story",
-   "source": "The Babylon Bee",
-   "person": "The Babylon Bee",
-   "category": "entertainment",
-   "must_see_source": false,
-   "lookback": 14,
-   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b172d5c66ffe6b172d5c66fff.jpg\" alt=\"\"></p><p>MOBILE, AL — Grace Community Church reported a massive spike in attendance after replacing all of their human greeters with golden retrievers.</p><p><a href=\"https://babylonbee.com/news/church-attendance-up-837-after-human-greeters-replaced-by-golden-retrievers/\">Read the full story →</a></p>",
-   "posted": "2026-12-07T19:40:00-06:00"
-  },
-  {
-   "id": "8c7f7c75fe001b77",
-   "title": "🎥 Ashley & Carlie Terradez · ❄️ Making the most of our unexpected stop in Puerto Williams, Chile! 🇨🇱",
-   "link": "https://www.youtube.com/shorts/U8QPZiKtZj4",
-   "image": "https://i2.ytimg.com/vi/U8QPZiKtZj4/hqdefault.jpg",
-   "video_id": "U8QPZiKtZj4",
-   "kind": "video",
-   "source": "Ashley & Carlie Terradez",
-   "person": "Terradez",
-   "category": "leaders",
-   "must_see_source": false,
-   "lookback": 90,
-   "html": "<p><iframe src=\"https://www.youtube.com/embed/U8QPZiKtZj4\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/U8QPZiKtZj4\"><img src=\"https://i2.ytimg.com/vi/U8QPZiKtZj4/hqdefault.jpg\" alt=\"\"></a></p><p>While we wait for our second attempt at flying to Antarctica, we&#x27;re trying on our winter gear (Carlie can barely walk in hers! 😂), enjoying the beautiful scenery, and meeting some of the local animals! Our hotel even treated us to a delicious fresh dinner cooked over an open fire, complete with hot…</p>",
-   "posted": "2026-12-07T15:18:00-06:00"
   }
  ],
  "vine_last": "2026-12-14",
