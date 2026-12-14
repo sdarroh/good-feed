@@ -159,7 +159,6 @@
   }
  },
  "batches_done": [
-  "2026-12-09@9",
   "2026-12-09@12",
   "2026-12-09@15",
   "2026-12-09@18",
@@ -188,7 +187,8 @@
   "2026-12-13@15",
   "2026-12-13@18",
   "2026-12-13@21",
-  "2026-12-14@6"
+  "2026-12-14@6",
+  "2026-12-14@9"
  ],
  "pool": {},
  "released_ids": {
@@ -815,10 +815,42 @@
   "16373c80a6a0c52b": "2026-12-14",
   "3f03a57887db84f3": "2026-12-14",
   "381f1a369dbaa503": "2026-12-14",
-  "997f51c9a57c6068": "2026-12-14"
+  "997f51c9a57c6068": "2026-12-14",
+  "e85cf9dca9daec88": "2026-12-14",
+  "e3eedfa64daf5386": "2026-12-14"
  },
  "warned": {},
  "feed": [
+  {
+   "id": "e85cf9dca9daec88",
+   "title": "🎥 Ashley & Carlie Terradez · Antarctica Reel 16",
+   "link": "https://www.youtube.com/shorts/dbPR_PR8C7c",
+   "image": "https://i1.ytimg.com/vi/dbPR_PR8C7c/hqdefault.jpg",
+   "video_id": "dbPR_PR8C7c",
+   "kind": "video",
+   "source": "Ashley & Carlie Terradez",
+   "person": "Terradez",
+   "category": "leaders",
+   "must_see_source": false,
+   "lookback": 90,
+   "html": "<p><iframe src=\"https://www.youtube.com/embed/dbPR_PR8C7c\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/dbPR_PR8C7c\"><img src=\"https://i1.ytimg.com/vi/dbPR_PR8C7c/hqdefault.jpg\" alt=\"\"></a></p><p>🏠 WE MADE IT HOME! 🙌 Four flights and two days of traveling later, we&#x27;re finally back in Colorado Springs… where it&#x27;s actually COLDER than it was in Antarctica! Good thing we kept our Antarctic coats handy! 😂🥶 Thank you for coming along on our great adventure SOUTH! What an incredible experience…</p>",
+   "posted": "2026-12-14T09:16:00-06:00"
+  },
+  {
+   "id": "e3eedfa64daf5386",
+   "title": "🎥 Vlad Savchuk · Jireh, You are enough 🕊️",
+   "link": "https://www.youtube.com/shorts/ZNPTPhaPzm0",
+   "image": "https://i3.ytimg.com/vi/ZNPTPhaPzm0/hqdefault.jpg",
+   "video_id": "ZNPTPhaPzm0",
+   "kind": "video",
+   "source": "Vlad Savchuk",
+   "person": "Vlad Savchuk",
+   "category": "leaders",
+   "must_see_source": false,
+   "lookback": 90,
+   "html": "<p><iframe src=\"https://www.youtube.com/embed/ZNPTPhaPzm0\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/ZNPTPhaPzm0\"><img src=\"https://i3.ytimg.com/vi/ZNPTPhaPzm0/hqdefault.jpg\" alt=\"\"></a></p><p>Jireh, You are enough 🕊️ ____________ Subscribe to my YouTube channels: https://youtube.com/@vladhungrygen?si=nPd7k9k7U6qQp0bK https://youtube.com/@vladsguidedprayer?si=eVM_p6Ed4q6S6tdv https://youtube.com/@vladsavchukespanol?si=Vdpb-bJ4t4-5HgpW…</p>",
+   "posted": "2026-12-14T09:15:00-06:00"
+  },
   {
    "id": "vine-2026-12-14",
    "kind": "devotional",
@@ -3041,41 +3073,10 @@
    "lookback": 14,
    "html": "<p><img src=\"https://media.babylonbee.com/articles/6b16e7b58161e6b16e7b58161f.jpg\" alt=\"\"></p><p>U.S. — President Donald Trump announced over the weekend that all four faces on Mount Rushmore would be replaced with the face of legendary American actor John Wayne.</p><p><a href=\"https://babylonbee.com/news/trump-replaces-all-4-faces-on-mount-rushmore-with-face-of-john-wayne/\">Read the full story →</a></p>",
    "posted": "2026-12-07T13:45:00-06:00"
-  },
-  {
-   "id": "97c17b7e8327326c",
-   "title": "🎥 Ashley & Carlie Terradez · ✈️ Well… Antarctica will have to wait a little longer! 😂🐧",
-   "link": "https://www.youtube.com/shorts/-1Iau_9JCug",
-   "image": "https://i2.ytimg.com/vi/-1Iau_9JCug/hqdefault.jpg",
-   "video_id": "-1Iau_9JCug",
-   "kind": "video",
-   "source": "Ashley & Carlie Terradez",
-   "person": "Terradez",
-   "category": "leaders",
-   "must_see_source": false,
-   "lookback": 90,
-   "html": "<p><iframe src=\"https://www.youtube.com/embed/-1Iau_9JCug\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/-1Iau_9JCug\"><img src=\"https://i2.ytimg.com/vi/-1Iau_9JCug/hqdefault.jpg\" alt=\"\"></a></p><p>Just as we were approaching Antarctica, the weather conditions changed, making it unsafe to land. So, after a four-hour round trip, we&#x27;re right back where we started in Puerto Williams, Chile! The plane is refueling, and we&#x27;re hoping to give it another go in a few hours! If we make it, Antarctica…</p>",
-   "posted": "2026-12-07T13:44:00-06:00"
-  },
-  {
-   "id": "caf5e80186d2a9c1",
-   "title": "🎬 The Babylon Bee · Bitcoin Investor Kicking Himself For Not Instead Putting His Money In Beanie Babies",
-   "link": "https://babylonbee.com/news/bitcoin-investor-kicking-himself-for-not-instead-putting-his-money-in-beanie-babies/",
-   "image": "https://media.babylonbee.com/articles/6b16fc955ea376b16fc955ea38.jpg",
-   "audio": "",
-   "audio_type": "",
-   "kind": "story",
-   "source": "The Babylon Bee",
-   "person": "The Babylon Bee",
-   "category": "entertainment",
-   "must_see_source": false,
-   "lookback": 14,
-   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b16fc955ea376b16fc955ea38.jpg\" alt=\"\"></p><p>AUSTIN, TX — Following a brutal week that saw Bitcoin plunge toward $41,000, local crypto enthusiast Taylor Brewer spent Monday morning staring at his investments and deeply regretting his decision not to invest his life savings in Beanie Babies instead.</p><p><a href=\"https://babylonbee.com/news/bitcoin-investor-kicking-himself-for-not-instead-putting-his-money-in-beanie-babies/\">Read the full story →</a></p>",
-   "posted": "2026-12-07T13:43:00-06:00"
   }
  ],
  "vine_last": "2026-12-14",
- "last_memory_ref": "Psalm 1",
+ "last_memory_ref": "2 Corinthians 9:6–15",
  "votd_last": "2026-12-14",
  "spurgeon_last": "2026-12-01"
 }
