@@ -159,7 +159,6 @@
   }
  },
  "batches_done": [
-  "2026-12-08@18",
   "2026-12-08@21",
   "2026-12-09@6",
   "2026-12-09@9",
@@ -188,7 +187,8 @@
   "2026-12-13@6",
   "2026-12-13@9",
   "2026-12-13@12",
-  "2026-12-13@15"
+  "2026-12-13@15",
+  "2026-12-13@18"
  ],
  "pool": {},
  "released_ids": {
@@ -808,10 +808,28 @@
   "0f8282f7a9e51354": "2026-12-13",
   "6b7b637dcb9cea6b": "2026-12-13",
   "bc72d94126debcbb": "2026-12-13",
-  "4d200fb541f6e35e": "2026-12-13"
+  "4d200fb541f6e35e": "2026-12-13",
+  "e210d6d51b27dc84": "2026-12-13"
  },
  "warned": {},
  "feed": [
+  {
+   "id": "e210d6d51b27dc84",
+   "title": "🎧 1 hr 27 min · Bob Murphy · Ep. 547 Stephan Kinsella on IP Theory and Practice",
+   "link": "https://www.bobmurphyshow.com/ep-547-stephan-kinsella-on-ip-theory-and-practice",
+   "image": "https://artwork.captivate.fm/216a119f-ca56-4ce1-af88-3c6a69bbc10b/bms_square_logo.png",
+   "audio": "https://episodes.captivate.fm/episode/97e754c0-4021-4d2b-98c0-fea416f79ce2.mp3",
+   "audio_type": "audio/mpeg",
+   "kind": "listen",
+   "show": "Bob Murphy Show",
+   "source": "Bob Murphy",
+   "person": "Bob Murphy",
+   "category": "business",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://artwork.captivate.fm/216a119f-ca56-4ce1-af88-3c6a69bbc10b/bms_square_logo.png\" alt=\"\"></p><p><em>Bob Murphy Show · 1 hr 27 min</em></p><p><strong>▶ 90-second preview</strong> (from 30:33)</p><p><audio controls preload=\"none\" src=\"https://sdarroh.github.io/good-feed/clips/20261214-c36634d71dd602ba.mp3\"></audio></p><p>Adam Haman helps Bob interview Stephan Kinsella, a practicing attorney well-known in libertarian circles for his writings against intellectual property (IP). The conversation ranges from the autobiographical to the deeply theoretical.<br>Mentioned in the Episode and Other Links of Interest:</p><p>• The YouTube version of this episode.</p><p>• Kinsella&#x27;s classic 2014 work, Against Intellectual Property.</p><p>• Rothbard at 100 (co-edited by Kinsella). Kinsella&#x27;s Universal Principles of Liberty.</p><p>• BMS ep 79, where Kinsella and Murphy debate Hoppe&#x27;s argumentation ethics.</p><p>• The HamanNature substack.</p><p>• Help support the Bob Murphy Show.</p><p><a href=\"https://episodes.captivate.fm/episode/97e754c0-4021-4d2b-98c0-fea416f79ce2.mp3\">▶ Play the full episode (1 hr 27 min)</a></p>",
+   "posted": "2026-12-13T20:05:00-06:00"
+  },
   {
    "id": "4d200fb541f6e35e",
    "title": "🎥 Ashley & Carlie Terradez · Ashley and Carlie personally invite YOU to join them in the Holy Land in 2027! 🇮🇱",
@@ -3045,22 +3063,6 @@
    "lookback": 14,
    "html": "<p><img src=\"https://media.swncdn.com/via/images/cms-admin/2026/12/04/103262/103262-godupdate-article-images---2026-12-04t140150_source_file.png\" alt=\"\"></p><p>After experiencing the heartbreaking loss of his grandson in the NICU, Terry Berggren found a beautiful way to turn his grief into compassion. Affectionately known as “Grandpa Terry,” the Kansas volunteer has held and comforted more than 550 babies, providing love and reassurance when their parents…</p><p><a href=\"https://www.crosswalk.com/headlines/topics/positive-stories/nicu-volunteer-comforts-more-than-550-babies.html\">Read the full story →</a></p>",
    "posted": "2026-12-07T07:39:00-06:00"
-  },
-  {
-   "id": "d1d440ed622ef366",
-   "title": "🌍 Free Burma Rangers · A Baptism Between Three Borders: Update by Dave Eubank from Syria",
-   "link": "https://www.freeburmarangers.org/post/a-baptism-between-three-borders-update-by-dave-eubank-from-syria",
-   "image": "https://static.wixstatic.com/media/b5a899_6e6169e3b6034492a4d659c6ef23dc00~mv2.jpg/v1/fit/w_1000,h_1000,al_c,q_80/file.png",
-   "audio": "",
-   "audio_type": "",
-   "kind": "story",
-   "source": "Free Burma Rangers",
-   "person": "Free Burma Rangers",
-   "category": "missions",
-   "must_see_source": false,
-   "lookback": 60,
-   "html": "<p><img src=\"https://static.wixstatic.com/media/b5a899_6e6169e3b6034492a4d659c6ef23dc00~mv2.jpg/v1/fit/w_1000,h_1000,al_c,q_80/file.png\" alt=\"\"></p><p>Dave Eubank baptizing Diyar in the Tigris River. As the sun began to set in northeast Syria, we stepped into the swirling waters of the Tigris River. It ran dark and cold there between three borders - Turkey to the north, Kurdistan, Iraq to the east and south, and Syria to the west. Diyar, one of…</p><p><a href=\"https://www.freeburmarangers.org/post/a-baptism-between-three-borders-update-by-dave-eubank-from-syria\">Read the full story →</a></p>",
-   "posted": "2026-12-07T07:38:00-06:00"
   }
  ],
  "vine_last": "2026-12-13",
