@@ -159,7 +159,6 @@
   }
  },
  "batches_done": [
-  "2026-12-10@15",
   "2026-12-10@18",
   "2026-12-10@21",
   "2026-12-11@6",
@@ -188,7 +187,8 @@
   "2026-12-14@21",
   "2026-12-15@6",
   "2026-12-15@9",
-  "2026-12-15@12"
+  "2026-12-15@12",
+  "2026-12-15@15"
  ],
  "pool": {
   "6172b7f5bd350e51": {
@@ -208,6 +208,42 @@
    "must_see_source": false,
    "lookback": 14,
    "seen": "2026-12-15T13:48:00-06:00"
+  },
+  "c92621a5ad2ec80e": {
+   "id": "c92621a5ad2ec80e",
+   "title": "After Taking A Vote, God Agrees To Just Have Every Meal In Heaven Be Cereal",
+   "link": "https://babylonbee.com/news/after-taking-a-vote-god-agrees-to-just-have-every-meal-in-heaven-be-cereal/",
+   "published": "Tue, 15 Dec 2026 15:46:15 -0500",
+   "summary": "<img src=\"https://media.babylonbee.com/articles/6b21a0dfa8a466b21a0dfa8a47.jpg\" width=\"400\" style=\"width: 100%; max-width: 400px;\"><p>HEAVEN — After taking a vote of every tribe, tongue, and nation, Almighty God had graciously agreed to just have every meal in Heaven be cereal.</p>",
+   "image": "https://media.babylonbee.com/articles/6b21a0dfa8a466b21a0dfa8a47.jpg",
+   "audio": "",
+   "audio_type": "",
+   "duration": "",
+   "kind": "story",
+   "source": "The Babylon Bee",
+   "person": "The Babylon Bee",
+   "category": "entertainment",
+   "must_see_source": false,
+   "lookback": 14,
+   "seen": "2026-12-15T15:30:00-06:00"
+  },
+  "ef3cd9cc1c98f7e2": {
+   "id": "ef3cd9cc1c98f7e2",
+   "title": "Embarrassed Meryl Streep Hopes No One Finds Out She Thought She Was Voicing Gollum",
+   "link": "https://babylonbee.com/news/embarrassed-meryl-streep-hopes-no-one-finds-out-she-thought-she-was-voicing-gollum/",
+   "published": "Tue, 15 Dec 2026 15:32:14 -0500",
+   "summary": "<img src=\"https://media.babylonbee.com/articles/6b218eb92cfd76b218eb92cfd8.jpg\" width=\"400\" style=\"width: 100%; max-width: 400px;\"><p>HOLLYWOOD, CA — Acclaimed actress Meryl Streep was reportedly not going to be making the rounds for the press tour of Greta Gerwig's adaptation of The Chronicles of Narnia: Magician's Nephew after she discovered that she had apparently been voicing an allegory of Jesus Christ in the land of Narnia and not, as she had originally believed, Gollum from The Lord of the Rings.</p>",
+   "image": "https://media.babylonbee.com/articles/6b218eb92cfd76b218eb92cfd8.jpg",
+   "audio": "",
+   "audio_type": "",
+   "duration": "",
+   "kind": "story",
+   "source": "The Babylon Bee",
+   "person": "The Babylon Bee",
+   "category": "entertainment",
+   "must_see_source": false,
+   "lookback": 14,
+   "seen": "2026-12-15T15:30:00-06:00"
   }
  },
  "released_ids": {
@@ -861,10 +897,44 @@
   "4b2112ac559db909": "2026-12-15",
   "0b2c35e19eae838f": "2026-12-15",
   "445a68eaeda63ccb": "2026-12-15",
-  "226eeacf32c947de": "2026-12-15"
+  "226eeacf32c947de": "2026-12-15",
+  "52aa066664e8e935": "2026-12-15",
+  "b11df521bccb22d8": "2026-12-15"
  },
  "warned": {},
  "feed": [
+  {
+   "id": "52aa066664e8e935",
+   "title": "🎬 The Babylon Bee · 9 Ways To Save Netflix’s 'Narnia' Remake",
+   "link": "https://babylonbee.com/news/9-ways-to-save-netflixs-narnia-remake/",
+   "image": "https://media.babylonbee.com/articles/6b21aa781cc936b21aa781cc94.jpg",
+   "audio": "",
+   "audio_type": "",
+   "kind": "story",
+   "source": "The Babylon Bee",
+   "person": "The Babylon Bee",
+   "category": "entertainment",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b21aa781cc936b21aa781cc94.jpg\" alt=\"\"></p><p>The latest trailer is out for Netflix&#x27;s film adaptation of The Chronicles of Narnia, and to call it an unmitigated disaster would be far, far too generous. Fortunately, there is still hope!</p><p><a href=\"https://babylonbee.com/news/9-ways-to-save-netflixs-narnia-remake/\">Read the full story →</a></p>",
+   "posted": "2026-12-15T15:30:00-06:00"
+  },
+  {
+   "id": "b11df521bccb22d8",
+   "title": "🎬 The Babylon Bee · NASA Asks Iowa Man To Unplug Christmas Lights So Astronauts Can Get Some Sleep",
+   "link": "https://babylonbee.com/news/nasa-asks-iowa-man-to-unplug-christmas-lights-so-astronauts-can-get-some-sleep/",
+   "image": "https://media.babylonbee.com/articles/6b218ed196da86b218ed196da9.jpg",
+   "audio": "",
+   "audio_type": "",
+   "kind": "story",
+   "source": "The Babylon Bee",
+   "person": "The Babylon Bee",
+   "category": "entertainment",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b218ed196da86b218ed196da9.jpg\" alt=\"\"></p><p>IOWA CITY, IA — Local man James Richardson received a call from NASA headquarters today asking him to please unplug his Christmas lights so that the astronauts aboard the International Space Station could get some sleep.</p><p><a href=\"https://babylonbee.com/news/nasa-asks-iowa-man-to-unplug-christmas-lights-so-astronauts-can-get-some-sleep/\">Read the full story →</a></p>",
+   "posted": "2026-12-15T15:29:00-06:00"
+  },
   {
    "id": "0b2c35e19eae838f",
    "title": "🎥 Ashley & Carlie Terradez · 💰 Let's talk INVESTING! Today at 1pm MT 🔴",
@@ -3096,37 +3166,6 @@
    "image": "https://sdarroh.github.io/good-feed/cards/memory-verse.png",
    "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/memory-verse.png\" alt=\"\"></p><p>And all these blessings shall come upon you and overtake you, because you obey the voice of the LORD your God:<br>“Blessed shall you be in the city, and blessed shall you be in the country.<br>“Blessed shall be the fruit of your body, the produce of your ground and the increase of your herds, the increase of your cattle and the offspring of your flocks.<br>“Blessed shall be your basket and your kneading bowl.<br>“Blessed shall you be when you come in, and blessed shall you be when you go out.<br>“The LORD will cause your enemies who rise against you to be defeated before your face; they shall come out against you one way and flee before you seven ways.<br>“The LORD will command the blessing on you in your storehouses and in all to which you set your hand, and He will bless you in the land which the LORD your God is giving you.</p><p><em>— Deuteronomy 28:2–8</em></p><p><small>Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved.</small></p>",
    "posted": "2026-12-08T15:09:00-06:00"
-  },
-  {
-   "id": "ea5b5dbdf60292c8",
-   "title": "🎬 The Babylon Bee · Mamdani Wonders If Maybe New York Would Be Safer If There Were Some Kind Of Facility, Possibly Even On An Island, Where Criminals Could Be Kept",
-   "link": "https://babylonbee.com/news/mamdani-wonders-if-maybe-new-york-would-be-safer-if-there-were-some-kind-of-facility-possibly-even-on-an-island-where-criminals-could-be-kept/",
-   "image": "https://media.babylonbee.com/articles/6b184c7b9d29f6b184c7b9d2a0.jpg",
-   "audio": "",
-   "audio_type": "",
-   "kind": "story",
-   "source": "The Babylon Bee",
-   "person": "The Babylon Bee",
-   "category": "entertainment",
-   "must_see_source": false,
-   "lookback": 14,
-   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b184c7b9d29f6b184c7b9d2a0.jpg\" alt=\"\"></p><p>NEW YORK, NY — In the wake of yet another brutal public murder in New York City, Mayor Zohran Mamdani wondered if perhaps the city would be safer if there were some sort of facility where criminals could be isolated, maybe even on an actual island.</p><p><a href=\"https://babylonbee.com/news/mamdani-wonders-if-maybe-new-york-would-be-safer-if-there-were-some-kind-of-facility-possibly-even-on-an-island-where-criminals-could-be-kept/\">Read the full story →</a></p>",
-   "posted": "2026-12-08T13:24:00-06:00"
-  },
-  {
-   "id": "42f364f90fe28a47",
-   "title": "🎥 Vlad Savchuk · Thank you to everyone who helped make this possible.",
-   "link": "https://www.youtube.com/shorts/mAMfFn-Tje8",
-   "image": "https://i2.ytimg.com/vi/mAMfFn-Tje8/hqdefault.jpg",
-   "video_id": "mAMfFn-Tje8",
-   "kind": "video",
-   "source": "Vlad Savchuk",
-   "person": "Vlad Savchuk",
-   "category": "leaders",
-   "must_see_source": false,
-   "lookback": 90,
-   "html": "<p><iframe src=\"https://www.youtube.com/embed/mAMfFn-Tje8\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/mAMfFn-Tje8\"><img src=\"https://i2.ytimg.com/vi/mAMfFn-Tje8/hqdefault.jpg\" alt=\"\"></a></p><p>Thank you to everyone who helped make this possible. ____________ Subscribe to my YouTube channels: https://youtube.com/@vladhungrygen?si=nPd7k9k7U6qQp0bK https://youtube.com/@vladsguidedprayer?si=eVM_p6Ed4q6S6tdv https://youtube.com/@vladsavchukespanol?si=Vdpb-bJ4t4-5HgpW…</p>",
-   "posted": "2026-12-08T13:23:00-06:00"
   }
  ],
  "vine_last": "2026-12-15",
