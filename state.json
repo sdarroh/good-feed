@@ -159,7 +159,6 @@
   }
  },
  "batches_done": [
-  "2026-12-09@21",
   "2026-12-10@6",
   "2026-12-10@9",
   "2026-12-10@12",
@@ -188,7 +187,8 @@
   "2026-12-14@9",
   "2026-12-14@12",
   "2026-12-14@15",
-  "2026-12-14@18"
+  "2026-12-14@18",
+  "2026-12-14@21"
  ],
  "pool": {},
  "released_ids": {
@@ -827,10 +827,59 @@
   "e3aac3b288bde050": "2026-12-14",
   "4a5ea719296773af": "2026-12-14",
   "b3dcd87806bd7ff8": "2026-12-14",
-  "1db052330e9dba97": "2026-12-14"
+  "1db052330e9dba97": "2026-12-14",
+  "5d822aa566242a55": "2026-12-14",
+  "71eea0eb7a0f7d98": "2026-12-14",
+  "cec1f48d15154fa0": "2026-12-14"
  },
  "warned": {},
  "feed": [
+  {
+   "id": "5d822aa566242a55",
+   "title": "🎥 Andrew Wommack · Why the Bible Is God’s Greatest Gift #shorts",
+   "link": "https://www.youtube.com/shorts/R3umCi2ibTE",
+   "image": "https://i3.ytimg.com/vi/R3umCi2ibTE/hqdefault.jpg",
+   "video_id": "R3umCi2ibTE",
+   "kind": "video",
+   "source": "Andrew Wommack",
+   "person": "Andrew Wommack",
+   "category": "leaders",
+   "must_see_source": false,
+   "lookback": 90,
+   "html": "<p><iframe src=\"https://www.youtube.com/embed/R3umCi2ibTE\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/R3umCi2ibTE\"><img src=\"https://i3.ytimg.com/vi/R3umCi2ibTE/hqdefault.jpg\" alt=\"\"></a></p><p>John 1 reveals Jesus as the Word made flesh. Through Jesus and the Holy Spirit, Scripture stands as a fountain of truth and a guide to relationship with God. Watch the full video here: 👉 https://l.awmi.net/BattleforTruth26-06 #BibleTruth #JesusChrist #ChristianFaith #Scripture</p>",
+   "posted": "2026-12-14T21:00:00-06:00"
+  },
+  {
+   "id": "71eea0eb7a0f7d98",
+   "title": "🌍 God Reports · A Beautiful Defense: Where East Meets West in the Apologetics of Beauty",
+   "link": "https://www.godreports.com/2026/12/a-beautiful-defense-where-east-meets-west-in-the-apologetics-of-beauty/",
+   "image": "https://www.godreports.com/wp-content/uploads/2026/12/A-Beautiful-Defense-Book-Portrait-350x233.png",
+   "audio": "",
+   "audio_type": "",
+   "kind": "story",
+   "source": "God Reports",
+   "person": "God Reports",
+   "category": "missions",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://www.godreports.com/wp-content/uploads/2026/12/A-Beautiful-Defense-Book-Portrait-350x233.png\" alt=\"\"></p><p>When Patrick Zukeran and I began a book on the apologetics of beauty, integrating Japanese and Western aesthetics, I felt something unique was in the mix. Not only were we bringing together two cultural traditions, but we were exploring how their respective understandings of beauty might illuminate…</p><p><a href=\"https://www.godreports.com/2026/12/a-beautiful-defense-where-east-meets-west-in-the-apologetics-of-beauty/\">Read the full story →</a></p>",
+   "posted": "2026-12-14T20:59:00-06:00"
+  },
+  {
+   "id": "cec1f48d15154fa0",
+   "title": "🎥 Andrew Wommack · You Cannot Do More Than You See Yourself Doing",
+   "link": "https://www.youtube.com/shorts/mL0siw-Qtj0",
+   "image": "https://i2.ytimg.com/vi/mL0siw-Qtj0/hqdefault.jpg",
+   "video_id": "mL0siw-Qtj0",
+   "kind": "video",
+   "source": "Andrew Wommack",
+   "person": "Andrew Wommack",
+   "category": "leaders",
+   "must_see_source": false,
+   "lookback": 90,
+   "html": "<p><iframe src=\"https://www.youtube.com/embed/mL0siw-Qtj0\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/mL0siw-Qtj0\"><img src=\"https://i2.ytimg.com/vi/mL0siw-Qtj0/hqdefault.jpg\" alt=\"\"></a></p><p>What you see yourself doing determines how far you can go. You’ve got to get into the Bible and use your imagination to see yourself doing what the Word says you can do. When you see it on the inside, you’ll start experiencing it on the outside. Learn more on today’s #GospelTruth. Watch here…</p>",
+   "posted": "2026-12-14T20:58:00-06:00"
+  },
   {
    "id": "e1a7e2a2e21e2ed6",
    "title": "🎬 The Babylon Bee · G20 Summit Kicks Off With Heated Debate To Determine If ‘Die Hard’ Is A Christmas Movie",
@@ -3043,47 +3092,6 @@
    "image": "https://sdarroh.github.io/good-feed/cards/memory-recite.png",
    "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/memory-recite.png\" alt=\"\"></p><h2>Ephesians 3:14–21</h2><p>Say it from memory, then scroll down to check.</p><p> </p><p> </p><p> </p><p> </p><p> </p><p> </p><hr><p><strong>↓ Check yourself</strong></p><p>For this reason I bow my knees to the Father of our Lord Jesus Christ, from whom the whole family in heaven and earth is named, that He would grant you, according to the riches of His glory, to be strengthened with might through His Spirit in the inner man, that Christ may dwell in your hearts through faith; that you, being rooted and grounded in love, may be able to comprehend with all the saints what is the width and length and depth and height— to know the love of Christ which passes knowledge; that you may be filled with all the fullness of God.</p><p>Now to Him who is able to do exceedingly abundantly above all that we ask or think, according to the power that works in us, to Him be glory in the church by Christ Jesus to all generations, forever and ever. Amen.</p><p><em>— Ephesians 3:14–21</em></p><p><small>Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved.</small></p>",
    "posted": "2026-12-08T07:31:00-06:00"
-  },
-  {
-   "id": "mem-202612072121-96c70f7c0b43ada2",
-   "kind": "memory",
-   "category": "memory",
-   "person": "Memory",
-   "source": "Memory work",
-   "ref": "Isaiah 55:8–11",
-   "title": "📖 Isaiah 55:8–11",
-   "link": "https://sdarroh.github.io/good-feed/#mem-202612072121-96c70f7c0b43ada2",
-   "image": "https://sdarroh.github.io/good-feed/cards/memory-verse.png",
-   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/memory-verse.png\" alt=\"\"></p><p>“For My thoughts are not your thoughts,<br>Nor are your ways My ways,” says the LORD.<br>“For as the heavens are higher than the earth,<br>So are My ways higher than your ways,<br>And My thoughts than your thoughts.</p><p>“For as the rain comes down, and the snow from heaven,<br>And do not return there,<br>But water the earth,<br>And make it bring forth and bud,<br>That it may give seed to the sower<br>And bread to the eater,<br>So shall My word be that goes forth from My mouth;<br>It shall not return to Me void,<br>But it shall accomplish what I please,<br>And it shall prosper in the thing for which I sent it.</p><p><em>— Isaiah 55:8–11</em></p><p><small>Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved.</small></p>",
-   "posted": "2026-12-07T21:21:00-06:00"
-  },
-  {
-   "id": "6450def982f75c8a",
-   "title": "🎥 Ashley & Carlie Terradez · 🐧❄️ WE MADE IT TO ANTARCTICA!!! 🙌",
-   "link": "https://www.youtube.com/shorts/-Twb1Z61s7w",
-   "image": "https://i2.ytimg.com/vi/-Twb1Z61s7w/hqdefault.jpg",
-   "video_id": "-Twb1Z61s7w",
-   "kind": "video",
-   "source": "Ashley & Carlie Terradez",
-   "person": "Terradez",
-   "category": "leaders",
-   "must_see_source": false,
-   "lookback": 90,
-   "html": "<p><iframe src=\"https://www.youtube.com/embed/-Twb1Z61s7w\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/-Twb1Z61s7w\"><img src=\"https://i2.ytimg.com/vi/-Twb1Z61s7w/hqdefault.jpg\" alt=\"\"></a></p><p>After THREE days of traveling, multiple flights, an unexpected turnaround, and a whole lot of anticipation, we&#x27;ve finally set foot on the coldest continent on Earth! That&#x27;s officially SEVEN continents in 2026 for us! 🌎🎉 What an incredible privilege to explore another spectacular part of God&#x27;s…</p>",
-   "posted": "2026-12-07T21:20:00-06:00"
-  },
-  {
-   "id": "mem-202612072121-d48f9d5c8879d956",
-   "kind": "memory",
-   "category": "memory",
-   "person": "Memory",
-   "source": "Memory work",
-   "ref": "Psalm 103:1–6",
-   "title": "✏️ Fill in the blanks · Psalm 103:1–6",
-   "link": "https://sdarroh.github.io/good-feed/#mem-202612072121-d48f9d5c8879d956",
-   "image": "https://sdarroh.github.io/good-feed/cards/memory-blanks.png",
-   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/memory-blanks.png\" alt=\"\"></p><p>Bless the LORD, O my soul;<br>And all that is within me, bless His holy name!<br>_____ the LORD, O my soul,<br>And ______ not all His benefits:<br>Who ________ all your iniquities,<br>Who heals all your ________,<br>Who redeems your life from destruction,<br>Who ______ you with lovingkindness and tender mercies,<br>Who _________ your _____ with _____ ______,<br>So that your _____ is _______ like the eagle’s.<br>The LORD executes _____________<br>And justice for all who are oppressed.</p><p><em>— Psalm 103:1–6</em></p><p> </p><p> </p><p> </p><p> </p><p> </p><p> </p><hr><p><strong>↓ Check yourself</strong></p><p>Bless the LORD, O my soul;<br>And all that is within me, bless His holy name!<br>Bless the LORD, O my soul,<br>And forget not all His benefits:<br>Who forgives all your iniquities,<br>Who heals all your diseases,<br>Who redeems your life from destruction,<br>Who crowns you with lovingkindness and tender mercies,<br>Who satisfies your mouth with good things,<br>So that your youth is renewed like the eagle’s.<br>The LORD executes righteousness<br>And justice for all who are oppressed.</p><p><em>— Psalm 103:1–6</em></p><p><small>Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved.</small></p>",
-   "posted": "2026-12-07T21:19:00-06:00"
   }
  ],
  "vine_last": "2026-12-14",
