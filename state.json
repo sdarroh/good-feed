@@ -159,7 +159,6 @@
   }
  },
  "batches_done": [
-  "2026-12-10@9",
   "2026-12-10@12",
   "2026-12-10@15",
   "2026-12-10@18",
@@ -188,7 +187,8 @@
   "2026-12-14@15",
   "2026-12-14@18",
   "2026-12-14@21",
-  "2026-12-15@6"
+  "2026-12-15@6",
+  "2026-12-15@9"
  ],
  "pool": {},
  "released_ids": {
@@ -838,10 +838,27 @@
   "b84d7856df03036a": "2026-12-15",
   "e4b445c3f133ccb6": "2026-12-15",
   "b0abacaa36223d70": "2026-12-15",
-  "f1b376b0274a09a1": "2026-12-15"
+  "f1b376b0274a09a1": "2026-12-15",
+  "4b2112ac559db909": "2026-12-15"
  },
  "warned": {},
  "feed": [
+  {
+   "id": "4b2112ac559db909",
+   "title": "🌍 Free Burma Rangers · 2026 Cost of Relief: Giving Help, Hope, and Love",
+   "link": "https://www.freeburmarangers.org/post/2026-cost-of-relief-report",
+   "image": "https://static.wixstatic.com/media/71a78c_269b9ee5c0484db58efbfa353fb6c3c6~mv2.avif/v1/fit/w_640,h_403,al_c,q_80/file.png",
+   "audio": "",
+   "audio_type": "",
+   "kind": "story",
+   "source": "Free Burma Rangers",
+   "person": "Free Burma Rangers",
+   "category": "missions",
+   "must_see_source": false,
+   "lookback": 60,
+   "html": "<p><img src=\"https://static.wixstatic.com/media/71a78c_269b9ee5c0484db58efbfa353fb6c3c6~mv2.avif/v1/fit/w_640,h_403,al_c,q_80/file.png\" alt=\"\"></p><p>The Free Burma Rangers hosting a Good Life Club. Thank you so much for your prayers, love, and support - it is a blessing to everyone we help. Some of you have asked us what the needs are and what it costs to meet those needs, so each year we share a breakdown of some of these costs for you to see.…</p><p><a href=\"https://www.freeburmarangers.org/post/2026-cost-of-relief-report\">Read the full story →</a></p>",
+   "posted": "2026-12-15T09:54:00-06:00"
+  },
   {
    "id": "vine-2026-12-15",
    "kind": "devotional",
@@ -3089,25 +3106,10 @@
    "image": "https://sdarroh.github.io/good-feed/cards/memory-recite.png",
    "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/memory-recite.png\" alt=\"\"></p><h2>2 Corinthians 9:6–15</h2><p>Say it from memory, then scroll down to check.</p><p> </p><p> </p><p> </p><p> </p><p> </p><p> </p><hr><p><strong>↓ Check yourself</strong></p><p>But this I say: He who sows sparingly will also reap sparingly, and he who sows bountifully will also reap bountifully. So let each one give as he purposes in his heart, not grudgingly or of necessity; for God loves a cheerful giver. And God is able to make all grace abound toward you, that you, always having all sufficiency in all things, may have an abundance for every good work. As it is written:<br>“He has dispersed abroad,<br>He has given to the poor;<br>His righteousness endures forever.”<br>Now may He who supplies seed to the sower, and bread for food, supply and multiply the seed you have sown and increase the fruits of your righteousness, while you are enriched in everything for all liberality, which causes thanksgiving through us to God. For the administration of this service not only supplies the needs of the saints, but also is abounding through many thanksgivings to God, while, through the proof of this ministry, they glorify God for the obedience of your confession to the gospel of Christ, and for your liberal sharing with them and all men, and by their prayer for you, who long for you because of the exceeding grace of God in you. Thanks be to God for His indescribable gift!</p><p><em>— 2 Corinthians 9:6–15</em></p><p><small>Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved.</small></p>",
    "posted": "2026-12-08T09:24:00-06:00"
-  },
-  {
-   "id": "71943726b5f5e73d",
-   "title": "🎥 Vlad Savchuk · The danger of distraction.",
-   "link": "https://www.youtube.com/shorts/SU4x4jJCkx0",
-   "image": "https://i4.ytimg.com/vi/SU4x4jJCkx0/hqdefault.jpg",
-   "video_id": "SU4x4jJCkx0",
-   "kind": "video",
-   "source": "Vlad Savchuk",
-   "person": "Vlad Savchuk",
-   "category": "leaders",
-   "must_see_source": false,
-   "lookback": 90,
-   "html": "<p><iframe src=\"https://www.youtube.com/embed/SU4x4jJCkx0\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/SU4x4jJCkx0\"><img src=\"https://i4.ytimg.com/vi/SU4x4jJCkx0/hqdefault.jpg\" alt=\"\"></a></p><p>The danger of distraction. ____________ Subscribe to my YouTube channels: https://youtube.com/@vladhungrygen?si=nPd7k9k7U6qQp0bK https://youtube.com/@vladsguidedprayer?si=eVM_p6Ed4q6S6tdv https://youtube.com/@vladsavchukespanol?si=Vdpb-bJ4t4-5HgpW…</p>",
-   "posted": "2026-12-08T09:23:00-06:00"
   }
  ],
  "vine_last": "2026-12-15",
- "last_memory_ref": "Psalm 103:1–6",
+ "last_memory_ref": "Psalm 91",
  "votd_last": "2026-12-15",
  "spurgeon_last": "2026-12-01"
 }
