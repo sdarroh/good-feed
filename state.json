@@ -159,7 +159,6 @@
   }
  },
  "batches_done": [
-  "2026-12-10@12",
   "2026-12-10@15",
   "2026-12-10@18",
   "2026-12-10@21",
@@ -188,9 +187,29 @@
   "2026-12-14@18",
   "2026-12-14@21",
   "2026-12-15@6",
-  "2026-12-15@9"
+  "2026-12-15@9",
+  "2026-12-15@12"
  ],
- "pool": {},
+ "pool": {
+  "6172b7f5bd350e51": {
+   "id": "6172b7f5bd350e51",
+   "title": "Man Has Sneaking Suspicion That Mariah Carey Wants More For Christmas Than Just Him",
+   "link": "https://babylonbee.com/news/man-has-sneaking-suspicion-that-mariah-carey-wants-more-for-christmas-than-just-him/",
+   "published": "Tue, 15 Dec 2026 13:12:12 -0500",
+   "summary": "<img src=\"https://media.babylonbee.com/articles/6b21828e645866b21828e64587.jpg\" width=\"400\" style=\"width: 100%; max-width: 400px;\"><p>OMAHA, NE — Despite repeated lyrical assurances from Mariah Carey, local man Alan Barnes remained unconvinced that he's all she actually wants for Christmas.</p>",
+   "image": "https://media.babylonbee.com/articles/6b21828e645866b21828e64587.jpg",
+   "audio": "",
+   "audio_type": "",
+   "duration": "",
+   "kind": "story",
+   "source": "The Babylon Bee",
+   "person": "The Babylon Bee",
+   "category": "entertainment",
+   "must_see_source": false,
+   "lookback": 14,
+   "seen": "2026-12-15T13:48:00-06:00"
+  }
+ },
  "released_ids": {
   "f56ba10a4f2c5064": "2026-11-16",
   "8110d09784ba1028": "2026-11-16",
@@ -839,10 +858,73 @@
   "e4b445c3f133ccb6": "2026-12-15",
   "b0abacaa36223d70": "2026-12-15",
   "f1b376b0274a09a1": "2026-12-15",
-  "4b2112ac559db909": "2026-12-15"
+  "4b2112ac559db909": "2026-12-15",
+  "0b2c35e19eae838f": "2026-12-15",
+  "445a68eaeda63ccb": "2026-12-15",
+  "226eeacf32c947de": "2026-12-15"
  },
  "warned": {},
  "feed": [
+  {
+   "id": "0b2c35e19eae838f",
+   "title": "🎥 Ashley & Carlie Terradez · 💰 Let's talk INVESTING! Today at 1pm MT 🔴",
+   "link": "https://www.youtube.com/shorts/c-Yv48tTP88",
+   "image": "https://i4.ytimg.com/vi/c-Yv48tTP88/hqdefault.jpg",
+   "video_id": "c-Yv48tTP88",
+   "kind": "video",
+   "source": "Ashley & Carlie Terradez",
+   "person": "Terradez",
+   "category": "leaders",
+   "must_see_source": false,
+   "lookback": 90,
+   "html": "<p><iframe src=\"https://www.youtube.com/embed/c-Yv48tTP88\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/c-Yv48tTP88\"><img src=\"https://i4.ytimg.com/vi/c-Yv48tTP88/hqdefault.jpg\" alt=\"\"></a></p><p>Join Ashley Terradez LIVE today at 1 PM Mountain Time for another episode of Kingdom Profits! Whether you&#x27;re an experienced investor or have no idea where to start, Ashley will be sharing practical teaching, answering your questions, and praying for you! 🙌 📺 Tune in LIVE on YouTube and Facebook at…</p>",
+   "posted": "2026-12-15T13:48:00-06:00"
+  },
+  {
+   "id": "445a68eaeda63ccb",
+   "title": "🎬 The Babylon Bee · Pope Leo Puts $400 On Notre Dame To Win College Football Playoffs",
+   "link": "https://babylonbee.com/news/pope-leo-puts-400-on-notre-dame-to-win-college-football-playoffs/",
+   "image": "https://media.babylonbee.com/articles/6b219360a90466b219360a9047.jpg",
+   "audio": "",
+   "audio_type": "",
+   "kind": "story",
+   "source": "The Babylon Bee",
+   "person": "The Babylon Bee",
+   "category": "entertainment",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b219360a90466b219360a9047.jpg\" alt=\"\"></p><p>VATICAN CITY — After several days of prayerful discernment, Pope Leo XIV announced today that he had put $400 on Notre Dame to win the College Football Playoffs.</p><p><a href=\"https://babylonbee.com/news/pope-leo-puts-400-on-notre-dame-to-win-college-football-playoffs/\">Read the full story →</a></p>",
+   "posted": "2026-12-15T13:47:00-06:00"
+  },
+  {
+   "id": "mem-202612151348-b40f8bff82cd3d8e",
+   "kind": "memory",
+   "category": "memory",
+   "person": "Memory",
+   "source": "Memory work",
+   "ref": "Deuteronomy 28:2–8",
+   "title": "🗣️ Recite · Deuteronomy 28:2–8",
+   "link": "https://sdarroh.github.io/good-feed/#mem-202612151348-b40f8bff82cd3d8e",
+   "image": "https://sdarroh.github.io/good-feed/cards/memory-recite.png",
+   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/memory-recite.png\" alt=\"\"></p><h2>Deuteronomy 28:2–8</h2><p>Say it from memory, then scroll down to check.</p><p> </p><p> </p><p> </p><p> </p><p> </p><p> </p><hr><p><strong>↓ Check yourself</strong></p><p>And all these blessings shall come upon you and overtake you, because you obey the voice of the LORD your God:<br>“Blessed shall you be in the city, and blessed shall you be in the country.<br>“Blessed shall be the fruit of your body, the produce of your ground and the increase of your herds, the increase of your cattle and the offspring of your flocks.<br>“Blessed shall be your basket and your kneading bowl.<br>“Blessed shall you be when you come in, and blessed shall you be when you go out.<br>“The LORD will cause your enemies who rise against you to be defeated before your face; they shall come out against you one way and flee before you seven ways.<br>“The LORD will command the blessing on you in your storehouses and in all to which you set your hand, and He will bless you in the land which the LORD your God is giving you.</p><p><em>— Deuteronomy 28:2–8</em></p><p><small>Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved.</small></p>",
+   "posted": "2026-12-15T13:46:00-06:00"
+  },
+  {
+   "id": "226eeacf32c947de",
+   "title": "🎬 The Babylon Bee · Fascism Seizes America As Supreme Court Rules Schools Can Put Up Signs Saying ‘Don’t Murder’",
+   "link": "https://babylonbee.com/news/fascism-seizes-america-as-supreme-court-rules-schools-can-put-up-signs-saying-dont-murder/",
+   "image": "https://media.babylonbee.com/articles/6b217d2576cce6b217d2576ccf.jpg",
+   "audio": "",
+   "audio_type": "",
+   "kind": "story",
+   "source": "The Babylon Bee",
+   "person": "The Babylon Bee",
+   "category": "entertainment",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b217d2576cce6b217d2576ccf.jpg\" alt=\"\"></p><p>WASHINGTON, D.C. — The United States has officially fallen into fascism after the Supreme Court ruled that classrooms may have signs in them that say &quot;Don&#x27;t murder.&quot;</p><p><a href=\"https://babylonbee.com/news/fascism-seizes-america-as-supreme-court-rules-schools-can-put-up-signs-saying-dont-murder/\">Read the full story →</a></p>",
+   "posted": "2026-12-15T13:45:00-06:00"
+  },
   {
    "id": "4b2112ac559db909",
    "title": "🌍 Free Burma Rangers · 2026 Cost of Relief: Giving Help, Hope, and Love",
@@ -3045,71 +3127,10 @@
    "lookback": 90,
    "html": "<p><iframe src=\"https://www.youtube.com/embed/mAMfFn-Tje8\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/mAMfFn-Tje8\"><img src=\"https://i2.ytimg.com/vi/mAMfFn-Tje8/hqdefault.jpg\" alt=\"\"></a></p><p>Thank you to everyone who helped make this possible. ____________ Subscribe to my YouTube channels: https://youtube.com/@vladhungrygen?si=nPd7k9k7U6qQp0bK https://youtube.com/@vladsguidedprayer?si=eVM_p6Ed4q6S6tdv https://youtube.com/@vladsavchukespanol?si=Vdpb-bJ4t4-5HgpW…</p>",
    "posted": "2026-12-08T13:23:00-06:00"
-  },
-  {
-   "id": "be0c4352f93c80e0",
-   "title": "🎬 The Babylon Bee · Eve Tells Adam She’s Got A Headache And Doesn’t Feel Like Multiplying And Filling The Earth Right Now",
-   "link": "https://babylonbee.com/news/eve-tells-adam-shes-got-a-headache-and-doesnt-feel-like-multiplying-and-filling-the-earth-right-now/",
-   "image": "https://media.babylonbee.com/articles/6b184924c60e56b184924c60e6.jpg",
-   "audio": "",
-   "audio_type": "",
-   "kind": "story",
-   "source": "The Babylon Bee",
-   "person": "The Babylon Bee",
-   "category": "entertainment",
-   "must_see_source": false,
-   "lookback": 14,
-   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b184924c60e56b184924c60e6.jpg\" alt=\"\"></p><p>EDEN — Eve informed her husband Adam this morning that she had a headache and just didn&#x27;t feel up for multiplying and filling the earth tonight.</p><p><a href=\"https://babylonbee.com/news/eve-tells-adam-shes-got-a-headache-and-doesnt-feel-like-multiplying-and-filling-the-earth-right-now/\">Read the full story →</a></p>",
-   "posted": "2026-12-08T13:22:00-06:00"
-  },
-  {
-   "id": "5344ccd1a060923e",
-   "title": "☀️ Crosswalk · Beloved Teacher’s Retirement Leads to an Emotional Reunion With 176 Former Students",
-   "link": "https://www.crosswalk.com/headlines/topics/positive-stories/retired-teacher-reconnects-with-176-former-students.html",
-   "image": "https://media.swncdn.com/via/images/cms-admin/2026/12/08/105336/105336-godupdate-article-images---2026-12-08t123238_source_file.png",
-   "audio": "",
-   "audio_type": "",
-   "kind": "story",
-   "source": "Crosswalk",
-   "person": "Crosswalk",
-   "category": "news",
-   "must_see_source": false,
-   "lookback": 14,
-   "html": "<p><img src=\"https://media.swncdn.com/via/images/cms-admin/2026/12/08/105336/105336-godupdate-article-images---2026-12-08t123238_source_file.png\" alt=\"\"></p><p>More than 22 years after retiring, a kindergarten teacher discovered a collection of old class photographs and student assignments in her attic. She set out to reconnect with her former students, finding 176 of them and reminding them just how deeply a caring teacher can impact a child&#x27;s life.</p><p><a href=\"https://www.crosswalk.com/headlines/topics/positive-stories/retired-teacher-reconnects-with-176-former-students.html\">Read the full story →</a></p>",
-   "posted": "2026-12-08T13:21:00-06:00"
-  },
-  {
-   "id": "eede384fac0471ce",
-   "title": "🎬 The Babylon Bee · Having Accomplished Nothing, Woman Asks For Promotion",
-   "link": "https://babylonbee.com/news/having-accomplished-nothing-woman-asks-for-promotion/",
-   "image": "https://media.babylonbee.com/articles/6b183ab5bbec06b183ab5bbec1.jpg",
-   "audio": "",
-   "audio_type": "",
-   "kind": "story",
-   "source": "The Babylon Bee",
-   "person": "The Babylon Bee",
-   "category": "entertainment",
-   "must_see_source": false,
-   "lookback": 14,
-   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b183ab5bbec06b183ab5bbec1.jpg\" alt=\"\"></p><p>WASHINGTON, D.C. — After accomplishing nothing whatsoever in her current role, a local woman asked for a massive promotion.</p><p><a href=\"https://babylonbee.com/news/having-accomplished-nothing-woman-asks-for-promotion/\">Read the full story →</a></p>",
-   "posted": "2026-12-08T13:20:00-06:00"
-  },
-  {
-   "id": "mem-202612080924-522f6598b4178072",
-   "kind": "memory",
-   "category": "memory",
-   "person": "Memory",
-   "source": "Memory work",
-   "ref": "2 Corinthians 9:6–15",
-   "title": "🗣️ Recite · 2 Corinthians 9:6–15",
-   "link": "https://sdarroh.github.io/good-feed/#mem-202612080924-522f6598b4178072",
-   "image": "https://sdarroh.github.io/good-feed/cards/memory-recite.png",
-   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/memory-recite.png\" alt=\"\"></p><h2>2 Corinthians 9:6–15</h2><p>Say it from memory, then scroll down to check.</p><p> </p><p> </p><p> </p><p> </p><p> </p><p> </p><hr><p><strong>↓ Check yourself</strong></p><p>But this I say: He who sows sparingly will also reap sparingly, and he who sows bountifully will also reap bountifully. So let each one give as he purposes in his heart, not grudgingly or of necessity; for God loves a cheerful giver. And God is able to make all grace abound toward you, that you, always having all sufficiency in all things, may have an abundance for every good work. As it is written:<br>“He has dispersed abroad,<br>He has given to the poor;<br>His righteousness endures forever.”<br>Now may He who supplies seed to the sower, and bread for food, supply and multiply the seed you have sown and increase the fruits of your righteousness, while you are enriched in everything for all liberality, which causes thanksgiving through us to God. For the administration of this service not only supplies the needs of the saints, but also is abounding through many thanksgivings to God, while, through the proof of this ministry, they glorify God for the obedience of your confession to the gospel of Christ, and for your liberal sharing with them and all men, and by their prayer for you, who long for you because of the exceeding grace of God in you. Thanks be to God for His indescribable gift!</p><p><em>— 2 Corinthians 9:6–15</em></p><p><small>Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved.</small></p>",
-   "posted": "2026-12-08T09:24:00-06:00"
   }
  ],
  "vine_last": "2026-12-15",
- "last_memory_ref": "Psalm 91",
+ "last_memory_ref": "Deuteronomy 28:2–8",
  "votd_last": "2026-12-15",
  "spurgeon_last": "2026-12-01"
 }
