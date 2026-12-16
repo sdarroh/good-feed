@@ -3,7 +3,7 @@
   "pod:search:The Gospel Truth Andrew Wommack": {
    "url": "https://www.spreaker.com/show/3271115/episodes/feed",
    "name": "The Gospel Truth",
-   "at": "2026-11-16T18:29:45.105087+00:00"
+   "at": "2026-12-16T19:01:40.220700+00:00"
   },
   "pod:1809382794": {
    "url": "https://api.substack.com/feed/podcast/1999888.rss",
@@ -13,12 +13,12 @@
   "pod:search:The Jamie & Donna Winship Podcast": {
    "url": "https://feeds.transistor.fm/jamiedonnawinshippodcast-identityexchange",
    "name": "The Jamie & Donna Winship Podcast",
-   "at": "2026-11-16T18:29:48.732393+00:00"
+   "at": "2026-12-16T19:01:45.269920+00:00"
   },
   "pod:1846952999": {
    "url": "https://feeds.captivate.fm/t-time-podcast/",
    "name": "T-Time with Ashley and Carlie Terradez",
-   "at": "2026-11-16T18:29:49.421513+00:00"
+   "at": "2026-12-16T19:01:45.800919+00:00"
   },
   "web:https://www.klove.com/faith/news/god-stories": {
    "mode": "page",
@@ -159,7 +159,6 @@
   }
  },
  "batches_done": [
-  "2026-12-11@12",
   "2026-12-11@15",
   "2026-12-11@18",
   "2026-12-11@21",
@@ -188,16 +187,17 @@
   "2026-12-15@18",
   "2026-12-15@21",
   "2026-12-16@6",
-  "2026-12-16@9"
+  "2026-12-16@9",
+  "2026-12-16@12"
  ],
  "pool": {
-  "e4ca29978f8e89ca": {
-   "id": "e4ca29978f8e89ca",
-   "title": "All-Female L.A. Mayor’s Office Reverses City's Climate Change Policies Because They Are Cold",
-   "link": "https://babylonbee.com/news/all-female-la-mayors-office-reverses-citys-climate-change-policies-because-they-are-cold/",
-   "published": "Tue, 15 Dec 2026 17:02:30 -0500",
-   "summary": "<img src=\"https://media.babylonbee.com/articles/6b21b8d514fc26b21b8d514fc3.jpg\" width=\"400\" style=\"width: 100%; max-width: 400px;\"><p>LOS ANGELES, CA — The historic new leadership team at City Hall was already making waves this week, as the all-female L.A. Mayor's Office announced it was reversing all current climate change policies because they were cold.</p>",
-   "image": "https://media.babylonbee.com/articles/6b21b8d514fc26b21b8d514fc3.jpg",
+  "658cced4cd2194af": {
+   "id": "658cced4cd2194af",
+   "title": "Man Makes Sure No One Else Can Hear Him Before Ordering His Favorite Smoothie A 'Razzle Dazzle Sparkleberry Super Rainbow Mouth Blast'",
+   "link": "https://babylonbee.com/news/man-makes-sure-no-one-else-can-hear-him-before-ordering-his-favorite-smoothie-a-razzle-dazzle-sparkleberry-super-rainbow-mouth-blast/",
+   "published": "Wed, 16 Dec 2026 13:06:17 -0500",
+   "summary": "<img src=\"https://media.babylonbee.com/articles/6b22cfdf1dbaf6b22cfdf1dbb0.jpg\" width=\"400\" style=\"width: 100%; max-width: 400px;\"><p>CARLSBAD, CA — Local man Brett Miller checked to make sure no one was within earshot before leaning over the counter at a smoothie joint and whispering an order for his favorite smoothie, a Razzle Dazzle Sparkleberry Super Rainbow Mouth Blast.</p>",
+   "image": "https://media.babylonbee.com/articles/6b22cfdf1dbaf6b22cfdf1dbb0.jpg",
    "audio": "",
    "audio_type": "",
    "duration": "",
@@ -207,7 +207,25 @@
    "category": "entertainment",
    "must_see_source": false,
    "lookback": 14,
-   "seen": "2026-12-15T19:29:00-06:00"
+   "seen": "2026-12-16T13:01:00-06:00"
+  },
+  "b381769d7d815e39": {
+   "id": "b381769d7d815e39",
+   "title": "'Do Not Fear The Subway,' Says Governor Hochul At Subway Press Conference Dressed In Fallout Power Armor",
+   "link": "https://babylonbee.com/news/do-not-fear-the-subway-says-governor-hochul-at-subway-press-conference-dressed-in-fallout-power-armor/",
+   "published": "Wed, 16 Dec 2026 11:57:21 -0500",
+   "summary": "<img src=\"https://media.babylonbee.com/articles/6b22c09b351ca6b22c09b351cb.jpg\" width=\"400\" style=\"width: 100%; max-width: 400px;\"><p>NEW YORK, NY — At a press conference touting the safety of the state's subway system, Governor Kathy Hochul told her fellow New Yorkers not to fear the subway while dressed in a full suit of Fallout power armor.</p>",
+   "image": "https://media.babylonbee.com/articles/6b22c09b351ca6b22c09b351cb.jpg",
+   "audio": "",
+   "audio_type": "",
+   "duration": "",
+   "kind": "story",
+   "source": "The Babylon Bee",
+   "person": "The Babylon Bee",
+   "category": "entertainment",
+   "must_see_source": false,
+   "lookback": 14,
+   "seen": "2026-12-16T13:01:00-06:00"
   }
  },
  "released_ids": {
@@ -874,10 +892,90 @@
   "f735837ce91c45d5": "2026-12-16",
   "f44db6422ce47568": "2026-12-16",
   "341fa97b5f66fa26": "2026-12-16",
-  "78d950be92b6efd2": "2026-12-16"
+  "78d950be92b6efd2": "2026-12-16",
+  "1d0ec1ad9184dad3": "2026-12-16",
+  "a33f5ecd4beec994": "2026-12-16",
+  "0fb06c3a45b2d107": "2026-12-16",
+  "e4ca29978f8e89ca": "2026-12-16"
  },
  "warned": {},
  "feed": [
+  {
+   "id": "1d0ec1ad9184dad3",
+   "title": "☀️ Crosswalk · A Theft Nearly Derails This Teen’s Hard Work, but His Community Refuses to Let That Happen",
+   "link": "https://www.crosswalk.com/headlines/topics/positive-stories/community-helps-teen-after-lawn-equipment-stolen.html",
+   "image": "https://media.swncdn.com/via/images/cms-admin/2026/12/16/110108/110108-godupdate-article-images---2026-12-16t103954_source_file.png",
+   "audio": "",
+   "audio_type": "",
+   "kind": "story",
+   "source": "Crosswalk",
+   "person": "Crosswalk",
+   "category": "news",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://media.swncdn.com/via/images/cms-admin/2026/12/16/110108/110108-godupdate-article-images---2026-12-16t103954_source_file.png\" alt=\"\"></p><p>Fourteen-year-old Sonny Gallardo had worked hard to build his own lawn care business when thieves stole approximately $20,000 worth of equipment. But his community refused to let his dream disappear, raising nearly $40,000 and inspiring the grateful teenager to give back to others.</p><p><a href=\"https://www.crosswalk.com/headlines/topics/positive-stories/community-helps-teen-after-lawn-equipment-stolen.html\">Read the full story →</a></p>",
+   "posted": "2026-12-16T13:01:00-06:00"
+  },
+  {
+   "id": "a33f5ecd4beec994",
+   "title": "🎬 The Babylon Bee · ‘You’re Off To A Terrible Start And Should Give Up’ Says New, More Realistic Fitness App",
+   "link": "https://babylonbee.com/news/youre-off-to-a-terrible-start-and-should-give-up-says-new-more-realistic-fitness-app/",
+   "image": "https://media.babylonbee.com/articles/6b22c610a7b406b22c610a7b41.jpg",
+   "audio": "",
+   "audio_type": "",
+   "kind": "story",
+   "source": "The Babylon Bee",
+   "person": "The Babylon Bee",
+   "category": "entertainment",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b22c610a7b406b22c610a7b41.jpg\" alt=\"\"></p><p>SILICON VALLEY, CA — Tech developers unveiled a new fitness app Tuesday designed to replace positive motivation with brutal, realistic feedback.</p><p><a href=\"https://babylonbee.com/news/youre-off-to-a-terrible-start-and-should-give-up-says-new-more-realistic-fitness-app/\">Read the full story →</a></p>",
+   "posted": "2026-12-16T13:00:00-06:00"
+  },
+  {
+   "id": "0fb06c3a45b2d107",
+   "title": "🎥 Ashley & Carlie Terradez · Fear will paralyze you, but faith will move you! 🙌",
+   "link": "https://www.youtube.com/shorts/j7B_ZXPyXUE",
+   "image": "https://i3.ytimg.com/vi/j7B_ZXPyXUE/hqdefault.jpg",
+   "video_id": "j7B_ZXPyXUE",
+   "kind": "video",
+   "source": "Ashley & Carlie Terradez",
+   "person": "Terradez",
+   "category": "leaders",
+   "must_see_source": false,
+   "lookback": 90,
+   "html": "<p><iframe src=\"https://www.youtube.com/embed/j7B_ZXPyXUE\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/j7B_ZXPyXUE\"><img src=\"https://i3.ytimg.com/vi/j7B_ZXPyXUE/hqdefault.jpg\" alt=\"\"></a></p><p>We can&#x27;t always control what&#x27;s happening around us, but we can control what we allow into our hearts. The more we focus on the darkness in the world, the more we magnify it in our own lives. Being tempted to fear doesn&#x27;t mean you&#x27;ve failed. It&#x27;s what you choose to focus on in those moments that…</p>",
+   "posted": "2026-12-16T12:59:00-06:00"
+  },
+  {
+   "id": "e4ca29978f8e89ca",
+   "title": "🎬 The Babylon Bee · All-Female L.A. Mayor’s Office Reverses City's Climate Change Policies Because They Are Cold",
+   "link": "https://babylonbee.com/news/all-female-la-mayors-office-reverses-citys-climate-change-policies-because-they-are-cold/",
+   "image": "https://media.babylonbee.com/articles/6b21b8d514fc26b21b8d514fc3.jpg",
+   "audio": "",
+   "audio_type": "",
+   "kind": "story",
+   "source": "The Babylon Bee",
+   "person": "The Babylon Bee",
+   "category": "entertainment",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b21b8d514fc26b21b8d514fc3.jpg\" alt=\"\"></p><p>LOS ANGELES, CA — The historic new leadership team at City Hall was already making waves this week, as the all-female L.A. Mayor&#x27;s Office announced it was reversing all current climate change policies because they were cold.</p><p><a href=\"https://babylonbee.com/news/all-female-la-mayors-office-reverses-citys-climate-change-policies-because-they-are-cold/\">Read the full story →</a></p>",
+   "posted": "2026-12-16T12:58:00-06:00"
+  },
+  {
+   "id": "mem-202612161301-7694acd4aedeea0e",
+   "kind": "memory",
+   "category": "memory",
+   "person": "Memory",
+   "source": "Memory work",
+   "ref": "Isaiah 54:9–10",
+   "title": "📖 Isaiah 54:9–10",
+   "link": "https://sdarroh.github.io/good-feed/#mem-202612161301-7694acd4aedeea0e",
+   "image": "https://sdarroh.github.io/good-feed/cards/memory-verse.png",
+   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/memory-verse.png\" alt=\"\"></p><p>“For this is like the waters of Noah to Me;<br>For as I have sworn<br>That the waters of Noah would no longer cover the earth,<br>So have I sworn<br>That I would not be angry with you, nor rebuke you.<br>For the mountains shall depart<br>And the hills be removed,<br>But My kindness shall not depart from you,<br>Nor shall My covenant of peace be removed,”<br>Says the LORD, who has mercy on you.</p><p><em>— Isaiah 54:9–10</em></p><p><small>Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved.</small></p>",
+   "posted": "2026-12-16T12:57:00-06:00"
+  },
   {
    "id": "vine-2026-12-16",
    "kind": "devotional",
@@ -3074,79 +3172,10 @@
    "lookback": 14,
    "html": "<p><img src=\"https://media.babylonbee.com/articles/6b198a3609a4d6b198a3609a4e.jpg\" alt=\"\"></p><p>SILICON VALLEY, CA — A group of environmental experts issued a report Tuesday warning that as artificial intelligence data centers expand, they could soon use more water than your wife does in a single shower.</p><p><a href=\"https://babylonbee.com/news/experts-warn-massive-new-data-centers-will-use-almost-as-much-water-as-one-of-wifes-showers/\">Read the full story →</a></p>",
    "posted": "2026-12-09T13:25:00-06:00"
-  },
-  {
-   "id": "mem-202612091001-2ad79e8def53aabf",
-   "kind": "memory",
-   "category": "memory",
-   "person": "Memory",
-   "source": "Memory work",
-   "ref": "Psalm 91",
-   "title": "📖 Psalm 91",
-   "link": "https://sdarroh.github.io/good-feed/#mem-202612091001-2ad79e8def53aabf",
-   "image": "https://sdarroh.github.io/good-feed/cards/memory-verse.png",
-   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/memory-verse.png\" alt=\"\"></p><p>He who dwells in the secret place of the Most High<br>Shall abide under the shadow of the Almighty.<br>I will say of the LORD, “He is my refuge and my fortress;<br>My God, in Him I will trust.”</p><p>Surely He shall deliver you from the snare of the fowler<br>And from the perilous pestilence.<br>He shall cover you with His feathers,<br>And under His wings you shall take refuge;<br>His truth shall be your shield and buckler.<br>You shall not be afraid of the terror by night,<br>Nor of the arrow that flies by day,<br>Nor of the pestilence that walks in darkness,<br>Nor of the destruction that lays waste at noonday.<br>A thousand may fall at your side,<br>And ten thousand at your right hand;<br>But it shall not come near you.<br>Only with your eyes shall you look,<br>And see the reward of the wicked.</p><p>Because you have made the LORD, who is my refuge,<br>Even the Most High, your dwelling place,<br>No evil shall befall you,<br>Nor shall any plague come near your dwelling;<br>For He shall give His angels charge over you,<br>To keep you in all your ways.<br>In their hands they shall bear you up,<br>Lest you dash your foot against a stone.<br>You shall tread upon the lion and the cobra,<br>The young lion and the serpent you shall trample underfoot.</p><p>“Because he has set his love upon Me, therefore I will deliver him;<br>I will set him on high, because he has known My name.<br>He shall call upon Me, and I will answer him;<br>I will be with him in trouble;<br>I will deliver him and honor him.<br>With long life I will satisfy him,<br>And show him My salvation.”</p><p><em>— Psalm 91</em></p><p><small>Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved.</small></p>",
-   "posted": "2026-12-09T10:01:00-06:00"
-  },
-  {
-   "id": "1c09fcf967252def",
-   "title": "☀️ Crosswalk · Family Facing 3-Year-Old’s Medical Crisis Gets 6 Months of Mortgage Payments From Secret Santa",
-   "link": "https://www.crosswalk.com/headlines/topics/positive-stories/secret-santa-pays-family-mortgage-son-cancer-battle.html",
-   "image": "https://media.swncdn.com/via/images/cms-admin/2026/12/09/105897/105897-godupdate-article-images---2026-12-09t085620_source_file.png",
-   "audio": "",
-   "audio_type": "",
-   "kind": "story",
-   "source": "Crosswalk",
-   "person": "Crosswalk",
-   "category": "news",
-   "must_see_source": false,
-   "lookback": 14,
-   "html": "<p><img src=\"https://media.swncdn.com/via/images/cms-admin/2026/12/09/105897/105897-godupdate-article-images---2026-12-09t085620_source_file.png\" alt=\"\"></p><p>While navigating their 3-year-old son’s cancer diagnosis and frequent trips to the hospital, an Idaho family received an unexpected Christmas blessing. An anonymous Secret Santa surprised them with $2,000 in gas cards and more than $8,000 in mortgage payments, easing their financial burdens during…</p><p><a href=\"https://www.crosswalk.com/headlines/topics/positive-stories/secret-santa-pays-family-mortgage-son-cancer-battle.html\">Read the full story →</a></p>",
-   "posted": "2026-12-09T10:00:00-06:00"
-  },
-  {
-   "id": "vine-2026-12-09",
-   "kind": "devotional",
-   "category": "devotional",
-   "person": "The True Vine",
-   "source": "The True Vine",
-   "title": "🌿 The True Vine · Day 9: Except Ye Abide",
-   "link": "https://media.sabda.org/alkitab-12/ccel/m/murray/true_vin/vine12.htm",
-   "image": "https://sdarroh.github.io/good-feed/cards/vine-09.png",
-   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/vine-09.png\" alt=\"\"></p>\n<p><em>As the Branch Cannot Bear Fruit of Itself, Except It Abide In the Vine; No More Can Ye, Except Ye Abide in Me</em>--John 15:4 <br> <br> We know the meaning of the word <em>except.</em> It expresses some indispensable condition, some inevitable law. \"The branch cannot bear fruit of itself, <em>except</em> it abide in the vine. No more can ye, except ye abide in me.\" There is but one way for the branch to bear fruit, there is no other possibility, it must abide in unbroken communion with the vine. Not of itself, but only of the vine, does the fruit come. Christ had already said: \"Abide in me\"; in nature the branch teaches us the lesson so clearly; it is such a wonderful privilege to be called and allowed to abide in the heavenly Vine; one might have thought it needless to add these words of warning. But no--Christ knows so well what a renunciation of self is implied in this: \"Abide in me\"; how strong and universal the tendency would be to seek to bear fruit by our own efforts; how difficult it would be to get us to believe that actual, continuous abiding in Him is an absolute necessity! He insists upon the truth: <em>Not of itself</em> can the branch bear fruit; <em>except it abide,</em> it cannot bear fruit. \"No more can ye, <em>except ye abide in me.\"</em><br> But must this be taken literally? Must I, as exclusively, and manifestly, and unceasingly, and absolutely, as the branch abides in the vine, be equally given up to find my whole life in Christ alone? I must indeed. The <em>except ye abide</em> is as universal as the <em>except it abide.</em> The <em>no more can ye</em> admits of no exception or modification. If I am to be a true branch, if I am to bear fruit, if I am to be what Christ as Vine wants me to be, my whole existence must be as exclusively devoted to abiding in Him, as that of the natural branch is to abiding in its vine.<br> Let me learn the lesson. Abiding is to be an act of the will and the whole heart. Just as there are degrees in seeking and serving God, \"not with a perfect heart,\" or \"with the whole heart,\" so there may be degrees in abiding. In regeneration the divine life enters us, but does not all at once master and fill our whole being. This comes as matter of command and obedience. There is unspeakable danger of our not giving ourselves with our whole heart to abide. There is unspeakable danger of our giving ourselves to work for God, and to bear fruit, with but little of the true abiding, the wholehearted losing of ourselves in Christ and His life. There is unspeakable danger of much work with but little fruit, for lack of this one thing needful. We must allow the words, \"not of itself,\" \"except it abide,\" to do their work of searching and exposing, of pruning and cleansing, all that there is of self-will and self-confidence in our life; this will deliver us from this great evil, and so prepare us for His teaching, giving the full meaning of the word in us: \"Abide in me, and I in you.\"<br> Our blessed Lord desires to call us away from ourselves and our own strength, to Himself and His strength. Let us accept the warning, and turn with great fear and self-distrust to Him to do His work. \"Our life is hid with Christ in God!\" That life is a heavenly mystery, hid from the wise even among Christians, and revealed unto babes. The childlike spirit learns that life is given from Heaven every day and every moment to the soul that accepts the teaching: \"not of itself,\" \"except it abide,\" and seeks its all in the Vine. Abiding in the Vine then comes to be nothing more nor less than the restful surrender of the soul to let Christ have all and work all, as completely as in nature the branch knows and seeks nothing but the vine.<br> Abide in Me. I have heard, my Lord, that with every command, Thou also givest the power to obey. With Thy \"rise and walk,\" the lame man leaped, I accept Thy word, \"Abide in me,\" as a word of power, that gives power, and even now I say, Yea, Lord, I will, I do abide in Thee.</p>\n<p><small>Andrew Murray, <em>The True Vine</em> (1898), day 9 of 31. Public domain. <a href=\"https://media.sabda.org/alkitab-12/ccel/m/murray/true_vin/vine12.htm\">Source</a></small></p>",
-   "posted": "2026-12-09T08:05:00-06:00"
-  },
-  {
-   "id": "votd-2026-12-09",
-   "kind": "devotional",
-   "category": "devotional",
-   "person": "Verse of the Day",
-   "source": "Verse of the Day",
-   "title": "☀️ Verse of the Day · Psalm 80:3",
-   "link": "https://www.biblegateway.com/passage/?search=Psalm%2080%3A3&amp;version=NKJV",
-   "image": "https://sdarroh.github.io/good-feed/cards/votd.png",
-   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/votd.png\" alt=\"\"></p><blockquote><p>Restore us, O God; Cause Your face to shine, And we shall be saved!</p></blockquote><p><em>— Psalm 80:3 (NKJV)</em></p><p><small>Verse of the Day from <a href=\"https://www.biblegateway.com\">BibleGateway.com</a>.</small></p>",
-   "posted": "2026-12-09T08:04:00-06:00"
-  },
-  {
-   "id": "b1284d0d138ecb60",
-   "title": "🌍 Mission Network News · Russia: Urgent call to prayer for Korean missionary in appeal hearing tomorrow",
-   "link": "https://www.mnnonline.org/news/russia-urgent-call-to-prayer-for-korean-missionary-in-appeal-hearing-tomorrow/",
-   "image": "https://www.mnnonline.org/wp-content/uploads/2026/12/Outlook-ejk2hcbh-e1776113576356.jpg",
-   "audio": "",
-   "audio_type": "",
-   "kind": "story",
-   "source": "Mission Network News",
-   "person": "Mission Network News",
-   "category": "missions",
-   "must_see_source": false,
-   "lookback": 14,
-   "html": "<p><img src=\"https://www.mnnonline.org/wp-content/uploads/2026/12/Outlook-ejk2hcbh-e1776113576356.jpg\" alt=\"\"></p><p>Russia (MNN) — December 10 marks a crucial day for Park Tae-Yeon, a 70-year-old South Korean missionary imprisoned in Russia, as a regional court hears her appeal. Eric Foley with Voice of the Martyrs Korea says: “The key thing is not to give up and to keep fighting.” In October, Park was sentenced…</p><p><a href=\"https://www.mnnonline.org/news/russia-urgent-call-to-prayer-for-korean-missionary-in-appeal-hearing-tomorrow/\">Read the full story →</a></p>",
-   "posted": "2026-12-09T08:03:00-06:00"
   }
  ],
  "vine_last": "2026-12-16",
- "last_memory_ref": "Psalm 1",
+ "last_memory_ref": "Isaiah 54:9–10",
  "votd_last": "2026-12-16",
  "spurgeon_last": "2026-12-01"
 }
