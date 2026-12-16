@@ -159,7 +159,6 @@
   }
  },
  "batches_done": [
-  "2026-12-10@21",
   "2026-12-11@6",
   "2026-12-11@9",
   "2026-12-11@12",
@@ -188,7 +187,8 @@
   "2026-12-15@9",
   "2026-12-15@12",
   "2026-12-15@15",
-  "2026-12-15@18"
+  "2026-12-15@18",
+  "2026-12-15@21"
  ],
  "pool": {
   "e4ca29978f8e89ca": {
@@ -868,10 +868,42 @@
   "ca5d0ccf704d39ac": "2026-12-15",
   "ef3cd9cc1c98f7e2": "2026-12-15",
   "4685add01ba63c6a": "2026-12-15",
-  "6172b7f5bd350e51": "2026-12-15"
+  "6172b7f5bd350e51": "2026-12-15",
+  "9110ac4cae96403f": "2026-12-15",
+  "b5ba7ab62bb4b393": "2026-12-15"
  },
  "warned": {},
  "feed": [
+  {
+   "id": "9110ac4cae96403f",
+   "title": "🎥 Andrew Wommack · Seeing Yourself Healed",
+   "link": "https://www.youtube.com/shorts/9f7XVX-wnQc",
+   "image": "https://i2.ytimg.com/vi/9f7XVX-wnQc/hqdefault.jpg",
+   "video_id": "9f7XVX-wnQc",
+   "kind": "video",
+   "source": "Andrew Wommack",
+   "person": "Andrew Wommack",
+   "category": "leaders",
+   "must_see_source": false,
+   "lookback": 90,
+   "html": "<p><iframe src=\"https://www.youtube.com/embed/9f7XVX-wnQc\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/9f7XVX-wnQc\"><img src=\"https://i2.ytimg.com/vi/9f7XVX-wnQc/hqdefault.jpg\" alt=\"\"></a></p><p>You cannot give birth to something you have not conceived. If you want to see healing manifest in your life, you’ve got to start by conceiving it in your imagination. Find out more on today’s #GospelTruth. Watch here: https://l.awmi.net/Stay-Full-of-God26-07 𝗬𝗼𝘂 𝗰𝗮𝗻 𝗯𝗲𝗰𝗼𝗺𝗲 𝗮 𝗽𝗮𝗿𝘁 𝗼𝗳 𝘁𝗵𝗲 𝗠𝗶𝗻𝗶𝘀𝘁𝗿𝘆…</p>",
+   "posted": "2026-12-15T21:59:00-06:00"
+  },
+  {
+   "id": "b5ba7ab62bb4b393",
+   "title": "🎥 Andrew Wommack · Rejecting God’s Word: The Hidden Idolatry of Self #shorts",
+   "link": "https://www.youtube.com/shorts/-FDI1gES9V8",
+   "image": "https://i2.ytimg.com/vi/-FDI1gES9V8/hqdefault.jpg",
+   "video_id": "-FDI1gES9V8",
+   "kind": "video",
+   "source": "Andrew Wommack",
+   "person": "Andrew Wommack",
+   "category": "leaders",
+   "must_see_source": false,
+   "lookback": 90,
+   "html": "<p><iframe src=\"https://www.youtube.com/embed/-FDI1gES9V8\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/-FDI1gES9V8\"><img src=\"https://i2.ytimg.com/vi/-FDI1gES9V8/hqdefault.jpg\" alt=\"\"></a></p><p>Rejecting God’s truth for personal preference can feel like freedom—but it places human judgment above God. The story of Adam and Eve reveals how deception turns disobedience into idolatry. Watch the full video here: 👉 https://l.awmi.net/BattleforTruth26-07 #BiblicalTruth #ChristianFaith…</p>",
+   "posted": "2026-12-15T21:58:00-06:00"
+  },
   {
    "id": "c92621a5ad2ec80e",
    "title": "🎬 The Babylon Bee · After Taking A Vote, God Agrees To Just Have Every Meal In Heaven Be Cereal",
@@ -3109,34 +3141,6 @@
    "image": "https://sdarroh.github.io/good-feed/cards/memory-verse.png",
    "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/memory-verse.png\" alt=\"\"></p><p>But this I say: He who sows sparingly will also reap sparingly, and he who sows bountifully will also reap bountifully. So let each one give as he purposes in his heart, not grudgingly or of necessity; for God loves a cheerful giver. And God is able to make all grace abound toward you, that you, always having all sufficiency in all things, may have an abundance for every good work. As it is written:<br>“He has dispersed abroad,<br>He has given to the poor;<br>His righteousness endures forever.”<br>Now may He who supplies seed to the sower, and bread for food, supply and multiply the seed you have sown and increase the fruits of your righteousness, while you are enriched in everything for all liberality, which causes thanksgiving through us to God. For the administration of this service not only supplies the needs of the saints, but also is abounding through many thanksgivings to God, while, through the proof of this ministry, they glorify God for the obedience of your confession to the gospel of Christ, and for your liberal sharing with them and all men, and by their prayer for you, who long for you because of the exceeding grace of God in you. Thanks be to God for His indescribable gift!</p><p><em>— 2 Corinthians 9:6–15</em></p><p><small>Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved.</small></p>",
    "posted": "2026-12-08T21:40:00-06:00"
-  },
-  {
-   "id": "2b7d6be9c9ce5424",
-   "title": "🎥 Andrew Wommack · Whose Approval Matters Most?",
-   "link": "https://www.youtube.com/shorts/T5AOeWDRyt4",
-   "image": "https://i1.ytimg.com/vi/T5AOeWDRyt4/hqdefault.jpg",
-   "video_id": "T5AOeWDRyt4",
-   "kind": "video",
-   "source": "Andrew Wommack",
-   "person": "Andrew Wommack",
-   "category": "leaders",
-   "must_see_source": false,
-   "lookback": 90,
-   "html": "<p><iframe src=\"https://www.youtube.com/embed/T5AOeWDRyt4\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/T5AOeWDRyt4\"><img src=\"https://i1.ytimg.com/vi/T5AOeWDRyt4/hqdefault.jpg\" alt=\"\"></a></p><p>Are you allowing others’ opinions to carry more weight than God’s Word? When fear of what people think takes priority, it can diminish the impact of what God has done in your life. Hear more from Andrew on today’s #GospelTruth! Watch here: https://l.awmi.net/Stay-Full-of-God26-02 𝗬𝗼𝘂 𝗰𝗮𝗻 𝗯𝗲𝗰𝗼𝗺𝗲 𝗮…</p>",
-   "posted": "2026-12-08T21:39:00-06:00"
-  },
-  {
-   "id": "mem-202612082141-a33ca75ba05c6da6",
-   "kind": "memory",
-   "category": "memory",
-   "person": "Memory",
-   "source": "Memory work",
-   "ref": "Isaiah 58:6–9a",
-   "title": "🗣️ Recite · Isaiah 58:6–9a",
-   "link": "https://sdarroh.github.io/good-feed/#mem-202612082141-a33ca75ba05c6da6",
-   "image": "https://sdarroh.github.io/good-feed/cards/memory-recite.png",
-   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/memory-recite.png\" alt=\"\"></p><h2>Isaiah 58:6–9a</h2><p>Say it from memory, then scroll down to check.</p><p> </p><p> </p><p> </p><p> </p><p> </p><p> </p><hr><p><strong>↓ Check yourself</strong></p><p>“Is this not the fast that I have chosen:<br>To loose the bonds of wickedness,<br>To undo the heavy burdens,<br>To let the oppressed go free,<br>And that you break every yoke?<br>Is it not to share your bread with the hungry,<br>And that you bring to your house the poor who are cast out;<br>When you see the naked, that you cover him,<br>And not hide yourself from your own flesh?<br>Then your light shall break forth like the morning,<br>Your healing shall spring forth speedily,<br>And your righteousness shall go before you;<br>The glory of the LORD shall be your rear guard.<br>Then you shall call, and the LORD will answer;<br>You shall cry, and He will say, ‘Here I am.’</p><p><em>— Isaiah 58:6–9a</em></p><p><small>Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved.</small></p>",
-   "posted": "2026-12-08T21:38:00-06:00"
   }
  ],
  "vine_last": "2026-12-15",
