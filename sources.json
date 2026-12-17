@@ -22,6 +22,7 @@
     {"name": "Bob Murphy", "category": "business", "person": "Bob Murphy", "podcast": "1441789978"},
     {"name": "Libertarian Christian Institute", "category": "politics", "person": "Libertarian Christian Institute", "podcast": "search:The Libertarian Christian Podcast"},
     {"name": "Biblical Anarchy", "category": "politics", "person": "Biblical Anarchy", "podcast": "search:The Biblical Anarchy Podcast"},
+    {"name": "The Bulletin", "category": "politics", "person": "The Bulletin", "podcast": "1653893811"},
     {"name": "Faithwire", "category": "politics", "url": "https://www.faithwire.com/feed/"},
     {"name": "Tim Hawkins", "category": "entertainment", "person": "Tim Hawkins", "youtube": ["user:timhawkinscomedy"], "lookback_days": 90, "note": "on probation"},
     {"name": "The Babylon Bee", "category": "entertainment", "url": "https://babylonbee.com/feed"}
