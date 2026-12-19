@@ -164,7 +164,6 @@
   }
  },
  "batches_done": [
-  "2026-12-13@6",
   "2026-12-13@9",
   "2026-12-13@12",
   "2026-12-13@15",
@@ -193,7 +192,8 @@
   "2026-12-18@12",
   "2026-12-18@15",
   "2026-12-18@18",
-  "2026-12-19@6"
+  "2026-12-19@6",
+  "2026-12-19@12"
  ],
  "pool": {
   "75bd2c0e0d0e2d49": {
@@ -213,6 +213,24 @@
    "must_see_source": false,
    "lookback": 14,
    "seen": "2026-12-18T12:59:00-06:00"
+  },
+  "affccd6a9046796d": {
+   "id": "affccd6a9046796d",
+   "title": "BYU Quarterback Calls Mom To Ask If He Can Stay Out Past 8 To Celebrate",
+   "link": "https://babylonbee.com/news/byu-quarterback-calls-mom-to-ask-of-he-can-stay-out-past-8-to-celebrate/",
+   "published": "Sat, 19 Dec 2026 10:26:15 -0500",
+   "summary": "<img src=\"https://media.babylonbee.com/articles/6b26a20c767ca6b26a20c767cb.jpg\" width=\"400\" style=\"width: 100%; max-width: 400px;\"><p>PROVO, UT — After leading his team to a historic 31-21 victory over defending national champion Indiana in the opening round of the College Football Playoff Friday night, BYU quarterback Bear Bachmeier called his mom to ask if he could stay out past 8 p.m. to celebrate.</p>",
+   "image": "https://media.babylonbee.com/articles/6b26a20c767ca6b26a20c767cb.jpg",
+   "audio": "",
+   "audio_type": "",
+   "duration": "",
+   "kind": "story",
+   "source": "The Babylon Bee",
+   "person": "The Babylon Bee",
+   "category": "entertainment",
+   "must_see_source": false,
+   "lookback": 14,
+   "seen": "2026-12-19T13:09:00-06:00"
   }
  },
  "released_ids": {
@@ -938,10 +956,27 @@
   "6ef7e2cde1c3e9c5": "2026-12-18",
   "78b4ac25c4a42d3e": "2026-12-18",
   "bbf8439786ad0ba8": "2026-12-19",
-  "bed534c0ff12a3b9": "2026-12-19"
+  "bed534c0ff12a3b9": "2026-12-19",
+  "fe711433abb209ae": "2026-12-19"
  },
  "warned": {},
  "feed": [
+  {
+   "id": "fe711433abb209ae",
+   "title": "🌍 Voice of the Martyrs · MOVING MOMENTS OF 2026 – PART 1",
+   "link": "https://www.persecution.com/stories/moving-moments-of-2026-part-1/",
+   "image": "https://sdarroh.github.io/good-feed/cards/cat-missions.png",
+   "audio": "",
+   "audio_type": "",
+   "kind": "story",
+   "source": "Voice of the Martyrs",
+   "person": "Voice of the Martyrs",
+   "category": "missions",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/cat-missions.png\" alt=\"\"></p><p>This week, we look back on some of the most moving moments shared on The Voice of the Martyrs Radio in 2026: Pastor Putumandi grew up Hindu yet found Christ and started to live for him. His family didn’t like that, especially his son, who threatened to kill him. Aaron Miller, VOM’s Vice President…</p><p><a href=\"https://www.persecution.com/stories/moving-moments-of-2026-part-1/\">Read the full story →</a></p>",
+   "posted": "2026-12-19T13:09:00-06:00"
+  },
   {
    "id": "vine-2026-12-19",
    "kind": "devotional",
@@ -3215,26 +3250,10 @@
    "lookback": 14,
    "html": "<p><img src=\"https://media.babylonbee.com/articles/6b1c448206d966b1c448206d97.jpg\" alt=\"\"></p><p>SPRINGFIELD, IL — According to multiple insider reports, your wife was preparing to ask you if you want to watch that show about the thing with that guy from that other show.</p><p><a href=\"https://babylonbee.com/news/wife-asks-if-you-want-to-watch-that-show-about-the-thing-with-that-guy-from-that-other-show/\">Read the full story →</a></p>",
    "posted": "2026-12-11T16:26:00-06:00"
-  },
-  {
-   "id": "b25792d43545ad0b",
-   "title": "🌍 God Reports · More Than Us: Pastor Jeremy Ashworth and an Expanding Circle of Peace",
-   "link": "https://www.godreports.com/2026/12/more-than-us-pastor-jeremy-ashworth-and-an-expanding-circle-of-peace/",
-   "image": "https://www.godreports.com/wp-content/uploads/2026/12/Headshotjer-scaled-1-333x500.jpg",
-   "audio": "",
-   "audio_type": "",
-   "kind": "story",
-   "source": "God Reports",
-   "person": "God Reports",
-   "category": "missions",
-   "must_see_source": false,
-   "lookback": 14,
-   "html": "<p><img src=\"https://www.godreports.com/wp-content/uploads/2026/12/Headshotjer-scaled-1-333x500.jpg\" alt=\"\"></p><p>In a culture where success is often measured by size, influence, and individual achievement, a church in the suburbs of Phoenix, Arizona, offers a refreshing reminder: the kingdom of God is bigger than any one congregation. Pastor Jeremy Ashworth For Pastor Jeremy Ashworth of Circle of Peace Church…</p><p><a href=\"https://www.godreports.com/2026/12/more-than-us-pastor-jeremy-ashworth-and-an-expanding-circle-of-peace/\">Read the full story →</a></p>",
-   "posted": "2026-12-11T16:25:00-06:00"
   }
  ],
  "vine_last": "2026-12-19",
- "last_memory_ref": "Psalm 1",
+ "last_memory_ref": "Psalm 23",
  "votd_last": "2026-12-19",
  "spurgeon_last": "2026-12-01"
 }
