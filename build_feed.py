@@ -932,7 +932,7 @@ def pick_batch(pool: list[dict], recent: list[dict], size: int, cfg: dict, now: 
         if x["kind"] not in ("memory", "devotional", "notice") and \
                 c["person"].get(x["person"], 0) >= cfg["person_cap"]:
             return False
-        if x["kind"] not in ("notice", "devotional") and \
+        if x["kind"] not in ("notice", "devotional", "memory") and \
                 c["cat"].get(x["category"], 0) >= caps.get(x["category"], cfg["default_category_cap"]):
             return False
         if x["kind"] == "listen" and c["listen"] >= cfg["podcast_cap"]:
