@@ -1198,6 +1198,10 @@ def main():
 
     # 3) pick the batch
     size = math.ceil(cfg["posts_per_day"] / max(1, len(cfg["batch_hours"])))
+    # GitHub's timer sometimes skips hours. Make up for batches missed earlier today
+    # (up to 3 batches' worth at once) so the day's total stays about the same.
+    missed = [f"{today}@{h}" for h in due if f"{today}@{h}" not in done]
+    size *= min(3, max(1, len(missed)))
     feed = state.setdefault("feed", [])
     # caps count about the last day of posts (about 40 of them), so a quiet week can
     # never freeze the feed. 23h so the same batch yesterday has just dropped out.
@@ -1228,8 +1232,9 @@ def main():
             del released[k]
 
     state["feed"] = (new_entries + feed)[:150]
-    if slot:
-        done.append(slot)
+    for m in missed:
+        if m not in done:
+            done.append(m)
     state["batches_done"] = done[-30:]
     save_json(STATE, state)
     save_json(STATUS, dict(sorted(status.items())))
