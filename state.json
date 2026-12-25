@@ -164,8 +164,6 @@
   }
  },
  "batches_done": [
-  "2026-12-18@6",
-  "2026-12-18@12",
   "2026-12-18@15",
   "2026-12-18@18",
   "2026-12-19@6",
@@ -193,28 +191,11 @@
   "2026-12-23@15",
   "2026-12-24@6",
   "2026-12-24@9",
-  "2026-12-24@12"
+  "2026-12-24@12",
+  "2026-12-24@15",
+  "2026-12-24@18"
  ],
- "pool": {
-  "c98a867923909d7c": {
-   "id": "c98a867923909d7c",
-   "title": "Report: Carl At Work Really Donning That Gay Apparel",
-   "link": "https://babylonbee.com/news/report-carl-at-work-really-donning-that-gay-apparel/",
-   "published": "Wed, 23 Dec 2026 14:42:14 -0500",
-   "summary": "<img src=\"https://media.babylonbee.com/articles/6b2a9cdfae1d66b2a9cdfae1d7.jpg\" width=\"400\" style=\"width: 100%; max-width: 400px;\"><p>DES MOINES, IA — According to several witnesses, Carl from the office is really donning that gay apparel this year.</p>",
-   "image": "https://media.babylonbee.com/articles/6b2a9cdfae1d66b2a9cdfae1d7.jpg",
-   "audio": "",
-   "audio_type": "",
-   "duration": "",
-   "kind": "story",
-   "source": "The Babylon Bee",
-   "person": "The Babylon Bee",
-   "category": "entertainment",
-   "must_see_source": false,
-   "lookback": 14,
-   "seen": "2026-12-23T17:45:00-06:00"
-  }
- },
+ "pool": {},
  "released_ids": {
   "f56ba10a4f2c5064": "2026-11-16",
   "8110d09784ba1028": "2026-11-16",
@@ -1021,10 +1002,60 @@
   "b0610c16342f3955": "2026-12-24",
   "84852e82701f0655": "2026-12-24",
   "34a8472aa5e4d101": "2026-12-24",
-  "bab59bf94333cc2e": "2026-12-24"
+  "bab59bf94333cc2e": "2026-12-24",
+  "437e2862f9e3cc46": "2026-12-24",
+  "963f3614ad76d5b8": "2026-12-24",
+  "c98a867923909d7c": "2026-12-24"
  },
  "warned": {},
  "feed": [
+  {
+   "id": "437e2862f9e3cc46",
+   "title": "🌍 God Reports · Yorifumi Yaguchi: A Poet of Peace",
+   "link": "https://www.godreports.com/2026/12/yorifumi-yaguchi-a-poet-of-peace/",
+   "image": "https://www.godreports.com/wp-content/uploads/2026/12/Warm-Portrait-of-an-Elderly-Gentleman-350x350.png",
+   "audio": "",
+   "audio_type": "",
+   "kind": "story",
+   "source": "God Reports",
+   "person": "God Reports",
+   "category": "missions",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://www.godreports.com/wp-content/uploads/2026/12/Warm-Portrait-of-an-Elderly-Gentleman-350x350.png\" alt=\"\"></p><p>Yorifumi Yaguchi I first encountered the Japanese poet and pastor Yorifumi Yaguchi through a poem he co-authored with the American poet William Stafford, “By the Memorial Gate.” Published on December 4, 1984, in the Christian Science Monitor , the poem was composed in a Japanese collaborative form…</p><p><a href=\"https://www.godreports.com/2026/12/yorifumi-yaguchi-a-poet-of-peace/\">Read the full story →</a></p>",
+   "posted": "2026-12-24T19:25:00-06:00"
+  },
+  {
+   "id": "963f3614ad76d5b8",
+   "title": "🎥 Andrew Wommack · The Wise Men’s True Christmas Gift: Worshiping Jesus #shorts",
+   "link": "https://www.youtube.com/shorts/x_p7M6-AmoI",
+   "image": "https://i1.ytimg.com/vi/x_p7M6-AmoI/hqdefault.jpg",
+   "video_id": "x_p7M6-AmoI",
+   "kind": "video",
+   "source": "Andrew Wommack",
+   "person": "Andrew Wommack",
+   "category": "leaders",
+   "must_see_source": false,
+   "lookback": 90,
+   "html": "<p><iframe src=\"https://www.youtube.com/embed/x_p7M6-AmoI\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/x_p7M6-AmoI\"><img src=\"https://i1.ytimg.com/vi/x_p7M6-AmoI/hqdefault.jpg\" alt=\"\"></a></p><p>The wise men followed the signs to find Jesus—not to receive a gift, but to offer one. Christmas points beyond giving and getting to worship and gratitude. Watch the full video here: 👉 https://l.awmi.net/Christmas-in-Colorado26-4 #WiseMen #ChristmasMeaning #Worship #Nativity</p>",
+   "posted": "2026-12-24T19:24:00-06:00"
+  },
+  {
+   "id": "c98a867923909d7c",
+   "title": "🎬 The Babylon Bee · Report: Carl At Work Really Donning That Gay Apparel",
+   "link": "https://babylonbee.com/news/report-carl-at-work-really-donning-that-gay-apparel/",
+   "image": "https://media.babylonbee.com/articles/6b2a9cdfae1d66b2a9cdfae1d7.jpg",
+   "audio": "",
+   "audio_type": "",
+   "kind": "story",
+   "source": "The Babylon Bee",
+   "person": "The Babylon Bee",
+   "category": "entertainment",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b2a9cdfae1d66b2a9cdfae1d7.jpg\" alt=\"\"></p><p>DES MOINES, IA — According to several witnesses, Carl from the office is really donning that gay apparel this year.</p><p><a href=\"https://babylonbee.com/news/report-carl-at-work-really-donning-that-gay-apparel/\">Read the full story →</a></p>",
+   "posted": "2026-12-24T19:23:00-06:00"
+  },
   {
    "id": "4cd1b03bfea7ab21",
    "title": "🎥 Andrew Wommack · Christmas Unity: 40 Ministers Share Songs, Stories, and Faith #shorts",
@@ -3264,53 +3295,6 @@
    "lookback": 90,
    "html": "<p><iframe src=\"https://www.youtube.com/embed/peJ3gj0exPE\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/peJ3gj0exPE\"><img src=\"https://i1.ytimg.com/vi/peJ3gj0exPE/hqdefault.jpg\" alt=\"\"></a></p><p>When conviction clashes with career consequences, the message is clear: act on what you believe God has told you, regardless of the cost. The outcome may be uncertain, but faith comes first. Watch the full video here: 👉 https://l.awmi.net/BattleforTruth26-08 #Faith #ChristianLiving…</p>",
    "posted": "2026-12-17T09:49:00-06:00"
-  },
-  {
-   "id": "46a8d0932ea4b6df",
-   "title": "🌍 Mission Network News · Behind Yemen’s battle lines, believers suffer with resilience",
-   "link": "https://www.mnnonline.org/news/behind-yemens-battle-lines-believers-suffer-with-resilience/",
-   "image": "https://www.mnnonline.org/wp-content/uploads/2026/12/pexels-aziza-mohammed-903013688-31774600-225x300.jpg",
-   "audio": "",
-   "audio_type": "",
-   "kind": "story",
-   "source": "Mission Network News",
-   "person": "Mission Network News",
-   "category": "missions",
-   "must_see_source": false,
-   "lookback": 14,
-   "html": "<p><img src=\"https://www.mnnonline.org/wp-content/uploads/2026/12/pexels-aziza-mohammed-903013688-31774600-225x300.jpg\" alt=\"\"></p><p>Yemen (MNN) — In October, Houthi fighters completely besieged the city of Taiz in Western Yemen. Fighting intensified last week, but government forces in Taiz were able to repel the Houthis with air support from Saudi Arabia. Ever since their 2022 truce with Yemen’s government unraveled this past…</p><p><a href=\"https://www.mnnonline.org/news/behind-yemens-battle-lines-believers-suffer-with-resilience/\">Read the full story →</a></p>",
-   "posted": "2026-12-17T09:48:00-06:00"
-  },
-  {
-   "id": "2885a7fd95486353",
-   "title": "🎥 Andrew Wommack · What Have You Been Focusing On?",
-   "link": "https://www.youtube.com/shorts/JwYNYam_Z_c",
-   "image": "https://i3.ytimg.com/vi/JwYNYam_Z_c/hqdefault.jpg",
-   "video_id": "JwYNYam_Z_c",
-   "kind": "video",
-   "source": "Andrew Wommack",
-   "person": "Andrew Wommack",
-   "category": "leaders",
-   "must_see_source": false,
-   "lookback": 90,
-   "html": "<p><iframe src=\"https://www.youtube.com/embed/JwYNYam_Z_c\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/JwYNYam_Z_c\"><img src=\"https://i3.ytimg.com/vi/JwYNYam_Z_c/hqdefault.jpg\" alt=\"\"></a></p><p>If you aren’t focusing on God the way you know you should, you won’t be able to simply force your imagination to be positive. You have to stay in the Word and practice thankfulness. As you do, your imagination will begin to focus on positive things rather than negative ones, and you will see God’s…</p>",
-   "posted": "2026-12-17T09:47:00-06:00"
-  },
-  {
-   "id": "41101cae77519615",
-   "title": "🌍 Free Burma Rangers · WEEKLY DISPATCH | Dec 17, 2026",
-   "link": "https://www.freeburmarangers.org/post/weekly-dispatch-dec-17-2026",
-   "image": "https://static.wixstatic.com/media/7e47d0_4f6979106eda4497be411e2e877c61f5~mv2.jpg/v1/fit/w_1000,h_1000,al_c,q_80/file.png",
-   "audio": "",
-   "audio_type": "",
-   "kind": "story",
-   "source": "Free Burma Rangers",
-   "person": "Free Burma Rangers",
-   "category": "missions",
-   "must_see_source": false,
-   "lookback": 60,
-   "html": "<p><img src=\"https://static.wixstatic.com/media/7e47d0_4f6979106eda4497be411e2e877c61f5~mv2.jpg/v1/fit/w_1000,h_1000,al_c,q_80/file.png\" alt=\"\"></p><p><a href=\"https://www.freeburmarangers.org/post/weekly-dispatch-dec-17-2026\">Read the full story →</a></p>",
-   "posted": "2026-12-17T09:46:00-06:00"
   }
  ],
  "vine_last": "2026-12-24",
