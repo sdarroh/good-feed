@@ -164,7 +164,6 @@
   }
  },
  "batches_done": [
-  "2026-12-20@12",
   "2026-12-20@15",
   "2026-12-20@18",
   "2026-12-21@6",
@@ -193,7 +192,8 @@
   "2026-12-25@15",
   "2026-12-25@18",
   "2026-12-26@6",
-  "2026-12-26@9"
+  "2026-12-26@9",
+  "2026-12-26@12"
  ],
  "pool": {},
  "released_ids": {
@@ -1015,10 +1015,27 @@
   "fb1f9de425eb89fb": "2026-12-25",
   "e44482743c8ad456": "2026-12-25",
   "b14845a8f78e5065": "2026-12-26",
-  "d33d5e2ed3e1f7ef": "2026-12-26"
+  "d33d5e2ed3e1f7ef": "2026-12-26",
+  "abce97eaaf035c0a": "2026-12-26"
  },
  "warned": {},
  "feed": [
+  {
+   "id": "abce97eaaf035c0a",
+   "title": "🌍 Voice of the Martyrs · MOVING MOMENTS OF 2026 – PART 2",
+   "link": "https://www.persecution.com/stories/moving-moments-of-2026-part-2/",
+   "image": "https://sdarroh.github.io/good-feed/cards/cat-missions.png",
+   "audio": "",
+   "audio_type": "",
+   "kind": "story",
+   "source": "Voice of the Martyrs",
+   "person": "Voice of the Martyrs",
+   "category": "missions",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/cat-missions.png\" alt=\"\"></p><p>Last week, we began a look back on some of the most moving moments on The Voice of the Martyrs Radio in 2026. This week, we continue to remember: Pastor Ramazan Arkan grew up Muslim. Now a pastor, he preaches boldly, and even faced an assassination attempt as he preached on Christmas Day. Brother…</p><p><a href=\"https://www.persecution.com/stories/moving-moments-of-2026-part-2/\">Read the full story →</a></p>",
+   "posted": "2026-12-26T14:57:00-06:00"
+  },
   {
    "id": "vine-2026-12-26",
    "kind": "devotional",
@@ -3274,22 +3291,6 @@
    "lookback": 90,
    "html": "<p><iframe src=\"https://www.youtube.com/embed/5r_iZNiUZK8\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/5r_iZNiUZK8\"><img src=\"https://i2.ytimg.com/vi/5r_iZNiUZK8/hqdefault.jpg\" alt=\"\"></a></p><p>A sermon on John 17:17 urges discernment, arguing that biblical principles face challenges through cultural messages and deception. Watch the full video here: 👉 https://l.awmi.net/BattleforTruth26-09 #BiblicalTruth #John1717 #ChristianFaith #SpiritualDiscernment</p>",
    "posted": "2026-12-18T07:53:00-06:00"
-  },
-  {
-   "id": "eb3c59a291effb3c",
-   "title": "🎬 The Babylon Bee · Great Clips Announces New Slogan ‘What Did You Expect?’",
-   "link": "https://babylonbee.com/news/great-clips-announces-new-slogan-what-did-you-expect/",
-   "image": "https://media.babylonbee.com/articles/6b24648d08fce6b24648d08fcf.jpg",
-   "audio": "",
-   "audio_type": "",
-   "kind": "story",
-   "source": "The Babylon Bee",
-   "person": "The Babylon Bee",
-   "category": "entertainment",
-   "must_see_source": false,
-   "lookback": 14,
-   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b24648d08fce6b24648d08fcf.jpg\" alt=\"\"></p><p>MINNEAPOLIS, MN — In an effort to bring clarity to its branding, national hair salon chain Great Clips announced Thursday that it had adopted the new slogan, &quot;What Did You Expect?&quot;</p><p><a href=\"https://babylonbee.com/news/great-clips-announces-new-slogan-what-did-you-expect/\">Read the full story →</a></p>",
-   "posted": "2026-12-17T18:44:00-06:00"
   }
  ],
  "vine_last": "2026-12-26",
