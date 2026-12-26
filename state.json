@@ -164,7 +164,6 @@
   }
  },
  "batches_done": [
-  "2026-12-19@15",
   "2026-12-19@18",
   "2026-12-20@6",
   "2026-12-20@12",
@@ -193,7 +192,8 @@
   "2026-12-25@6",
   "2026-12-25@9",
   "2026-12-25@12",
-  "2026-12-25@15"
+  "2026-12-25@15",
+  "2026-12-25@18"
  ],
  "pool": {},
  "released_ids": {
@@ -1010,10 +1010,58 @@
   "12b696d89fa6b47b": "2026-12-25",
   "429ab44bc5118059": "2026-12-25",
   "69f1bd28a6622b86": "2026-12-25",
-  "c32f3f0995353d34": "2026-12-25"
+  "c32f3f0995353d34": "2026-12-25",
+  "a9633f5dad874ba6": "2026-12-25",
+  "fb1f9de425eb89fb": "2026-12-25",
+  "e44482743c8ad456": "2026-12-25"
  },
  "warned": {},
  "feed": [
+  {
+   "id": "a9633f5dad874ba6",
+   "title": "🎥 Andrew Wommack · The True Meaning of Christmas: Celebrating Jesus’ Birthday #shorts",
+   "link": "https://www.youtube.com/shorts/Q3gMjnJFkHE",
+   "image": "https://i2.ytimg.com/vi/Q3gMjnJFkHE/hqdefault.jpg",
+   "video_id": "Q3gMjnJFkHE",
+   "kind": "video",
+   "source": "Andrew Wommack",
+   "person": "Andrew Wommack",
+   "category": "leaders",
+   "must_see_source": false,
+   "lookback": 90,
+   "html": "<p><iframe src=\"https://www.youtube.com/embed/Q3gMjnJFkHE\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/Q3gMjnJFkHE\"><img src=\"https://i2.ytimg.com/vi/Q3gMjnJFkHE/hqdefault.jpg\" alt=\"\"></a></p><p>Christmas can become stressful and focused on us, but its heart is God giving His only Son. A birthday cake for Jesus is a simple reminder of what the holy day means. Watch the full video here: 👉 https://l.awmi.net/Christmas-in-Colorado26-4 #ChristmasMeaning #Jesus #ChristianFaith #HolidayReflection</p>",
+   "posted": "2026-12-25T20:23:00-06:00"
+  },
+  {
+   "id": "fb1f9de425eb89fb",
+   "title": "🎥 Andrew Wommack · Take Control of Your Thoughts",
+   "link": "https://www.youtube.com/shorts/yU0REsuxpPU",
+   "image": "https://i2.ytimg.com/vi/yU0REsuxpPU/hqdefault.jpg",
+   "video_id": "yU0REsuxpPU",
+   "kind": "video",
+   "source": "Andrew Wommack",
+   "person": "Andrew Wommack",
+   "category": "leaders",
+   "must_see_source": false,
+   "lookback": 90,
+   "html": "<p><iframe src=\"https://www.youtube.com/embed/yU0REsuxpPU\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/yU0REsuxpPU\"><img src=\"https://i2.ytimg.com/vi/yU0REsuxpPU/hqdefault.jpg\" alt=\"\"></a></p><p>Many people struggle to believe they can bring every thought into captivity and align their thinking with God’s Word, but Scripture tells us this is exactly what we can do. When the enemy attacks your mind with negative, faithless thoughts, you don’t have to accept them as truth. Instead, reject…</p>",
+   "posted": "2026-12-25T20:22:00-06:00"
+  },
+  {
+   "id": "e44482743c8ad456",
+   "title": "🎥 Andrew Wommack · Remember Your God-Given Destiny in Difficult Seasons #shorts",
+   "link": "https://www.youtube.com/shorts/AGp83N8bunY",
+   "image": "https://i2.ytimg.com/vi/AGp83N8bunY/hqdefault.jpg",
+   "video_id": "AGp83N8bunY",
+   "kind": "video",
+   "source": "Andrew Wommack",
+   "person": "Andrew Wommack",
+   "category": "leaders",
+   "must_see_source": false,
+   "lookback": 90,
+   "html": "<p><iframe src=\"https://www.youtube.com/embed/AGp83N8bunY\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/AGp83N8bunY\"><img src=\"https://i2.ytimg.com/vi/AGp83N8bunY/hqdefault.jpg\" alt=\"\"></a></p><p>In seasons of suffering and crisis, remember your purpose: God has given you a calling and work to finish. Focus on the destiny beyond the struggle. Watch the full video here: 👉 https://l.awmi.net/Christmas-in-Colorado26-5 #Faith #ChristianEncouragement #Purpose #Hope</p>",
+   "posted": "2026-12-25T20:21:00-06:00"
+  },
   {
    "id": "c32f3f0995353d34",
    "title": "🎧 28 min · Andrew Wommack · Christmas in Colorado: Episode 5",
@@ -3254,54 +3302,6 @@
    "lookback": 14,
    "html": "<p><img src=\"https://media.babylonbee.com/articles/6b2462e1f34e86b2462e1f34e9.jpg\" alt=\"\"></p><p>HEAVEN — The longstanding list of surefire paths to damnation received its first update in several centuries, as it was announced this week that open-mouthed chewing had been officially added as the 8th deadly sin.</p><p><a href=\"https://babylonbee.com/news/open-mouthed-chewing-officially-added-as-8th-deadly-sin/\">Read the full story →</a></p>",
    "posted": "2026-12-17T18:39:00-06:00"
-  },
-  {
-   "id": "00f5ff541dcb52e5",
-   "title": "☀️ Crosswalk · Beloved Sixth-Grade Teacher Gets an Unexpected Secret Santa Surprise in Front of the Whole School",
-   "link": "https://www.crosswalk.com/headlines/topics/positive-stories/sixth-grade-teacher-secret-santa-surprise.html",
-   "image": "https://media.swncdn.com/via/images/cms-admin/2026/12/17/110790/110790-godupdate-article-images---2026-12-17t134209_source_file.png",
-   "audio": "",
-   "audio_type": "",
-   "kind": "story",
-   "source": "Crosswalk",
-   "person": "Crosswalk",
-   "category": "news",
-   "must_see_source": false,
-   "lookback": 14,
-   "html": "<p><img src=\"https://media.swncdn.com/via/images/cms-admin/2026/12/17/110790/110790-godupdate-article-images---2026-12-17t134209_source_file.png\" alt=\"\"></p><p>After losing her husband and spending her life savings on an unfinished home improvement project, longtime sixth-grade teacher Linda Rice received an unexpected Christmas blessing. A generous Secret Santa promised up to $18,000 to repair her home, leaving her overwhelmed with gratitude as her…</p><p><a href=\"https://www.crosswalk.com/headlines/topics/positive-stories/sixth-grade-teacher-secret-santa-surprise.html\">Read the full story →</a></p>",
-   "posted": "2026-12-17T14:37:00-06:00"
-  },
-  {
-   "id": "fd62c74768ff42a8",
-   "title": "🎬 The Babylon Bee · Oversensitive Christians Stupidly Up In Arms Over Portrayal Of Christ Figure As Rainbow Glitter Trash",
-   "link": "https://babylonbee.com/news/oversensitive-christians-stupidly-up-in-arms-over-portrayal-of-christ-figure-as-rainbow-glitter-trash/",
-   "image": "https://media.babylonbee.com/articles/6b244630170b96b244630170ba.jpg",
-   "audio": "",
-   "audio_type": "",
-   "kind": "story",
-   "source": "The Babylon Bee",
-   "person": "The Babylon Bee",
-   "category": "entertainment",
-   "must_see_source": false,
-   "lookback": 14,
-   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b244630170b96b244630170ba.jpg\" alt=\"\"></p><p>U.S. — Whiny, oversensitive Christians publicly criticized Netflix for depicting a Christ figure as rainbow glitter trash.</p><p><a href=\"https://babylonbee.com/news/oversensitive-christians-stupidly-up-in-arms-over-portrayal-of-christ-figure-as-rainbow-glitter-trash/\">Read the full story →</a></p>",
-   "posted": "2026-12-17T14:36:00-06:00"
-  },
-  {
-   "id": "8ed8317e97f9bbe0",
-   "title": "🌍 Mission Network News · Forgotten Crosses of Persia: rediscovering Iran’s Christian heritage",
-   "link": "https://www.mnnonline.org/news/forgotten-crosses-of-persia-rediscovering-irans-christian-heritage/",
-   "image": "https://www.mnnonline.org/wp-content/uploads/2026/12/Monastery_of_Saint_Thaddeus_10-300x200.jpg",
-   "audio": "",
-   "audio_type": "",
-   "kind": "story",
-   "source": "Mission Network News",
-   "person": "Mission Network News",
-   "category": "missions",
-   "must_see_source": false,
-   "lookback": 14,
-   "html": "<p><img src=\"https://www.mnnonline.org/wp-content/uploads/2026/12/Monastery_of_Saint_Thaddeus_10-300x200.jpg\" alt=\"\"></p><p>Iran (MNN) — Christianity has deep roots in the Iranian world, reaching back to the earliest centuries of the faith. Yet many people know little about this history. A new initiative, called Forgotten Crosses of Persia , hopes to change that. Founded by Iran Azadandish, a partner with Interserve USA…</p><p><a href=\"https://www.mnnonline.org/news/forgotten-crosses-of-persia-rediscovering-irans-christian-heritage/\">Read the full story →</a></p>",
-   "posted": "2026-12-17T14:35:00-06:00"
   }
  ],
  "vine_last": "2026-12-25",
