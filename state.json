@@ -164,7 +164,6 @@
   }
  },
  "batches_done": [
-  "2026-12-21@12",
   "2026-12-21@15",
   "2026-12-21@18",
   "2026-12-22@6",
@@ -193,7 +192,8 @@
   "2026-12-26@15",
   "2026-12-26@18",
   "2026-12-27@6",
-  "2026-12-27@9"
+  "2026-12-27@9",
+  "2026-12-27@12"
  ],
  "pool": {},
  "released_ids": {
@@ -1016,10 +1016,61 @@
   "e44482743c8ad456": "2026-12-25",
   "b14845a8f78e5065": "2026-12-26",
   "d33d5e2ed3e1f7ef": "2026-12-26",
-  "abce97eaaf035c0a": "2026-12-26"
+  "abce97eaaf035c0a": "2026-12-26",
+  "2a62ee0fe128ca62": "2026-12-27",
+  "ddd4ba96fd9aad52": "2026-12-27",
+  "9d59fff2c43cb2a9": "2026-12-27"
  },
  "warned": {},
  "feed": [
+  {
+   "id": "2a62ee0fe128ca62",
+   "title": "🎬 The Babylon Bee · Slinky Lasts Record 4 Hours",
+   "link": "https://babylonbee.com/news/slinky-lasts-record-4-hours/",
+   "image": "https://media.babylonbee.com/articles/6b312e3279e126b312e3279e13.jpg",
+   "audio": "",
+   "audio_type": "",
+   "kind": "story",
+   "source": "The Babylon Bee",
+   "person": "The Babylon Bee",
+   "category": "entertainment",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b312e3279e126b312e3279e13.jpg\" alt=\"\"></p><p>COLUMBUS, OH — In a feat long considered physically impossible, a Slinky given to a local 3-year-old for Christmas lasted a record four hours.</p><p><a href=\"https://babylonbee.com/news/slinky-lasts-record-4-hours/\">Read the full story →</a></p>",
+   "posted": "2026-12-27T14:44:00-06:00"
+  },
+  {
+   "id": "ddd4ba96fd9aad52",
+   "title": "🎬 The Babylon Bee · ‘Please Stop Boycotting Harry Potter!’ Weeps JK Rowling From Her New Mansion Made Of 100 Dollar Bills",
+   "link": "https://babylonbee.com/news/please-stop-boycotting-harry-potter-weeps-jk-rowling-from-her-new-mansion-made-of-100-dollar-bills/",
+   "image": "https://media.babylonbee.com/articles/6b315f0979aad6b315f0979aae.jpg",
+   "audio": "",
+   "audio_type": "",
+   "kind": "story",
+   "source": "The Babylon Bee",
+   "person": "The Babylon Bee",
+   "category": "entertainment",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b315f0979aad6b315f0979aae.jpg\" alt=\"\"></p><p>EDINBURGH — Sitting inside her brand-new mansion constructed entirely out of hundred-dollar bills, author J.K. Rowling said she could not take any more boycotts of Harry Potter.</p><p><a href=\"https://babylonbee.com/news/please-stop-boycotting-harry-potter-weeps-jk-rowling-from-her-new-mansion-made-of-100-dollar-bills/\">Read the full story →</a></p>",
+   "posted": "2026-12-27T14:43:00-06:00"
+  },
+  {
+   "id": "9d59fff2c43cb2a9",
+   "title": "🎬 The Babylon Bee · Insane Daredevil Declines Lowe’s Protection Plan On Water Filter",
+   "link": "https://babylonbee.com/news/insane-daredevil-declines-lowes-protection-plan-on-water-filter/",
+   "image": "https://media.babylonbee.com/articles/6b315baddcb8f6b315baddcb90.jpg",
+   "audio": "",
+   "audio_type": "",
+   "kind": "story",
+   "source": "The Babylon Bee",
+   "person": "The Babylon Bee",
+   "category": "entertainment",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b315baddcb8f6b315baddcb90.jpg\" alt=\"\"></p><p>MURFREESBORO, TN — Shoppers at a local Lowe&#x27;s witnessed an incredible act of recklessness Saturday as a local daredevil declined a two-year protection plan on a refrigerator water filter.</p><p><a href=\"https://babylonbee.com/news/insane-daredevil-declines-lowes-protection-plan-on-water-filter/\">Read the full story →</a></p>",
+   "posted": "2026-12-27T14:42:00-06:00"
+  },
   {
    "id": "vine-2026-12-27",
    "kind": "devotional",
@@ -3242,45 +3293,6 @@
    "lookback": 14,
    "html": "<p><img src=\"https://www.godreports.com/wp-content/uploads/2026/12/facebook-flyer-2-350x223.jpg\" alt=\"\"></p><p>When I started teaching science at a Christian school in 1995, I was confronted with something I hadn’t anticipated: young Earth or old Earth? The school where I taught didn’t take an official position, but the superintendent encouraged me to introduce the various positions (old-Earth creationism…</p><p><a href=\"https://www.godreports.com/2026/12/discovering-design-2027-discovery-institute-summer-session/\">Read the full story →</a></p>",
    "posted": "2026-12-18T12:51:00-06:00"
-  },
-  {
-   "id": "vine-2026-12-18",
-   "kind": "devotional",
-   "category": "devotional",
-   "person": "The True Vine",
-   "source": "The True Vine",
-   "title": "🌿 The True Vine · Day 18: True Disciples",
-   "link": "https://media.sabda.org/alkitab-12/ccel/m/murray/true_vin/vine21.htm",
-   "image": "https://sdarroh.github.io/good-feed/cards/vine-18.png",
-   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/vine-18.png\" alt=\"\"></p>\n<p><em>Herein is My Father Glorified, that Ye Bear Much Fruit: So Shall Ye Be My Disciples</em>--John 15:8 <br> <br> And are those who do not bear much fruit not disciples? They may be, but in a backward and immature stage. Of those who bear much fruit, Christ says: \"These are My disciples, such as I would have them be--these are true disciples.\" Just as we say of someone in whom the idea of manliness is realized: That is a man! So our Lord tells who are disciples after His heart, worthy of the name: Those who bear much fruit. We find this double sense of the word <em>disciple</em> in the Gospel. Sometimes it is applied to all who accepted Christ's teaching. At other times it includes only the inner circle of those who followed Christ wholly, and gave themselves to His training for service. The difference has existed throughout all ages. There have always been a smaller number of God's people who have sought to serve Him with their whole heart, while the majority have been content with a very small measure of the knowledge of His grace and will.<br> And what is the difference between this smaller inner circle and the many who do not seek admission to it? We find it in the words: <em>much fruit.</em> With many Christians the thought of personal safety, which at their first awakening was a legitimate one, remains to the end the one aim of their religion. The idea of service and fruit is always a secondary and very subordinate one. The honest longing for much fruit does not trouble them. Souls that have heard the call to live wholly for their Lord, to give their life for Him as He gave His for them, can never be satisfied with this. Their cry is to bear as much fruit as they possibly can, as much as their Lord ever can desire or give in them.<br> <em>Bear much fruit: so shall ye be My disciples</em>--Let me beg every reader to consider these words most seriously. Be not content with the thought of gradually doing a little more or better work. In this way it may never come. Take the words, <em>much fruit,</em> as the revelation of your heavenly Vine of what you must be, of what you can be. Accept fully the impossibility, the utter folly of attempting it in your strength. Let the words call you to look anew upon the Vine, an undertaking to live out its heavenly fullness in you. Let them waken in you once again the faith and the confession: \"I am a branch of the true Vine; I can bear much fruit to His glory, and the glory of the Father.\"<br> We need not judge others. But we see in God's Word everywhere two classes of disciples. Let there be no hesitation as to where we take our place. Let us ask Him to reveal to us how He ask and claims a life wholly given up to Him, to be as full of His Spirit as He can make us. Let our desire be nothing less than perfect cleansing, unbroken abiding, closest communion, abundant fruitfulness--true branches of the true Vine.<br> The world is perishing, the church is failing, Christ's cause is suffering, Christ is grieving on account of the lack of wholehearted Christians, bearing much fruit. Though you scarce see what it implies or how it is to come, say to Him that you are His branch to bear much fruit; that you are ready to be His disciple in His own meaning of the word.<br> <em>My disciples.</em> Blessed Lord, much fruit is the proof that Thou the true Vine hast in me a true branch, a disciple wholly at Thy disposal. Give me, I pray Thee, the childlike consciousness that my fruit is pleasing to Thee, what Thou countest much fruit.</p>\n<p><small>Andrew Murray, <em>The True Vine</em> (1898), day 18 of 31. Public domain. <a href=\"https://media.sabda.org/alkitab-12/ccel/m/murray/true_vin/vine21.htm\">Source</a></small></p>",
-   "posted": "2026-12-18T07:58:00-06:00"
-  },
-  {
-   "id": "votd-2026-12-18",
-   "kind": "devotional",
-   "category": "devotional",
-   "person": "Verse of the Day",
-   "source": "Verse of the Day",
-   "title": "☀️ Verse of the Day · Luke 1:68-70",
-   "link": "https://www.biblegateway.com/passage/?search=Luke%201%3A68-70&amp;version=NKJV",
-   "image": "https://sdarroh.github.io/good-feed/cards/votd.png",
-   "html": "<p><img src=\"https://sdarroh.github.io/good-feed/cards/votd.png\" alt=\"\"></p><blockquote><p>Blessed is the Lord God of Israel, For He has visited and redeemed His people, And has raised up a horn of salvation for us In the house of His servant David, As He spoke by the mouth of His holy prophets, Who have been since the world began,</p></blockquote><p><em>— Luke 1:68-70 (NKJV)</em></p><p><small>Verse of the Day from <a href=\"https://www.biblegateway.com\">BibleGateway.com</a>.</small></p>",
-   "posted": "2026-12-18T07:57:00-06:00"
-  },
-  {
-   "id": "6703c61df9f1c570",
-   "title": "🎥 Andrew Wommack · Evolution and Accountability: A Biblical Critique Explained #shorts",
-   "link": "https://www.youtube.com/shorts/c0YkwtXg3yw",
-   "image": "https://i4.ytimg.com/vi/c0YkwtXg3yw/hqdefault.jpg",
-   "video_id": "c0YkwtXg3yw",
-   "kind": "video",
-   "source": "Andrew Wommack",
-   "person": "Andrew Wommack",
-   "category": "leaders",
-   "must_see_source": false,
-   "lookback": 90,
-   "html": "<p><iframe src=\"https://www.youtube.com/embed/c0YkwtXg3yw\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/c0YkwtXg3yw\"><img src=\"https://i4.ytimg.com/vi/c0YkwtXg3yw/hqdefault.jpg\" alt=\"\"></a></p><p>The speaker argues that belief in evolution can ease feelings of moral accountability, contrasting personal freedom with a biblical standard and belief in a creator. Watch the full video here: 👉 https://l.awmi.net/BattleforTruth26-09 #Evolution #FaithAndScience #BiblicalPerspective…</p>",
-   "posted": "2026-12-18T07:56:00-06:00"
   }
  ],
  "vine_last": "2026-12-27",
