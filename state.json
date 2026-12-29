@@ -23,27 +23,27 @@
   "web:https://www.klove.com/faith/news/god-stories": {
    "mode": "page",
    "url": "https://www.klove.com/faith/news/god-stories",
-   "at": "2026-12-22T02:43:18.249259+00:00"
+   "at": "2026-12-29T03:45:58.706167+00:00"
   },
   "web:https://www.godtube.com/blog/god-stories/": {
    "mode": "feed",
    "url": "https://www.godtube.com/blog/god-stories/rss.xml",
-   "at": "2026-12-22T02:43:18.617748+00:00"
+   "at": "2026-12-29T03:45:59.074697+00:00"
   },
   "web:https://www.crosswalk.com/headlines/topics/positive-stories/": {
    "mode": "feed",
    "url": "https://www.crosswalk.com/headlines/topics/positive-stories/rss.xml",
-   "at": "2026-12-22T02:43:18.983191+00:00"
+   "at": "2026-12-29T03:45:59.396684+00:00"
   },
   "web:https://relevantmagazine.com/tag/hopeful-news/feed/": {
    "mode": "page",
    "url": "https://relevantmagazine.com/tag/hopeful-news/feed/",
-   "at": "2026-12-22T02:43:19.369802+00:00"
+   "at": "2026-12-29T03:45:59.757411+00:00"
   },
   "web:https://godreports.com/feed/": {
    "mode": "feed",
    "url": "https://godreports.com/feed/",
-   "at": "2026-12-22T02:43:22.183124+00:00"
+   "at": "2026-12-29T03:46:02.243114+00:00"
   },
   "web:https://www.joelnews.org": {
    "mode": "page",
@@ -53,17 +53,17 @@
   "web:https://www.imb.org/stories/": {
    "mode": "page",
    "url": "https://www.imb.org/stories/",
-   "at": "2026-12-22T02:43:27.458296+00:00"
+   "at": "2026-12-29T03:46:07.099509+00:00"
   },
   "web:https://www.persecution.com/stories/": {
    "mode": "feed",
    "url": "https://www.persecution.com/stories/feed/",
-   "at": "2026-12-22T02:43:29.332574+00:00"
+   "at": "2026-12-29T03:46:08.237245+00:00"
   },
   "web:https://www.mnnonline.org/news/": {
    "mode": "feed",
    "url": "https://www.mnnonline.org/news/feed/",
-   "at": "2026-12-22T02:43:30.088239+00:00"
+   "at": "2026-12-29T03:46:08.934092+00:00"
   },
   "web:https://faithdrivenentrepreneur.org/blog": {
    "mode": "page",
@@ -73,12 +73,12 @@
   "web:https://www.faithwire.com/feed/": {
    "mode": "feed",
    "url": "https://www.faithwire.com/feed/",
-   "at": "2026-12-22T02:43:34.251687+00:00"
+   "at": "2026-12-29T03:46:09.859334+00:00"
   },
   "web:https://babylonbee.com/feed": {
    "mode": "feed",
    "url": "https://babylonbee.com/feed",
-   "at": "2026-12-22T02:43:34.630325+00:00"
+   "at": "2026-12-29T03:46:14.142727+00:00"
   },
   "yt:UCQeu3sLd-TmsgZFnerbMniQ": {
    "id": "UCQeu3sLd-TmsgZFnerbMniQ",
@@ -113,7 +113,7 @@
   "web:https://faithdrivenentrepreneur.org/feed/": {
    "mode": "feed",
    "url": "https://faithdrivenentrepreneur.org/feed/",
-   "at": "2026-12-22T02:43:33.119596+00:00"
+   "at": "2026-12-29T03:46:09.044573+00:00"
   },
   "web:https://www.freeburmarangers.org/": {
    "mode": "feed",
@@ -164,9 +164,6 @@
   }
  },
  "batches_done": [
-  "2026-12-22@15",
-  "2026-12-22@18",
-  "2026-12-22@21",
   "2026-12-23@6",
   "2026-12-23@9",
   "2026-12-23@12",
@@ -193,7 +190,10 @@
   "2026-12-27@18",
   "2026-12-28@6",
   "2026-12-28@9",
-  "2026-12-28@12"
+  "2026-12-28@12",
+  "2026-12-28@15",
+  "2026-12-28@18",
+  "2026-12-28@21"
  ],
  "pool": {},
  "released_ids": {
@@ -1031,10 +1031,26 @@
   "493926dfb3384054": "2026-12-28",
   "6d7d65b8a688e685": "2026-12-28",
   "674c08c910cb7cdf": "2026-12-28",
-  "ac02557e728db197": "2026-12-28"
+  "ac02557e728db197": "2026-12-28",
+  "f29840ca06e1bfa1": "2026-12-28"
  },
  "warned": {},
  "feed": [
+  {
+   "id": "f29840ca06e1bfa1",
+   "title": "☀️ K-LOVE · Gen Z: Many Looking For Meaning, Purpose. Here's A Way To Get There.",
+   "link": "https://www.klove.com/news/god-stories/gen-z-many-looking-for-meaning-purpose-heres-a-way-to-get-there-59655",
+   "image": "https://cdn.klove.inc/news/129284/129284.webp",
+   "scraped": true,
+   "kind": "story",
+   "source": "K-LOVE",
+   "person": "K-LOVE",
+   "category": "news",
+   "must_see_source": false,
+   "lookback": 14,
+   "html": "<p><img src=\"https://cdn.klove.inc/news/129284/129284.webp\" alt=\"\"></p><p>Positive Encouraging K-LOVE</p><p><a href=\"https://www.klove.com/news/god-stories/gen-z-many-looking-for-meaning-purpose-heres-a-way-to-get-there-59655\">Read the full story →</a></p>",
+   "posted": "2026-12-28T21:45:00-06:00"
+  },
   {
    "id": "vine-2026-12-28",
    "kind": "devotional",
@@ -3282,22 +3298,6 @@
    "lookback": 90,
    "html": "<p><iframe src=\"https://www.youtube.com/embed/dekRoFwmr_8\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/dekRoFwmr_8\"><img src=\"https://i1.ytimg.com/vi/dekRoFwmr_8/hqdefault.jpg\" alt=\"\"></a></p><p>More than 300 biblical prophecies about Jesus—from his birthplace to the details of his crucifixion and burial—are presented as fulfilled in his life. Watch the full video here: 👉 https://l.awmi.net/BattleforTruth26-10 #JesusProphecy #BibleProphecy #BiblicalHistory #ChristianFaith</p>",
    "posted": "2026-12-18T20:13:00-06:00"
-  },
-  {
-   "id": "c65066f98e07df88",
-   "title": "🎬 The Babylon Bee · Jesus Frustrated As He’s Unable To Return Until A Date Pops Up That Nobody Predicted Yet",
-   "link": "https://babylonbee.com/news/jesus-frustrated-as-hes-unable-to-return-until-a-date-pops-up-that-nobody-predicted-yet/",
-   "image": "https://media.babylonbee.com/articles/6b257f582a3cd6b257f582a3ce.jpg",
-   "audio": "",
-   "audio_type": "",
-   "kind": "story",
-   "source": "The Babylon Bee",
-   "person": "The Babylon Bee",
-   "category": "entertainment",
-   "must_see_source": false,
-   "lookback": 14,
-   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b257f582a3cd6b257f582a3ce.jpg\" alt=\"\"></p><p>HEAVEN — Heavenly sources reported that Jesus had become increasingly frustrated about not being able to return until a date pops up that someone hasn&#x27;t predicted yet.</p><p><a href=\"https://babylonbee.com/news/jesus-frustrated-as-hes-unable-to-return-until-a-date-pops-up-that-nobody-predicted-yet/\">Read the full story →</a></p>",
-   "posted": "2026-12-18T20:12:00-06:00"
   }
  ],
  "vine_last": "2026-12-28",
