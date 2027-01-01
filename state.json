@@ -164,7 +164,6 @@
   }
  },
  "batches_done": [
-  "2026-12-25@18",
   "2026-12-26@6",
   "2026-12-26@9",
   "2026-12-26@12",
@@ -193,7 +192,8 @@
   "2026-12-31@6",
   "2026-12-31@9",
   "2026-12-31@12",
-  "2026-12-31@15"
+  "2026-12-31@15",
+  "2026-12-31@18"
  ],
  "pool": {
   "acff8d52c52711ed": {
@@ -1121,10 +1121,42 @@
   "4f1d6c5bea5e597c": "2026-12-31",
   "4bf9d5ad1b6c0e60": "2026-12-31",
   "80efe5523f4a9928": "2026-12-31",
-  "f6418cf199e62999": "2026-12-31"
+  "f6418cf199e62999": "2026-12-31",
+  "6332bebe6b8ff5d1": "2026-12-31",
+  "b4510ac33a3805cf": "2026-12-31"
  },
  "warned": {},
  "feed": [
+  {
+   "id": "6332bebe6b8ff5d1",
+   "title": "🎥 Andrew Wommack · God’s Word Is the Standard of Truth",
+   "link": "https://www.youtube.com/shorts/LHwJxhudF94",
+   "image": "https://i1.ytimg.com/vi/LHwJxhudF94/hqdefault.jpg",
+   "video_id": "LHwJxhudF94",
+   "kind": "video",
+   "source": "Andrew Wommack",
+   "person": "Andrew Wommack",
+   "category": "leaders",
+   "must_see_source": false,
+   "lookback": 90,
+   "html": "<p><iframe src=\"https://www.youtube.com/embed/LHwJxhudF94\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/LHwJxhudF94\"><img src=\"https://i1.ytimg.com/vi/LHwJxhudF94/hqdefault.jpg\" alt=\"\"></a></p><p>Anything that contradicts God’s Word stands in opposition to His truth. Today, lies promoting evolution, transgenderism, materialism, abortion, and more are challenging biblical truth and undermining God’s principles in society. But the truth remains unchanged: whatever opposes God’s Word is a lie.…</p>",
+   "posted": "2026-12-31T20:50:00-06:00"
+  },
+  {
+   "id": "b4510ac33a3805cf",
+   "title": "🎥 Andrew Wommack · Why Jesus’ Virgin Birth Changed Everything #shorts",
+   "link": "https://www.youtube.com/shorts/G12nbG2dRW8",
+   "image": "https://i4.ytimg.com/vi/G12nbG2dRW8/hqdefault.jpg",
+   "video_id": "G12nbG2dRW8",
+   "kind": "video",
+   "source": "Andrew Wommack",
+   "person": "Andrew Wommack",
+   "category": "leaders",
+   "must_see_source": false,
+   "lookback": 90,
+   "html": "<p><iframe src=\"https://www.youtube.com/embed/G12nbG2dRW8\" width=\"360\" height=\"640\" frameborder=\"0\" allowfullscreen></iframe></p><p><a href=\"https://www.youtube.com/shorts/G12nbG2dRW8\"><img src=\"https://i4.ytimg.com/vi/G12nbG2dRW8/hqdefault.jpg\" alt=\"\"></a></p><p>The virgin birth marks a turning point in Christian history: Jesus became flesh and dwelt among humanity, bridging the Old and New Covenants. Watch the full video here: 👉 https://l.awmi.net/Word-Became-Flesh26-04 #VirginBirth #JesusChrist #ChristianFaith #Bible</p>",
+   "posted": "2026-12-31T20:49:00-06:00"
+  },
   {
    "id": "c464e783f449b356",
    "title": "🎬 The Babylon Bee · The Babylon Bee's Predictions For 2027",
@@ -3366,38 +3398,6 @@
    "lookback": 14,
    "html": "<p><img src=\"https://www.godreports.com/wp-content/uploads/2026/12/images-350x197.webp\" alt=\"\"></p><p>Alvin Plantinga When I was taking apologetics classes at Biola, two names cropped up repeatedly: William Lane Craig (one of the lecturers) and Alvin Plantinga. Because I was knee-deep in schoolwork, I didn’t get around to reading Plantinga until later in my career. And though I didn’t agree with…</p><p><a href=\"https://www.godreports.com/2026/12/a-giant-has-fallen-alvin-plantinga-1932-2026/\">Read the full story →</a></p>",
    "posted": "2026-12-22T17:15:00-06:00"
-  },
-  {
-   "id": "d9b4c44d81b573d9",
-   "title": "🎬 The Babylon Bee · Christians Torn Between Wanting Jesus To Return Or Staying Long Enough To See ‘Zelda’ Movie",
-   "link": "https://babylonbee.com/news/christians-torn-between-wanting-jesus-to-return-or-staying-long-enough-to-see-zelda-movie/",
-   "image": "https://media.babylonbee.com/articles/6b2aeac3674c36b2aeac3674c4.jpg",
-   "audio": "",
-   "audio_type": "",
-   "kind": "story",
-   "source": "The Babylon Bee",
-   "person": "The Babylon Bee",
-   "category": "entertainment",
-   "must_see_source": false,
-   "lookback": 14,
-   "html": "<p><img src=\"https://media.babylonbee.com/articles/6b2aeac3674c36b2aeac3674c4.jpg\" alt=\"\"></p><p>WORLD — Christians across the globe found themselves torn today between wanting Christ to return and also wanting to stay on earth long enough to see the Legend of Zelda movie.</p><p><a href=\"https://babylonbee.com/news/christians-torn-between-wanting-jesus-to-return-or-staying-long-enough-to-see-zelda-movie/\">Read the full story →</a></p>",
-   "posted": "2026-12-22T17:14:00-06:00"
-  },
-  {
-   "id": "5a8d73e0e6fe6fa2",
-   "title": "🌍 Mission Network News · UN peacekeeper withdrawal raises concerns for southern Lebanon",
-   "link": "https://www.mnnonline.org/news/un-peacekeeper-withdrawal-raises-concerns-for-southern-lebanon/",
-   "image": "https://www.mnnonline.org/wp-content/uploads/2026/12/UNIFIL-Irish-2013-300x214.jpg",
-   "audio": "",
-   "audio_type": "",
-   "kind": "story",
-   "source": "Mission Network News",
-   "person": "Mission Network News",
-   "category": "missions",
-   "must_see_source": false,
-   "lookback": 14,
-   "html": "<p><img src=\"https://www.mnnonline.org/wp-content/uploads/2026/12/UNIFIL-Irish-2013-300x214.jpg\" alt=\"\"></p><p>Lebanon (MNN) — Uncertainty looms on Lebanon’s horizon. UN peacekeepers are scheduled to begin withdrawing from southern Lebanon on January 1. The UN Security Council has yet to agree on what will follow the United Nations Interim Force in Lebanon (UNIFIL) peacekeeping mission. Analysts and human…</p><p><a href=\"https://www.mnnonline.org/news/un-peacekeeper-withdrawal-raises-concerns-for-southern-lebanon/\">Read the full story →</a></p>",
-   "posted": "2026-12-22T17:13:00-06:00"
   }
  ],
  "vine_last": "2026-12-31",
